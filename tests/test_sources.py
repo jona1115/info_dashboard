@@ -403,7 +403,10 @@ def test_candles_collect_options_and_stale(monkeypatch, ctx):
     assert voo["symbol"] == "VOO" and voo["label"] == "VOO"
     assert voo["ma"]["2"] == [None, 1.5, 2.5, 3.5, 4.5] and voo["ma"]["3"][:3] == [None, None, 2.0]
     assert bad["stale"] and bad["label"] == "Bad"
-    for bad_opts in ({"tickers": ["A"], "periods": ["2Y"]}, {"tickers": ["A"], "ma": [1]}, {"tickers": []}):
+    assert d["events_from"] is None
+    assert candles.collect(ctx({"tickers": ["A"], "events_from": "us-key-events"}))["events_from"] == "us-key-events"
+    for bad_opts in ({"tickers": ["A"], "periods": ["2Y"]}, {"tickers": ["A"], "ma": [1]}, {"tickers": []},
+                     {"tickers": ["A"], "events_from": "../x"}):
         with pytest.raises(CollectError):
             candles.collect(ctx(bad_opts))
 

@@ -260,12 +260,21 @@ export function categoryChart(container, labels, series, { yFormat = (v) => v, s
   return new window.Chart(canvas, { type: "line", data: { labels, datasets }, options: opts });
 }
 
+/** Index of the first trading day on or after a date (news on a weekend shows on the next session); -1 if none. */
+export function markerIndex(labels, date) {
+  if (!labels.length || date < labels[0]) return -1;     // before the visible period
+  return labels.findIndex((d) => d >= date);              // -1 when after the last session
+}
+
 /**
  * Daily candlestick chart with optional line overlays (e.g. moving averages) and a volume pane.
  * candles: [["YYYY-MM-DD", open, high, low, close, volume?], ...]
  * lines:   [{label, color, values: [number|null, ...]}]   (same length as candles)
+ * markers: [{date, title, shape, symbol, row}]  event markers above the price pane, one row per `row`
+ *          (0 = top row; shape: Chart.js point style; symbol: the same shape as text, for the tooltip)
  */
-export function candleChart(container, candles, lines = [], { yFormat = (v) => v.toFixed(2), tall = true } = {}) {
+export function candleChart(container, candles, lines = [],
+  { yFormat = (v) => v.toFixed(2), tall = true, markers = [] } = {}) {
   setupChart();
   const box = el("div", { class: tall ? "chart tall" : "chart" });
   const canvas = el("canvas", { role: "img", "aria-label": `Daily candlestick chart, ${candles.length} days` });
@@ -298,6 +307,34 @@ export function candleChart(container, candles, lines = [], { yFormat = (v) => v
       backgroundColor: colors, borderWidth: 0, maxBarThickness: 1.5, barPercentage: 0.12, categoryPercentage: 1,
     },
   ];
+  // Event markers: rows above the highest price (one per category), one marker per trading day and row;
+  // hovering lists that day's events. Markers shrink when days are narrow (long periods).
+  const rows = new Map();   // row -> Map(index -> [markers])
+  for (const m of markers) {
+    const i = markerIndex(labels, m.date);
+    if (i < 0) continue;
+    const r = m.row || 0;
+    if (!rows.has(r)) rows.set(r, new Map());
+    const g = rows.get(r);
+    if (!g.has(i)) g.set(i, []);
+    g.get(i).push(m);
+  }
+  const rowIds = [...rows.keys()].sort((a, b) => a - b);
+  const markerGroups = new Map();   // dataset label -> Map(index -> [markers])
+  const perDay = (container.clientWidth || 600) / Math.max(1, candles.length);
+  const radius = Math.max(2.5, Math.min(5, perDay * 0.45));
+  rowIds.forEach((r) => {
+    const g = rows.get(r), label = `events:${r}`;
+    markerGroups.set(label, g);
+    const shape = [...g.values()][0][0].shape || "circle";
+    datasets.push({
+      type: "line", label, yAxisID: "y", order: -1, showLine: false,
+      data: labels.map((_, i) => (g.has(i) ? 0 : null)),   // y filled in once the axis range is known
+      pointStyle: shape, pointRadius: radius, pointHoverRadius: radius + 2, pointBorderWidth: radius > 3 ? 1.5 : 1,
+      backgroundColor: cssVar("--ink-2"), borderColor: surface,
+      pointBackgroundColor: cssVar("--ink-2"), pointBorderColor: surface,
+    });
+  });
   const hasVolume = candles.some((c) => c[5] != null);
   if (hasVolume) {
     datasets.push({
@@ -317,18 +354,30 @@ export function candleChart(container, candles, lines = [], { yFormat = (v) => v
         if (v != null) out.push(` Volume ${compact(v)}`);
         return out;
       }
+      if (markerGroups.has(item.dataset.label)) {
+        const ms = markerGroups.get(item.dataset.label).get(item.dataIndex) || [];
+        return ms.map((m) => ` ${m.symbol || "•"} ${m.date !== labels[item.dataIndex] ? `(${fmtDay(dayMs(m.date))}) ` : ""}` +
+          `${m.title.length > 90 ? `${m.title.slice(0, 88)}…` : m.title}`);
+      }
       return item.parsed.y == null ? "" : ` ${item.dataset.label}: ${yFormat(item.parsed.y)}`;
     });
   opts.interaction = { mode: "index", intersect: false };
   opts.plugins.tooltip.filter = (item) => !["wick", "volume"].includes(item.dataset.label) && item.parsed.y != null;
-  opts.plugins.tooltip.itemSort = (a, b) => (a.dataset.label === "body" ? -1 : b.dataset.label === "body" ? 1 : 0);
+  const rank = (l) => (l === "body" ? 0 : l.startsWith("events:") ? 2 : 1);
+  opts.plugins.tooltip.itemSort = (a, b) => rank(a.dataset.label) - rank(b.dataset.label);
   // Fit the axis to the visible prices + averages with a small margin (Chart.js' default "nice"
   // bounds can round a wide range down to 0, which squashes the candles).
   const vis = [...candles.flatMap((c) => [c[2], c[3]]), ...lines.flatMap((l) => l.values)].filter((v) => v != null);
   const yLo = Math.min(...vis), yHi = Math.max(...vis), pad = (yHi - yLo || yHi * 0.01 || 1) * 0.04;
   opts.scales.y.beginAtZero = false;
   opts.scales.y.min = yLo - pad;
-  opts.scales.y.max = yHi + pad;
+  // Headroom for the marker rows: the top row is highest.
+  opts.scales.y.max = yHi + pad * (rowIds.length ? 2.5 + rowIds.length * 1.6 : 1);
+  rowIds.forEach((r, k) => {
+    const y = yHi + pad * (2 + (rowIds.length - 1 - k) * 1.6);
+    const ds = datasets.find((d) => d.label === `events:${r}`);
+    ds.data = ds.data.map((v) => (v == null ? null : y));
+  });
   opts.scales.y.ticks.includeBounds = false;   // label round values only, not the odd padded edges
   opts.scales.y.ticks.maxTicksLimit = 7;
   if (hasVolume) {

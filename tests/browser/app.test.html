@@ -134,6 +134,12 @@
       doc().getElementById("layout").click();
       ok(doc().body.classList.contains("editing"), "Layout button works");
       ok(frame.contentWindow.Chart.getChart(doc().querySelector("#w-chart canvas")), "renderers work");
+      doc().getElementById("layout-done").click();
+      frame.contentWindow.location.hash = "markets";
+      await until(() => doc().querySelector("#w-chart .ev-toggle"), "events checkbox");
+      doc().querySelector("#w-chart .ev-toggle").click();
+      await until(() => frame.contentWindow.Chart.getChart(doc().querySelector("#w-chart canvas"))
+        .data.datasets.some((d) => d.label.startsWith("events:")), "event markers loaded from data/widgets/ev-file.json");
       localStorage.clear();
     });
 

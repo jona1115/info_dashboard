@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="stylesheet" href="/style.css"></head>
+<body>
+  <div id="hosts" style="width: 900px"></div>
+  <pre id="results">pending</pre>
+  <script src="/vendor/chart.umd.min.js"></script>
+  <script type="module">
+    // Key events list (events view) and the candle chart's event markers / checkbox.
+    import { render as events, splitEvents, todayIn } from "/js/renderers/events.js";
+    import { render as candles } from "/js/renderers/candles.js";
+    import { markerIndex } from "/js/util.js";
+    import { setWidgetLoader } from "/js/widgetdata.js";
+
+    const results = [];
+    async function t(name, fn) {
+      try { await fn(); results.push({ name, ok: true }); }
+      catch (e) { results.push({ name, ok: false, err: String((e && e.stack) || e) }); }
+    }
+    const eq = (a, b, msg = "") => { const A = JSON.stringify(a), B = JSON.stringify(b); if (A !== B) throw new Error(`${msg} expected ${B} got ${A}`); };
+    const ok = (c, msg = "assertion failed") => { if (!c) throw new Error(msg); };
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+    const mount = () => { const b = document.createElement("div"); b.className = "card-body"; document.getElementById("hosts").append(b); return b; };
+    const SITE = { timezone: "America/Chicago" };
+    const today = todayIn("America/Chicago");
+    const shift = (n) => { const [y, m, d] = today.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10); };
+    localStorage.clear();
+
+    const CATS = [{ id: "fed", label: "Fed", chart: true }, { id: "policy", label: "Policy", chart: true },
+                  { id: "event", label: "Event", chart: true }];
+    const EV = [
+      { date: shift(-200), title: "Old tariff", category: "policy", source: "Wikipedia", url: "https://en.wikipedia.org/wiki/Tariff", chart: true },
+      { date: shift(-40), title: "Fed cuts rates 25 bp to 3.5–3.75%", category: "fed", detail: "vote 9–3; dissent: A. B. Person",
+        source: "Federal Reserve", url: "https://www.federalreserve.gov/x.htm", chart: true },
+      { date: shift(-3), title: "Strikes on Iran", category: "event", source: "Wikipedia", url: "javascript:alert(1)", chart: true, stale: true },
+      { date: shift(0), title: "Happened today", category: "event", source: "Wikipedia", chart: true },
+      { date: shift(-1), end: shift(2), title: "Summit (running)", category: "policy", source: "config", chart: true },
+      { date: shift(20), title: "Election day", category: "event", source: "config", chart: true },
+    ];
+
+    await t("splitEvents: future and still-running ranges are upcoming; today's one-day items are past", () => {
+      const { upcoming, past } = splitEvents(EV, today);
+      eq(upcoming.map((e) => e.title), ["Summit (running)", "Election day"]);
+      eq(past.map((e) => e.title), ["Happened today", "Strikes on Iran", "Fed cuts rates 25 bp to 3.5–3.75%", "Old tariff"]);
+    });
+
+    await t("events list: coming up, months newest first, tags, details, safe links, filters", () => {
+      localStorage.removeItem("dash:ui:ev-1");
+      const b = mount();
+      events(b, { categories: CATS, events: EV }, { id: "ev-1" }, SITE);
+      const heads = [...b.querySelectorAll(".ev-month")].map((h) => h.textContent);
+      eq(heads[0], "Coming up");
+      ok(heads.length >= 3, `month headers ${heads}`);
+      const rows = [...b.querySelectorAll("ul.ev li")];
+      eq(rows.length, 6);
+      eq(rows[0].querySelector(".ev-what a, .ev-what").textContent.startsWith("Summit"), true);
+      const fed = rows.find((r) => r.classList.contains("ev-fed"));
+      ok(fed && fed.textContent.includes("vote 9–3"), "fed detail line");
+      eq(fed.querySelector(".tag").textContent, "Fed");
+      const iran = rows.find((r) => r.textContent.includes("Strikes on Iran"));
+      ok(!iran.querySelector("a"), "javascript: link not rendered");
+      ok(iran.textContent.includes("stale"), "stale tag");
+      eq([...b.querySelectorAll(".seg button")].map((x) => x.textContent), ["All", "Fed", "Policy", "Event"]);
+      b.querySelector('.seg button[data-key="policy"]').click();
+      eq([...b.querySelectorAll("ul.ev li")].map((r) => r.querySelector(".ev-what").firstChild.textContent), ["Summit (running)", "Old tariff"]);
+      const again = mount();
+      events(again, { categories: CATS, events: EV }, { id: "ev-1" }, SITE);
+      eq(again.querySelectorAll("ul.ev li").length, 2, "filter remembered");
+      ok(b.textContent.includes("federalreserve.gov") && b.textContent.includes("Wikipedia"), "sources noted");
+    });
+
+    await t("events list: Show more pages through older items; single category has no filter row", () => {
+      const many = Array.from({ length: 60 }, (_, i) => ({ date: shift(-i - 1), title: `Item ${i}`, category: "event", source: "Wikipedia" }));
+      const b = mount();
+      events(b, { categories: [{ id: "event", label: "Malaysia" }], events: many }, { id: "ev-2" }, SITE);
+      ok(!b.querySelector(".seg"), "no filter for one category");
+      ok(!b.querySelector("ul.ev .tag"), "no repeated tag for one category");
+      eq(b.querySelectorAll("ul.ev li").length, 25);
+      b.querySelector(".ev-more").click();
+      eq(b.querySelectorAll("ul.ev li").length, 50);
+      b.querySelector(".ev-more").click();
+      eq(b.querySelectorAll("ul.ev li").length, 60);
+      ok(!b.querySelector(".ev-more"), "no more button at the end");
+      const e = mount();
+      events(e, { categories: [], events: [] }, { id: "ev-3" }, SITE);
+      ok(e.textContent.includes("No events"), "empty state");
+    });
+
+    // ---------------------------------------------------------- candle chart markers
+    await t("markerIndex: same day, weekend -> next session, outside the period", () => {
+      const L = ["2026-11-20", "2026-11-23", "2026-11-24"];   // Fri, Mon, Tue
+      eq(markerIndex(L, "2026-11-20"), 0);
+      eq(markerIndex(L, "2026-11-22"), 1, "Sunday news -> Monday");
+      eq(markerIndex(L, "2026-11-19"), -1, "before the period");
+      eq(markerIndex(L, "2026-11-25"), -1, "after the last session");
+    });
+
+    const days = [];
+    { const d = new Date(Date.UTC(2026, 0, 2)); while (days.length < 240) { if (d.getUTCDay() % 6) days.push(d.toISOString().slice(0, 10)); d.setUTCDate(d.getUTCDate() + 1); } }
+    const candlesData = (eventsFrom) => ({ periods: ["1M", "3M", "1Y"], default_period: "3M", ma: [20], events_from: eventsFrom,
+      tabs: [{ symbol: "VOO", label: "VOO", name: "Vanguard", currency: "USD",
+        candles: days.map((d, i) => [d, 100 + i, 102 + i, 99 + i, 101 + i, 1e6]), ma: { "20": days.map(() => null) } }] });
+    const last = days[days.length - 1];
+    const EVW = { data: { categories: CATS, events: [
+      { date: days[days.length - 10], title: "Fed holds rates", category: "fed", chart: true },
+      { date: days[days.length - 10], title: "Tariffs on X", category: "policy", chart: true },
+      { date: days[days.length - 30], title: "War news", category: "event", chart: true },
+      { date: days[days.length - 30], title: "Not for the chart", category: "event", chart: false },
+      { date: days[5], title: "Too old for 3M", category: "event", chart: true }] } };
+
+    await t("candles: no checkbox without events_from", () => {
+      const b = mount();
+      candles(b, candlesData(null), { id: "c-0" }, SITE);
+      ok(!b.querySelector(".ev-toggle"), "no checkbox");
+    });
+
+    await t("candles: checkbox loads the events widget and draws markers with shapes, tooltips and legend", async () => {
+      localStorage.removeItem("dash:ui:c-1");
+      const asked = [];
+      setWidgetLoader(async (id) => { asked.push(id); return EVW; });
+      const b = mount();
+      candles(b, candlesData("us-key-events"), { id: "c-1" }, SITE);
+      const box = b.querySelector(".ev-toggle");
+      ok(box && !box.checked, "off by default");
+      let ch = Chart.getChart(b.querySelector("canvas"));
+      ok(!ch.data.datasets.some((d) => d.label.startsWith("events:")), "no markers while off");
+      eq(asked, [], "nothing fetched while off");
+      box.click();
+      await sleep(50);
+      eq(asked, ["us-key-events"]);
+      ch = Chart.getChart(b.querySelector("canvas"));
+      const rowsDs = ch.data.datasets.filter((d) => d.label.startsWith("events:"));
+      eq(rowsDs.map((d) => [d.label, d.pointStyle]), [["events:0", "rectRot"], ["events:1", "triangle"], ["events:2", "circle"]],
+        "one row per category: fed diamond, policy triangle, event circle");
+      const ys = rowsDs.map((d) => d.data.find((v) => v != null));
+      ok(ys[0] > ys[1] && ys[1] > ys[2], `Fed row on top: ${ys}`);
+      const top = ch.data.datasets.find((d) => d.label === "body").data.reduce((m, r) => Math.max(m, r[1]), 0);
+      ok(ys[2] > top, "rows above the candles");
+      ok(ch.options.scales.y.max > ys[0], "inside the axis");
+      const count = (d) => d.data.filter((v) => v != null).length;
+      eq(rowsDs.map(count), [1, 1, 1], "3M: chart:false and too-old events dropped");
+      const fedRow = rowsDs[0], i = fedRow.data.findIndex((v) => v != null);
+      const tip = (d, k) => ch.options.plugins.tooltip.callbacks.label({ dataset: d, dataIndex: k, parsed: { y: d.data[k] } });
+      eq(tip(fedRow, i).map((l) => l.trim()), ["◆ Fed holds rates"]);
+      eq(tip(rowsDs[1], i).map((l) => l.trim()), ["▲ Tariffs on X"], "same day, own row");
+      const keys = [...b.querySelectorAll(".ev-key")].map((k) => k.textContent);
+      eq(keys, ["◆ Fed", "▲ Policy", "● Event"]);
+      eq(JSON.parse(localStorage.getItem("dash:ui:c-1")).events, true, "choice saved");
+
+      b.querySelector('.seg button[data-key="1Y"]').click();
+      ch = Chart.getChart(b.querySelector("canvas"));
+      eq(ch.data.datasets.find((d) => d.label === "events:2").data.filter((v) => v != null).length, 2, "1Y also shows the older one");
+      ok(ch.data.datasets.find((d) => d.label === "events:2").pointRadius < 5, "smaller markers on a long period");
+      eq(asked.length, 1, "cached: not refetched on period change");
+
+      box.click();
+      ch = Chart.getChart(b.querySelector("canvas"));
+      ok(!ch.data.datasets.some((d) => d.label.startsWith("events:")), "off again");
+      eq(b.querySelectorAll(".ev-key").length, 0);
+    });
+
+    await t("candles: remembered on, and a load failure is shown, not thrown", async () => {
+      localStorage.setItem("dash:ui:c-2", JSON.stringify({ events: true }));
+      setWidgetLoader(async () => { throw new Error("HTTP 404"); });
+      const b = mount();
+      candles(b, candlesData("missing-widget"), { id: "c-2" }, SITE);
+      ok(b.querySelector(".ev-toggle").checked, "remembered");
+      await sleep(50);
+      ok(b.textContent.includes("Couldn't load key events: HTTP 404"), b.textContent.slice(-200));
+      ok(Chart.getChart(b.querySelector("canvas")), "chart still drawn");
+    });
+
+    document.getElementById("results").textContent = JSON.stringify(results);
+  </script>
+</body>
+</html>

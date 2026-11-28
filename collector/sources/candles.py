@@ -10,10 +10,12 @@ options:
   ma: [20, 50, 200]                                            # simple moving averages of the close
   periods: [1W, 1M, 3M, 6M, YTD, 1Y]                           # buttons shown; MTD is also available
   default_period: 3M
+  events_from: us-key-events   # optional: a key_events widget whose events the chart can show as markers
 """
 from __future__ import annotations
 
 import math
+import re
 import time
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
@@ -141,4 +143,7 @@ def collect(ctx: Context) -> dict:
         tabs.append(q)
     if not ok:
         raise CollectError("; ".join(ctx.warnings) or "no data")
-    return {"periods": periods, "default_period": default, "ma": mas, "tabs": tabs}
+    events_from = o.get("events_from")
+    if events_from is not None and not (isinstance(events_from, str) and re.fullmatch(r"[a-z0-9-]+", events_from)):
+        raise CollectError("events_from must be a widget id")
+    return {"periods": periods, "default_period": default, "ma": mas, "tabs": tabs, "events_from": events_from}

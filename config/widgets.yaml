@@ -124,6 +124,7 @@ widgets:
       ma: [20, 50, 200]         # simple moving averages of the daily close
       periods: [1W, 1M, 3M, 6M, YTD, 1Y]     # MTD is also available
       default_period: YTD
+      events_from: us-key-events   # "Key U.S. events" checkbox: markers from that widget
 
   - id: market-sentiment
     type: sentiment
@@ -209,6 +210,51 @@ widgets:
       market_holidays: true
       earnings: [INTC]
       events: []    # your own dates, e.g. {date: 2027-01-13, title: CPI (December), time: 8:30 AM ET, category: Data}
+
+  - id: us-key-events
+    type: key_events
+    title: U.S. Key Events · Fed, Policy & Events
+    section: markets
+    refresh: 6h
+    size: wide
+    options:
+      days: 365                 # look back a year (the candle chart's longest period)
+      ahead_days: 60            # plus scheduled items
+      fed: true                 # every FOMC rate decision, from the Fed's own statements
+      wikipedia: {page: "{year} in the United States"}   # editor-curated, dated events
+      # Wikipedia items are kept only if they match a category (first match wins). Edit freely.
+      categories:
+        - id: policy
+          label: Policy
+          match: ['\btariffs?\b', '\btrade (deal|agreement|war|talks)\b', '\bexecutive order\b',
+                  '\bsigns? .{0,60}\b(into law|bill)\b', '\bSupreme Court (rules|strikes|upholds|blocks|allows)',
+                  '\bgovernment shutdown\b', '\bshutdown (begins|ends)\b', '\bdebt (ceiling|limit)\b',
+                  '\b(Congress|Senate|House) (passes|approves)\b', '\bvetoe?s\b', '\bsanctions? on\b',
+                  '\bimposes .{0,30}sanctions\b']
+        - id: event
+          label: Event
+          match: ['\bwar\b(?! (memorial|crimes))', '\b(air)?strikes? (on|against)\b', '\bceasefire\b',
+                  '\binva(sion|des?)\b', '\bmidterm', '\belection\b(?! (officials|offices))', '\bimpeach',
+                  '\bassassinat', '\bterror(ist|ism)? attack']
+      exclude: ['\b(dies|died|death of)\b', '\bendorses?\b', '\bresigns?\b']
+      events: []                # your own, e.g. {date: 2027-01-20, title: Something big, category: event, url: https://...}
+      chart: true               # offer these as markers on the Stock & ETF candle chart
+
+  - id: malaysia-key-events
+    type: key_events
+    title: Malaysia Key Events
+    section: markets
+    refresh: 6h
+    options:
+      days: 365
+      ahead_days: 60
+      fed: false
+      wikipedia: {page: "{year} in Malaysia"}
+      categories:
+        - {id: event, label: Malaysia}   # no rules: every dated item on the page
+      exclude: ['^Malaysia at the ']     # sports-team participation entries
+      events: []
+      chart: false
 
   - id: ai-briefing
     type: ai_summary

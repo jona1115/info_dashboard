@@ -55,7 +55,7 @@ def write_fixture_data(root: Path) -> None:
         ("gas-a", "Gas A", "list", "gas", True, {"groups": [{"label": None, "items": items(2)}]}),
         ("mkt", "Markets A", "list", "markets", True, {"groups": [{"label": None, "items": items(3)}]}),
         ("chart", "Charts", "candles", "markets", False, {
-            "periods": ["1M", "3M"], "default_period": "3M", "ma": [20, 50],
+            "periods": ["1M", "3M"], "default_period": "3M", "ma": [20, 50], "events_from": "ev-file",
             "tabs": [{"symbol": "AAA", "label": "AAA", "name": "AAA fund", "currency": "USD", "candles": candles,
                       "ma": {"20": sma(20), "50": sma(50)}}]}),
         ("news-a", "News A", "list", "news", False, {"groups": [{"label": None, "items": items(4)}]}),
@@ -70,6 +70,11 @@ def write_fixture_data(root: Path) -> None:
         entries.append({"id": wid, "title": title, "view": view, "size": "wide" if view == "candles" else "normal",
                         "section": section, "pinned": pinned, "refresh": "30m", "status": "ok",
                         "updated": w["updated"], "attempted": w["attempted"]})
+    # A key-events data file the chart's checkbox reads (not on the page itself).
+    (data / "widgets" / "ev-file.json").write_text(json.dumps({"id": "ev-file", "view": "events", "data": {
+        "categories": [{"id": "fed", "label": "Fed", "chart": True}],
+        "events": [{"date": candles[-5][0], "title": "Fed holds rates", "category": "fed", "chart": True}]}}),
+        encoding="utf-8")
     manifest = {"site": {"title": "Test", "timezone": "America/Chicago", "refresh_minutes": 5, "sections": [
         {"id": "home", "title": "Home"}, {"id": "markets", "title": "Markets & Economy"},
         {"id": "news", "title": "News"}, {"id": "gas", "title": "Gas Prices"}]},

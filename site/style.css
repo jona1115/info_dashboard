@@ -227,3 +227,23 @@ dialog.export p { margin: 0 0 8px; font-size: 13px; }
 dialog.export textarea { width: 100%; box-sizing: border-box; font: 12px/1.4 ui-monospace, Consolas, monospace;
   background: var(--page); color: var(--ink); border: 1px solid var(--border); border-radius: 6px; padding: 8px; }
 @media (pointer: coarse) { .move { line-height: 26px; padding: 0 9px; } }
+
+/* key events (events view) and the candle chart's event markers */
+.ev-list { display: flex; flex-direction: column; max-height: 560px; overflow-y: auto; padding-right: 4px; }
+.ev-month { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-2);
+  margin: 10px 0 2px; }
+.ev-list > .ev-month:first-child { margin-top: 2px; }
+ul.ev { list-style: none; margin: 0; padding: 0; }
+ul.ev li { display: grid; grid-template-columns: 74px 1fr auto; gap: 10px; align-items: baseline; padding: 6px 0;
+  border-top: 1px solid var(--grid); font-size: 13px; }
+ul.ev li:first-child { border-top: 0; }
+.ev-date { color: var(--ink-2); font-size: 12px; white-space: nowrap; }
+.ev-what .sub { display: block; font-size: 11px; color: var(--muted); }
+.ev-what a { color: inherit; }
+.ev-what a:hover { color: var(--link); }
+li.ev-fed .ev-what { font-weight: 600; }
+.ev-tag { white-space: nowrap; }
+.ev-more { align-self: flex-start; margin-top: 8px; }
+.ev-check { display: inline-flex; align-items: center; gap: 4px; color: var(--ink-2); margin-top: 6px; cursor: pointer; }
+.ev-key { color: var(--ink-2); }
+@media (max-width: 480px) { ul.ev li { grid-template-columns: 58px 1fr; } .ev-tag { display: none; } }

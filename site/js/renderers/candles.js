@@ -3,6 +3,10 @@
 //        tabs: [{symbol, label, name, currency, market_time, stale, candles: [[d, o, h, l, c, volume]], ma: {"20": [...]}}]}
 import { absTime, candleChart, el, seriesColor } from "../util.js";
 import { buttonGroup, uiState } from "../tabs.js";
+import { loadWidget } from "../widgetdata.js";
+
+// Marker shapes by category order in the events widget (shape, not color: the MA lines use the colors).
+const SHAPES = [["rectRot", "◆"], ["triangle", "▲"], ["circle", "●"], ["rect", "■"]];
 
 const NUM = new Intl.NumberFormat(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const PERIOD_TITLES = {
@@ -51,7 +55,7 @@ function money(v, cur) {
   return v == null ? "—" : cur === "USD" || !cur ? `$${NUM.format(v)}` : `${NUM.format(v)} ${cur}`;
 }
 
-function drawTab(area, tab, period, data, site) {
+function drawTab(area, tab, period, data, site, ev) {
   if (window.Chart) area.querySelectorAll("canvas").forEach((c) => window.Chart.getChart(c)?.destroy());
   area.replaceChildren();
   const all = tab.candles || [];
@@ -79,8 +83,15 @@ function drawTab(area, tab, period, data, site) {
     ` · daily candles, ${PERIOD_TITLES[period].toLowerCase()} (${shown.length} trading days)` +
     (tab.market_time ? ` · last trade ${absTime(tab.market_time, site && site.timezone)}` : "")));
 
+  const cats = ev && ev.ok ? ev.categories : [];
+  const shape = (id) => SHAPES[Math.max(0, cats.findIndex((c) => c.id === id)) % SHAPES.length];
+  const markers = ev && ev.ok ? ev.events.map((e) => ({ date: e.date, title: e.title, category: e.category,
+    shape: shape(e.category)[0], symbol: shape(e.category)[1],
+    row: Math.max(0, cats.findIndex((c) => c.id === e.category)) })) : [];
+  const first = shown[0][0];
+  const visible = markers.filter((m) => m.date >= first);
   candleChart(area, shown, mas.map((m) => ({ label: `MA${m.n}`, color: m.color, values: m.values })),
-    { yFormat: (v) => NUM.format(v) });
+    { yFormat: (v) => NUM.format(v), markers: visible });
 
   area.append(el("div", { class: "legend" },
     el("span", {}, el("span", { class: "candle-key up-bg" }), el("span", { class: "candle-key down-bg" }),
@@ -91,7 +102,11 @@ function drawTab(area, tab, period, data, site) {
       return el("span", { title: `${m.n}-day simple moving average of the close` },
         el("span", { class: "sw", style: { borderTopColor: m.color } }),
         `MA${m.n} ${v == null ? "—" : NUM.format(v)}${rel}`);
-    })));
+    }),
+    ev && ev.ok ? cats.filter((c) => visible.some((m) => m.category === c.id)).map((c) =>
+      el("span", { class: "ev-key", title: "Hover a marker for the events" }, `${shape(c.id)[1]} ${c.label}`)) : null));
+  if (ev && ev.ok && !visible.length) area.append(el("p", { class: "muted small" }, "No key events in this period."));
+  if (ev && ev.error) area.append(el("p", { class: "muted small" }, `Couldn't load key events: ${ev.error}`));
 }
 
 export function render(body, data, widget, site) {
@@ -108,13 +123,31 @@ export function render(body, data, widget, site) {
   if (!periods.includes(period)) period = data.default_period || periods[0];
 
   const area = el("div", { class: "tab-panel", role: "tabpanel" });
-  const redraw = () => drawTab(area, tabs.find((t) => t.symbol === symbol), period, data, site);
+  let showEvents = Boolean(data.events_from) && state.get("events", false) === true;
+  let ev = null;   // {ok, categories, events} | {error}
+  const redraw = () => drawTab(area, tabs.find((t) => t.symbol === symbol), period, data, site, showEvents ? ev : null);
+  const fetchEvents = () => loadWidget(data.events_from).then((w) => {
+    const d = (w && w.data) || {};
+    ev = { ok: true, categories: d.categories || [], events: (d.events || []).filter((e) => e.chart) };
+  }, (err) => { ev = { error: err.message || String(err) }; }).then(() => { if (showEvents) redraw(); });
 
   const controls = el("div", { class: "tab-controls" },
     buttonGroup(tabs.map((t) => ({ key: t.symbol, label: t.label || t.symbol, title: t.name })), symbol,
       (k) => { symbol = k; state.set("tab", k); redraw(); }, { kind: "tabs", label: "Ticker" }),
     buttonGroup(periods.map((p) => ({ key: p, label: p, title: PERIOD_TITLES[p] })), period,
       (k) => { period = k; state.set("period", k); redraw(); }, { kind: "seg", label: "Period" }));
-  body.append(controls, area);
+  body.append(controls);
+  if (data.events_from) {
+    const box = el("input", { type: "checkbox", class: "ev-toggle" });
+    box.checked = showEvents;
+    box.addEventListener("change", () => {
+      showEvents = box.checked;
+      state.set("events", showEvents);
+      if (showEvents && !ev) fetchEvents(); else redraw();
+    });
+    body.append(el("label", { class: "ev-check small" }, box, " Key U.S. events (Fed, policy, events)"));
+  }
+  body.append(area);
   redraw();
+  if (showEvents) fetchEvents();
 }
