@@ -1,12 +1,30 @@
 // Tabbed daily candlestick charts with moving averages.
 // data: {periods: ["1W", ...], default_period, ma: [20, 50, 200],
 //        tabs: [{symbol, label, name, currency, market_time, stale, candles: [[d, o, h, l, c, volume]], ma: {"20": [...]}}]}
-import { absTime, candleChart, el, seriesColor } from "../util.js";
+import { absTime, candleChart, cssVar, el, seriesColor } from "../util.js";
 import { buttonGroup, uiState } from "../tabs.js";
 import { loadWidget } from "../widgetdata.js";
 
-// Marker shapes by category order in the events widget (shape, not color: the MA lines use the colors).
-const SHAPES = [["rectRot", "◆"], ["triangle", "▲"], ["circle", "●"], ["rect", "■"]];
+// Event line colors by category (palette slots the MA lines don't use); other ids cycle through them.
+const EV_COLORS = { fed: "--ev-fed", policy: "--ev-policy", event: "--ev-event" };
+const EV_CYCLE = ["--ev-fed", "--ev-policy", "--ev-event"];
+
+export function eventColor(id, cats) {
+  return cssVar(EV_COLORS[id] || EV_CYCLE[Math.max(0, cats.findIndex((c) => c.id === id)) % EV_CYCLE.length]);
+}
+
+/** Short tag for a Fed decision line: "Fed −25bp", "Fed hold", "Fed +50bp". */
+export function fedLabel(e) {
+  if (e.change_bp == null && !e.action) return "Fed";
+  const bp = Number(e.change_bp) || 0;
+  return bp === 0 ? "Fed hold" : `Fed ${bp > 0 ? "+" : "−"}${Math.abs(bp)}bp`;
+}
+
+/** Which categories are switched on: saved list, or the old on/off setting (true = all). */
+export function enabledCategories(saved, cats) {
+  if (saved === true) return cats.map((c) => c.id);
+  return Array.isArray(saved) ? saved.filter((id) => cats.some((c) => c.id === id)) : [];
+}
 
 const NUM = new Intl.NumberFormat(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const PERIOD_TITLES = {
@@ -55,7 +73,7 @@ function money(v, cur) {
   return v == null ? "—" : cur === "USD" || !cur ? `$${NUM.format(v)}` : `${NUM.format(v)} ${cur}`;
 }
 
-function drawTab(area, tab, period, data, site, ev) {
+function drawTab(area, tab, period, data, site, ev, on) {
   if (window.Chart) area.querySelectorAll("canvas").forEach((c) => window.Chart.getChart(c)?.destroy());
   area.replaceChildren();
   const all = tab.candles || [];
@@ -84,14 +102,15 @@ function drawTab(area, tab, period, data, site, ev) {
     (tab.market_time ? ` · last trade ${absTime(tab.market_time, site && site.timezone)}` : "")));
 
   const cats = ev && ev.ok ? ev.categories : [];
-  const shape = (id) => SHAPES[Math.max(0, cats.findIndex((c) => c.id === id)) % SHAPES.length];
-  const markers = ev && ev.ok ? ev.events.map((e) => ({ date: e.date, title: e.title, category: e.category,
-    shape: shape(e.category)[0], symbol: shape(e.category)[1],
-    row: Math.max(0, cats.findIndex((c) => c.id === e.category)) })) : [];
+  const label = (id) => (cats.find((c) => c.id === id) || {}).label || id;
   const first = shown[0][0];
-  const visible = markers.filter((m) => m.date >= first);
+  const visible = (ev && ev.ok ? ev.events : [])
+    .filter((e) => on.includes(e.category) && e.date >= first)
+    .map((e) => ({ date: e.date, title: e.title, kind: label(e.category), category: e.category,
+      color: eventColor(e.category, cats), strong: e.category === "fed",
+      label: e.category === "fed" ? fedLabel(e) : null }));
   candleChart(area, shown, mas.map((m) => ({ label: `MA${m.n}`, color: m.color, values: m.values })),
-    { yFormat: (v) => NUM.format(v), markers: visible });
+    { yFormat: (v) => NUM.format(v), events: visible });
 
   area.append(el("div", { class: "legend" },
     el("span", {}, el("span", { class: "candle-key up-bg" }), el("span", { class: "candle-key down-bg" }),
@@ -103,10 +122,12 @@ function drawTab(area, tab, period, data, site, ev) {
         el("span", { class: "sw", style: { borderTopColor: m.color } }),
         `MA${m.n} ${v == null ? "—" : NUM.format(v)}${rel}`);
     }),
-    ev && ev.ok ? cats.filter((c) => visible.some((m) => m.category === c.id)).map((c) =>
-      el("span", { class: "ev-key", title: "Hover a marker for the events" }, `${shape(c.id)[1]} ${c.label}`)) : null));
-  if (ev && ev.ok && !visible.length) area.append(el("p", { class: "muted small" }, "No key events in this period."));
-  if (ev && ev.error) area.append(el("p", { class: "muted small" }, `Couldn't load key events: ${ev.error}`));
+    cats.filter((c) => visible.some((e) => e.category === c.id)).map((c) =>
+      el("span", { class: "ev-key", title: "Hover near a line for the events" },
+        el("span", { class: "sw ev-line", style: { borderTopColor: eventColor(c.id, cats) } }), c.label))));
+  if (on.length && ev && ev.ok && !visible.length) {
+    area.append(el("p", { class: "muted small" }, "No key events of the selected kinds in this period."));
+  }
 }
 
 export function render(body, data, widget, site) {
@@ -123,13 +144,9 @@ export function render(body, data, widget, site) {
   if (!periods.includes(period)) period = data.default_period || periods[0];
 
   const area = el("div", { class: "tab-panel", role: "tabpanel" });
-  let showEvents = Boolean(data.events_from) && state.get("events", false) === true;
   let ev = null;   // {ok, categories, events} | {error}
-  const redraw = () => drawTab(area, tabs.find((t) => t.symbol === symbol), period, data, site, showEvents ? ev : null);
-  const fetchEvents = () => loadWidget(data.events_from).then((w) => {
-    const d = (w && w.data) || {};
-    ev = { ok: true, categories: d.categories || [], events: (d.events || []).filter((e) => e.chart) };
-  }, (err) => { ev = { error: err.message || String(err) }; }).then(() => { if (showEvents) redraw(); });
+  let on = [];     // categories shown on the chart
+  const redraw = () => drawTab(area, tabs.find((t) => t.symbol === symbol), period, data, site, ev, on);
 
   const controls = el("div", { class: "tab-controls" },
     buttonGroup(tabs.map((t) => ({ key: t.symbol, label: t.label || t.symbol, title: t.name })), symbol,
@@ -138,16 +155,31 @@ export function render(body, data, widget, site) {
       (k) => { period = k; state.set("period", k); redraw(); }, { kind: "seg", label: "Period" }));
   body.append(controls);
   if (data.events_from) {
-    const box = el("input", { type: "checkbox", class: "ev-toggle" });
-    box.checked = showEvents;
-    box.addEventListener("change", () => {
-      showEvents = box.checked;
-      state.set("events", showEvents);
-      if (showEvents && !ev) fetchEvents(); else redraw();
+    // One colored checkbox per event category, filled in once the events widget's data is loaded.
+    const bar = el("div", { class: "ev-checks small" }, el("span", { class: "muted" }, "Key U.S. events: loading…"));
+    body.append(bar);
+    loadWidget(data.events_from).then((w) => {
+      const d = (w && w.data) || {};
+      ev = { ok: true, categories: d.categories || [], events: (d.events || []).filter((e) => e.chart) };
+      const cats = ev.categories.filter((c) => c.chart !== false && ev.events.some((e) => e.category === c.id));
+      on = enabledCategories(state.get("events", []), cats);
+      bar.replaceChildren(el("span", { class: "ev-title" }, "Key U.S. events:"), ...cats.map((c) => {
+        const box = el("input", { type: "checkbox", class: "ev-toggle", "data-cat": c.id });
+        box.checked = on.includes(c.id);
+        box.addEventListener("change", () => {
+          on = cats.map((x) => x.id).filter((id) => (id === c.id ? box.checked : on.includes(id)));
+          state.set("events", on);
+          redraw();
+        });
+        return el("label", { class: "ev-check" }, box,
+          el("span", { class: "sw ev-line", style: { borderTopColor: eventColor(c.id, ev.categories) } }), c.label);
+      }));
+      if (!cats.length) bar.replaceChildren(el("span", { class: "muted" }, "No key U.S. events to show."));
+      if (on.length) redraw();
+    }, (err) => {
+      bar.replaceChildren(el("span", { class: "muted" }, `Key U.S. events unavailable: ${err.message || err}`));
     });
-    body.append(el("label", { class: "ev-check small" }, box, " Key U.S. events (Fed, policy, events)"));
   }
   body.append(area);
   redraw();
-  if (showEvents) fetchEvents();
 }

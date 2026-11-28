@@ -8,7 +8,7 @@
   <script type="module">
     // Key events list (events view) and the candle chart's event markers / checkbox.
     import { render as events, splitEvents, todayIn } from "/js/renderers/events.js";
-    import { render as candles } from "/js/renderers/candles.js";
+    import { render as candles, fedLabel, enabledCategories } from "/js/renderers/candles.js";
     import { markerIndex } from "/js/util.js";
     import { setWidgetLoader } from "/js/widgetdata.js";
 
@@ -86,7 +86,7 @@
       ok(e.textContent.includes("No events"), "empty state");
     });
 
-    // ---------------------------------------------------------- candle chart markers
+    // ---------------------------------------------------------- candle chart: event lines
     await t("markerIndex: same day, weekend -> next session, outside the period", () => {
       const L = ["2026-11-20", "2026-11-23", "2026-11-24"];   // Fri, Mon, Tue
       eq(markerIndex(L, "2026-11-20"), 0);
@@ -95,79 +95,113 @@
       eq(markerIndex(L, "2026-11-25"), -1, "after the last session");
     });
 
+    await t("fedLabel and enabledCategories", () => {
+      eq([fedLabel({ change_bp: -25 }), fedLabel({ change_bp: 0, action: "hold" }), fedLabel({ change_bp: 50 }), fedLabel({})],
+        ["Fed −25bp", "Fed hold", "Fed +50bp", "Fed"]);
+      const cats = [{ id: "fed" }, { id: "policy" }, { id: "event" }];
+      eq(enabledCategories(true, cats), ["fed", "policy", "event"], "old on/off setting: on = all");
+      eq(enabledCategories(false, cats), []);
+      eq(enabledCategories(["fed", "gone"], cats), ["fed"]);
+      eq(enabledCategories(undefined, cats), []);
+    });
+
     const days = [];
     { const d = new Date(Date.UTC(2026, 0, 2)); while (days.length < 240) { if (d.getUTCDay() % 6) days.push(d.toISOString().slice(0, 10)); d.setUTCDate(d.getUTCDate() + 1); } }
     const candlesData = (eventsFrom) => ({ periods: ["1M", "3M", "1Y"], default_period: "3M", ma: [20], events_from: eventsFrom,
       tabs: [{ symbol: "VOO", label: "VOO", name: "Vanguard", currency: "USD",
         candles: days.map((d, i) => [d, 100 + i, 102 + i, 99 + i, 101 + i, 1e6]), ma: { "20": days.map(() => null) } }] });
-    const last = days[days.length - 1];
     const EVW = { data: { categories: CATS, events: [
-      { date: days[days.length - 10], title: "Fed holds rates", category: "fed", chart: true },
+      { date: days[days.length - 10], title: "Fed holds rates", category: "fed", action: "hold", change_bp: 0, chart: true },
       { date: days[days.length - 10], title: "Tariffs on X", category: "policy", chart: true },
       { date: days[days.length - 30], title: "War news", category: "event", chart: true },
       { date: days[days.length - 30], title: "Not for the chart", category: "event", chart: false },
-      { date: days[5], title: "Too old for 3M", category: "event", chart: true }] } };
+      { date: days[5], title: "Too old for 3M", category: "event", chart: true },
+      { date: days[days.length - 50], title: "Fed cuts rates", category: "fed", action: "cut", change_bp: -25, chart: true }] } };
+    const evDs = (ch) => ch.data.datasets.find((d) => d.label === "events");
+    const plug = (ch) => ch.config.plugins.find((x) => x.id === "eventLines");
+    const tip = (ch, i) => ch.options.plugins.tooltip.callbacks.label({ dataset: evDs(ch), dataIndex: i, parsed: { y: 0 } });
 
-    await t("candles: no checkbox without events_from", () => {
+    await t("candles: no event checkboxes without events_from", () => {
       const b = mount();
       candles(b, candlesData(null), { id: "c-0" }, SITE);
-      ok(!b.querySelector(".ev-toggle"), "no checkbox");
+      ok(!b.querySelector(".ev-checks"), "no checkboxes");
     });
 
-    await t("candles: checkbox loads the events widget and draws markers with shapes, tooltips and legend", async () => {
+    await t("candles: a colored checkbox per category, all off by default", async () => {
       localStorage.removeItem("dash:ui:c-1");
       const asked = [];
       setWidgetLoader(async (id) => { asked.push(id); return EVW; });
       const b = mount();
       candles(b, candlesData("us-key-events"), { id: "c-1" }, SITE);
-      const box = b.querySelector(".ev-toggle");
-      ok(box && !box.checked, "off by default");
-      let ch = Chart.getChart(b.querySelector("canvas"));
-      ok(!ch.data.datasets.some((d) => d.label.startsWith("events:")), "no markers while off");
-      eq(asked, [], "nothing fetched while off");
-      box.click();
-      await sleep(50);
+      await sleep(30);
       eq(asked, ["us-key-events"]);
+      const boxes = [...b.querySelectorAll(".ev-toggle")];
+      eq(boxes.map((x) => x.dataset.cat), ["fed", "policy", "event"]);
+      ok(boxes.every((x) => !x.checked), "off by default");
+      const sw = [...b.querySelectorAll(".ev-check .ev-line")].map((x) => x.style.borderTopColor);
+      eq(new Set(sw).size, 3, "three colors");
+      const ch = Chart.getChart(b.querySelector("canvas"));
+      ok(!evDs(ch) && !plug(ch), "nothing drawn while off");
+    });
+
+    await t("candles: dotted lines in category colors, Fed labels, tooltips, legend; per-category toggles", async () => {
+      localStorage.removeItem("dash:ui:c-2");
+      setWidgetLoader(async () => EVW);
+      const b = mount();
+      candles(b, candlesData("us-key-events"), { id: "c-2" }, SITE);
+      await sleep(30);
+      const box = (id) => b.querySelector(`.ev-toggle[data-cat="${id}"]`);
+      box("fed").click(); box("policy").click(); box("event").click();
+      let ch = Chart.getChart(b.querySelector("canvas"));
+      ok(plug(ch), "line plugin attached");
+      const idx = evDs(ch).data.map((v, i) => (v == null ? null : i)).filter((v) => v != null);
+      eq(idx.length, 3, "3M: three event days (chart:false and too-old dropped)");
+      eq(tip(ch, idx[2]).map((l) => l.trim()), ["Fed: Fed holds rates", "Policy: Tariffs on X"], "same day: both listed, with kind");
+      eq(tip(ch, idx[0]).map((l) => l.trim()), ["Fed: Fed cuts rates"]);
+      const swatch = ch.options.plugins.tooltip.callbacks.labelColor({ dataset: evDs(ch), dataIndex: idx[0] });
+      eq(swatch.backgroundColor, getComputedStyle(document.documentElement).getPropertyValue("--ev-fed").trim(), "Fed color in tooltip");
+      eq([...b.querySelectorAll(".ev-key")].map((k) => k.textContent), ["Fed", "Policy", "Event"]);
+      eq(JSON.parse(localStorage.getItem("dash:ui:c-2")).events, ["fed", "policy", "event"], "choice saved");
+
+      // what the plugin draws: count strokes and label text on a recording context
+      const calls = { stroke: 0, text: [] , colors: new Set() };
+      const ctx = ch.ctx, orig = { stroke: ctx.stroke, fillText: ctx.fillText };
+      ctx.stroke = function () { calls.stroke++; calls.colors.add(this.strokeStyle); return orig.stroke.call(this); };
+      ctx.fillText = function (txt, ...r) { calls.text.push(txt); return orig.fillText.call(this, txt, ...r); };
+      ch.draw();
+      ctx.stroke = orig.stroke; ctx.fillText = orig.fillText;
+      ok(calls.text.includes("Fed −25bp") && calls.text.includes("Fed hold"), `labels ${calls.text.filter((t) => t.startsWith("Fed"))}`);
+      ok(calls.colors.size >= 3, "lines in several colors");
+
+      box("policy").click(); box("event").click();
       ch = Chart.getChart(b.querySelector("canvas"));
-      const rowsDs = ch.data.datasets.filter((d) => d.label.startsWith("events:"));
-      eq(rowsDs.map((d) => [d.label, d.pointStyle]), [["events:0", "rectRot"], ["events:1", "triangle"], ["events:2", "circle"]],
-        "one row per category: fed diamond, policy triangle, event circle");
-      const ys = rowsDs.map((d) => d.data.find((v) => v != null));
-      ok(ys[0] > ys[1] && ys[1] > ys[2], `Fed row on top: ${ys}`);
-      const top = ch.data.datasets.find((d) => d.label === "body").data.reduce((m, r) => Math.max(m, r[1]), 0);
-      ok(ys[2] > top, "rows above the candles");
-      ok(ch.options.scales.y.max > ys[0], "inside the axis");
-      const count = (d) => d.data.filter((v) => v != null).length;
-      eq(rowsDs.map(count), [1, 1, 1], "3M: chart:false and too-old events dropped");
-      const fedRow = rowsDs[0], i = fedRow.data.findIndex((v) => v != null);
-      const tip = (d, k) => ch.options.plugins.tooltip.callbacks.label({ dataset: d, dataIndex: k, parsed: { y: d.data[k] } });
-      eq(tip(fedRow, i).map((l) => l.trim()), ["◆ Fed holds rates"]);
-      eq(tip(rowsDs[1], i).map((l) => l.trim()), ["▲ Tariffs on X"], "same day, own row");
-      const keys = [...b.querySelectorAll(".ev-key")].map((k) => k.textContent);
-      eq(keys, ["◆ Fed", "▲ Policy", "● Event"]);
-      eq(JSON.parse(localStorage.getItem("dash:ui:c-1")).events, true, "choice saved");
+      eq(tip(ch, idx[2]).map((l) => l.trim()), ["Fed: Fed holds rates"], "policy off: only Fed left");
+      eq([...b.querySelectorAll(".ev-key")].map((k) => k.textContent), ["Fed"]);
+      eq(JSON.parse(localStorage.getItem("dash:ui:c-2")).events, ["fed"]);
 
       b.querySelector('.seg button[data-key="1Y"]').click();
       ch = Chart.getChart(b.querySelector("canvas"));
-      eq(ch.data.datasets.find((d) => d.label === "events:2").data.filter((v) => v != null).length, 2, "1Y also shows the older one");
-      ok(ch.data.datasets.find((d) => d.label === "events:2").pointRadius < 5, "smaller markers on a long period");
-      eq(asked.length, 1, "cached: not refetched on period change");
-
-      box.click();
+      eq(evDs(ch).data.filter((v) => v != null).length, 2, "1Y: both Fed decisions");
+      box("fed").click();
       ch = Chart.getChart(b.querySelector("canvas"));
-      ok(!ch.data.datasets.some((d) => d.label.startsWith("events:")), "off again");
-      eq(b.querySelectorAll(".ev-key").length, 0);
+      ok(!evDs(ch), "all off: nothing drawn");
     });
 
-    await t("candles: remembered on, and a load failure is shown, not thrown", async () => {
-      localStorage.setItem("dash:ui:c-2", JSON.stringify({ events: true }));
-      setWidgetLoader(async () => { throw new Error("HTTP 404"); });
+    await t("candles: old 'on' setting means all categories; a load failure is shown, not thrown", async () => {
+      localStorage.setItem("dash:ui:c-3", JSON.stringify({ events: true }));
+      setWidgetLoader(async () => EVW);
       const b = mount();
-      candles(b, candlesData("missing-widget"), { id: "c-2" }, SITE);
-      ok(b.querySelector(".ev-toggle").checked, "remembered");
-      await sleep(50);
-      ok(b.textContent.includes("Couldn't load key events: HTTP 404"), b.textContent.slice(-200));
-      ok(Chart.getChart(b.querySelector("canvas")), "chart still drawn");
+      candles(b, candlesData("us-key-events"), { id: "c-3" }, SITE);
+      await sleep(30);
+      ok([...b.querySelectorAll(".ev-toggle")].every((x) => x.checked), "all checked");
+      ok(evDs(Chart.getChart(b.querySelector("canvas"))), "lines drawn");
+
+      setWidgetLoader(async () => { throw new Error("HTTP 404"); });
+      const f = mount();
+      candles(f, candlesData("missing-widget"), { id: "c-4" }, SITE);
+      await sleep(30);
+      ok(f.textContent.includes("Key U.S. events unavailable: HTTP 404"), f.textContent.slice(0, 200));
+      ok(Chart.getChart(f.querySelector("canvas")), "chart still drawn");
     });
 
     document.getElementById("results").textContent = JSON.stringify(results);
