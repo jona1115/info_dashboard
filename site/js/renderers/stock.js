@@ -1,16 +1,29 @@
-// Stocks / ETFs / indexes.
-// data: {range, display: "cards"|"table", groups: [{label, quotes: [{symbol, label, type, price, change, change_pct,
-//        chg_1m_pct, chg_range_pct, currency, market_time, closes}]}]}   (older data: {range, quotes})
+// Stocks / ETFs / indexes / exchange rates.
+// data: {range, display: "cards"|"table"|"tabs", groups: [{label, quotes: [{symbol, label, tab, type, price, change,
+//        change_pct, chg_1m_pct, chg_range_pct, currency, market_time, closes, wise}]}]}   (older data: {range, quotes})
 import { absTime, cssVar, el, lineChart, money, safeUrl, seriesColor, sparkline } from "../util.js";
+import { buttonGroup, uiState } from "../tabs.js";
 
 const NUM = new Intl.NumberFormat(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
-const FX = new Intl.NumberFormat(undefined, { minimumFractionDigits: 4, maximumFractionDigits: 4 });
+/** Exchange rates: 4 decimals (4.1130 MYR), fewer for big numbers (159.52 JPY). */
+export function fxDigits(v) {
+  const a = Math.abs(Number(v) || 0);
+  return a >= 1000 ? 0 : a >= 100 ? 2 : a >= 10 ? 3 : 4;
+}
+export const fx = (v, ref = v) => new Intl.NumberFormat(undefined,
+  { minimumFractionDigits: fxDigits(ref), maximumFractionDigits: fxDigits(ref) }).format(v);
+
+/** "USD/MYR" -> "USD" (Yahoo names currency pairs BASE/QUOTE). */
+export function baseCurrency(q) {
+  const m = /^([A-Z]{3})\/[A-Z]{3}$/.exec(String(q.name || "").trim());
+  return m ? m[1] : "USD";
+}
 
 function price(q) {
   if (q.price == null) return "—";
   if (q.type === "INDEX") return NUM.format(q.price);
-  if (q.type === "CURRENCY") return `${FX.format(q.price)} ${q.currency || ""}`.trim();
+  if (q.type === "CURRENCY") return `${fx(q.price)} ${q.currency || ""}`.trim();
   return q.currency === "USD" ? `$${NUM.format(q.price)}` : `${NUM.format(q.price)} ${q.currency || ""}`;
 }
 
@@ -72,7 +85,7 @@ function cards(body, groups, data, site) {
       q.stale ? el("span", { class: "tag" }, "stale") : null));
     if (q.wise && q.wise.value != null) {
       const url = safeUrl(q.wise.url);
-      const rate = `${FX.format(q.wise.value)} ${q.currency || ""}`.trim();
+      const rate = `${fx(q.wise.value, q.price ?? q.wise.value)} ${q.currency || ""}`.trim();
       body.append(el("div", { class: "alt-rate" },
         el("span", { class: "muted small" }, `${q.wise.label || "Wise"} rate`),
         url ? el("a", { href: url, target: "_blank", rel: "noopener noreferrer", class: "num" }, rate, " ↗")
@@ -81,12 +94,12 @@ function cards(body, groups, data, site) {
         q.wise.stale ? el("span", { class: "tag" }, "stale") : null));
     }
     const what = q.type === "CURRENCY"
-      ? [link(q.symbol, q.label || q.name), `: 1 USD = ${FX.format(q.price)} ${q.currency}. Change vs previous close.`]
+      ? [link(q.symbol, q.label || q.name), `: 1 ${baseCurrency(q)} = ${fx(q.price)} ${q.currency}. Change vs previous close.`]
       : [link(q.symbol, q.label || q.name), ". Change vs previous close."];
     body.append(el("p", { class: "muted small" }, ...what, ` Last update ${absTime(q.market_time, site.timezone)}.`));
     if ((q.closes || []).length > 1) {
       const fmt = q.type === "INDEX" ? (v) => NUM.format(v)
-        : q.type === "CURRENCY" ? (v) => Number(v).toFixed(3)
+        : q.type === "CURRENCY" ? (v) => Number(v).toFixed(Math.max(0, fxDigits(q.price) - 1))
         : (v) => money(v, v >= 100 ? 0 : 2, q.currency);
       lineChart(body, [{ label: `${q.symbol} close`, color: seriesColor(0), points: q.closes }], { yFormat: fmt, short: true });
       body.append(el("p", { class: "muted small" }, `Daily closes, last ${data.range}.`));
@@ -94,8 +107,31 @@ function cards(body, groups, data, site) {
   }
 }
 
+/** One card at a time with a tab per ticker (e.g. exchange rates). The first ticker is the default. */
+function tabs(body, groups, data, widget, site) {
+  const quotes = groups.flatMap((g) => g.quotes || []);
+  if (!quotes.length) {
+    body.append(el("p", { class: "muted" }, "No data."));
+    return;
+  }
+  const state = uiState(widget.id);
+  let sym = state.get("tab", quotes[0].symbol);
+  if (!quotes.some((q) => q.symbol === sym)) sym = quotes[0].symbol;
+  const area = el("div", { class: "tab-panel", role: "tabpanel" });
+  const draw = () => {
+    if (window.Chart) area.querySelectorAll("canvas").forEach((c) => window.Chart.getChart(c)?.destroy());
+    area.replaceChildren();
+    cards(area, [{ quotes: [quotes.find((q) => q.symbol === sym)] }], data, site);
+  };
+  body.append(el("div", { class: "tab-controls" },
+    buttonGroup(quotes.map((q) => ({ key: q.symbol, label: q.tab || q.label || q.symbol, title: q.label || q.name })), sym,
+      (k) => { sym = k; state.set("tab", k); draw(); }, { kind: "tabs", label: "Rate" })), area);
+  draw();
+}
+
 export function render(body, data, widget, site) {
   const groups = data.groups || [{ label: null, quotes: data.quotes || [] }];
   if (data.display === "table") table(body, groups, data, site);
+  else if (data.display === "tabs") tabs(body, groups, data, widget || {}, site);
   else cards(body, groups, data, site);
 }

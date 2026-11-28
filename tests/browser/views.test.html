@@ -8,8 +8,9 @@
   <script type="module">
     import { render as calendar, countdown, daysUntil } from "/js/renderers/calendar.js";
     import { render as summary } from "/js/renderers/summary.js";
-    import { render as stock } from "/js/renderers/stock.js";
+    import { render as stock, fx, fxDigits, baseCurrency } from "/js/renderers/stock.js";
     import { render as sentiment, zoneOf, periodFrom } from "/js/renderers/sentiment.js";
+    import { render as costco } from "/js/renderers/costco.js";
 
     const results = [];
     async function t(name, fn) {
@@ -151,10 +152,17 @@
       sentiment(b, SENT, { id: "sent-2" }, SITE);
       let ch = Chart.getChart(b.querySelector(".tab-panel canvas"));
       eq([ch.options.scales.y.min, ch.options.scales.y.max], [0, 100]);
-      eq(ch.data.datasets.map((d) => d.label), ["CNN Fear & Greed (stocks)", "Crypto Fear & Greed"]);
+      eq(ch.data.datasets.map((d) => d.label), ["CNN Fear & Greed (stocks)"], "crypto not plotted by default");
+      ok(!b.querySelector(".tab-panel .legend"), "one line: no legend");
+      ok(b.querySelector(".fg-ago").textContent.includes("Crypto 12"), "crypto reading still in the header");
       ok(ch.config.plugins.some((p) => p.id === "bands"), "zone bands plugin");
       eq(new Date(ch.options.scales.x.min).toISOString().slice(0, 10), "2026-05-25", "6M default");
-      eq(b.querySelectorAll(".tab-panel .legend > span").length, 2);
+
+      const both = mount();
+      sentiment(both, { ...SENT, chart_crypto: true }, { id: "sent-2b" }, SITE);
+      const ch2 = Chart.getChart(both.querySelector(".tab-panel canvas"));
+      eq(ch2.data.datasets.map((d) => d.label), ["CNN Fear & Greed (stocks)", "Crypto Fear & Greed"], "chart_crypto: true");
+      eq(both.querySelectorAll(".tab-panel .legend > span").length, 2);
 
       b.querySelector('.seg button[data-key="1M"]').click();
       ch = Chart.getChart(b.querySelector(".tab-panel canvas"));
@@ -166,7 +174,7 @@
       eq(ch.data.datasets.map((d) => d.label), ["VIX", "VIX 9-day", "VIX 3-month"], "SKEW is not on the VIX scale");
       eq(ch.options.scales.y.min, 0);
       ok(ch.options.scales.y.max >= 30 && ch.options.scales.y.max % 10 === 0, `vix max ${ch.options.scales.y.max}`);
-      eq(b.querySelectorAll("canvas").length, 1, "old chart replaced");
+      eq(b.querySelectorAll(".tab-panel canvas").length, 1, "old chart replaced");
 
       const again = mount();   // choices survive a refresh
       sentiment(again, SENT, { id: "sent-2" }, SITE);
@@ -183,6 +191,78 @@
       const e = mount();
       sentiment(e, { volatility: [] }, { id: "sent-4" }, SITE);
       eq(e.textContent, "No data.");
+    });
+
+
+    // ------------------------------------------------------------ exchange rates (stock, display: tabs)
+    await t("fx formatting: decimals follow the size of the rate", () => {
+      eq([4.113, 0.9142, 15.2, 159.515, 1450.3].map(fxDigits), [4, 4, 3, 2, 0]);
+      ok(/^159[.,]52$/.test(fx(159.515)) || /^159[.,]51$/.test(fx(159.515)), fx(159.515));
+      ok(/^4[.,]1130$/.test(fx(4.113)), fx(4.113));
+      eq(baseCurrency({ name: "SGD/MYR" }), "SGD");
+      eq(baseCurrency({ name: "USD/JPY" }), "USD");
+      eq(baseCurrency({ name: "Something else" }), "USD");
+    });
+
+    const fxq = (symbol, tab, name, currency, price, wiseValue) => ({
+      symbol, label: tab.replace("/", " → "), tab, name, type: "CURRENCY", currency, price, change: 0.01, change_pct: 0.2,
+      closes: Array.from({ length: 30 }, (_, i) => [`2026-10-${String(i + 1).padStart(2, "0")}`, price * (1 + i / 1000)]),
+      market_time: "2026-11-26T22:32:45Z",
+      wise: { label: "Wise", value: wiseValue, time: "2026-11-27T00:04:01Z",
+        url: `https://wise.com/us/currency-converter/${name.slice(0, 3).toLowerCase()}-to-${currency.toLowerCase()}-rate` } });
+    const FXDATA = { range: "6mo", display: "tabs", groups: [{ label: null, quotes: [
+      fxq("MYR=X", "USD/MYR", "USD/MYR", "MYR", 4.1195, 4.12069),
+      fxq("JPY=X", "USD/JPY", "USD/JPY", "JPY", 159.515, 159.54),
+      fxq("CNY=X", "USD/CNY", "USD/CNY", "CNY", 6.6449, 6.65465),
+      fxq("EUR=X", "USD/EUR", "USD/EUR", "EUR", 0.9142, 0.914495),
+      fxq("SGDMYR=X", "SGD/MYR", "SGD/MYR", "MYR", 3.1936, 3.19272)] }] };
+
+    await t("exchange-rate tabs: USD/MYR first by default, one card shown, each with Yahoo + Wise", () => {
+      localStorage.removeItem("dash:ui:fx-1");
+      const b = mount();
+      stock(b, FXDATA, { id: "fx-1" }, SITE);
+      eq([...b.querySelectorAll(".tabbar button")].map((x) => x.textContent), ["USD/MYR", "USD/JPY", "USD/CNY", "USD/EUR", "SGD/MYR"]);
+      ok(b.querySelector('.tabbar button[data-key="MYR=X"]').classList.contains("active"), "MYR default");
+      eq(b.querySelectorAll(".tab-panel .quote").length, 1, "one rate at a time");
+      eq(b.querySelectorAll(".tab-panel canvas").length, 1);
+      ok(/^4[.,]1195 MYR$/.test(b.querySelector(".price").textContent), b.querySelector(".price").textContent);
+      eq(b.querySelector(".alt-rate a").href, "https://wise.com/us/currency-converter/usd-to-myr-rate");
+
+      b.querySelector('.tabbar button[data-key="JPY=X"]').click();
+      ok(/^159[.,]5[12] JPY$/.test(b.querySelector(".price").textContent), b.querySelector(".price").textContent);
+      ok(/^159[.,]54 JPY/.test(b.querySelector(".alt-rate a").textContent), b.querySelector(".alt-rate a").textContent);
+      ok(b.textContent.includes("1 USD = 159"), "USD base");
+      eq(b.querySelector(".quote a").href, "https://finance.yahoo.com/quote/JPY%3DX/");
+      eq(b.querySelectorAll("canvas").length, 1, "previous chart replaced");
+
+      b.querySelector('.tabbar button[data-key="SGDMYR=X"]').click();
+      ok(b.textContent.includes("1 SGD = 3"), "SGD base, not USD");
+      eq(b.querySelector(".alt-rate a").href, "https://wise.com/us/currency-converter/sgd-to-myr-rate");
+
+      const again = mount();
+      stock(again, FXDATA, { id: "fx-1" }, SITE);
+      ok(again.querySelector('.tabbar button[data-key="SGDMYR=X"]').classList.contains("active"), "choice remembered");
+      const gone = mount();   // a remembered tab that no longer exists falls back to the first
+      stock(gone, { ...FXDATA, groups: [{ quotes: FXDATA.groups[0].quotes.slice(0, 2) }] }, { id: "fx-1" }, SITE);
+      ok(gone.querySelector('.tabbar button[data-key="MYR=X"]').classList.contains("active"), "fallback to first");
+      localStorage.removeItem("dash:ui:fx-1");
+    });
+
+
+    await t("costco: four charted warehouses keep table order and get four distinct colors", () => {
+      const b = mount();
+      const wh = (id, name, mi, reg) => ({ id, name, address: "x", distance_mi: mi, prices: { regular: reg, premium: reg + 0.6 } });
+      const pts = (v) => [["2026-11-22", v], ["2026-11-28", v + 0.05]];
+      costco(b, { as_of: "2026-11-28",
+        warehouses: [wh("681", "Austin", 8.9, 2.799), wh("1322", "Pflugerville", 16.6, 2.859), wh("1629", "Kyle", 17.5, 2.899),
+                     wh("1152", "Cedar Park", 18.5, 2.689)],
+        history: { "681": pts(2.75), "1152": pts(2.68), "1322": pts(2.7), "1629": pts(2.72) } });
+      eq([...b.querySelectorAll(".legend > span")].map((x) => x.textContent), ["Austin", "Pflugerville", "Kyle", "Cedar Park"]);
+      const keys = [...b.querySelectorAll("tbody .key")].map((k) => k.style.background);
+      const lines = Chart.getChart(b.querySelector("canvas")).data.datasets.map((d) => d.borderColor);
+      eq(new Set(lines).size, 4, "four colors");
+      eq(keys.map((c) => c.replace(/\s/g, "")), lines.map((c) => {
+        const n = parseInt(c.slice(1), 16); return `rgb(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255})`; }), "table keys match lines");
     });
 
     document.getElementById("results").textContent = JSON.stringify(results);

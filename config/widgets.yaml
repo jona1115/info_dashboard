@@ -53,20 +53,26 @@ widgets:
     options:
       latitude: 30.2672         # downtown Austin
       longitude: -97.7431
-      count: 5
-      chart_count: 3
+      count: 4
+      chart_count: 4            # plot all four
+      exclude: [Liberty Hill]   # too far; not collected
       window_days: 180
 
   - id: usd-myr
     type: stock
-    title: USD → MYR
+    title: Exchange Rates
     section: markets
     pinned: true
     refresh: 1h
     options:
-      tickers:                  # Yahoo: Malaysian ringgit per U.S. dollar, plus Wise's rate (link, no chart)
-        - {symbol: "MYR=X", label: USD → MYR, wise: {source: USD, target: MYR}}
+      display: tabs             # one rate at a time; the first tab is the default
       range: 6mo
+      tickers:                  # Yahoo pair (chart + day change) plus Wise's rate (link, no chart)
+        - {symbol: "MYR=X", label: USD → MYR, tab: USD/MYR, wise: {source: USD, target: MYR}}
+        - {symbol: "JPY=X", label: USD → JPY, tab: USD/JPY, wise: {source: USD, target: JPY}}
+        - {symbol: "CNY=X", label: USD → CNY, tab: USD/CNY, wise: {source: USD, target: CNY}}
+        - {symbol: "EUR=X", label: USD → EUR, tab: USD/EUR, wise: {source: USD, target: EUR}}
+        - {symbol: "SGDMYR=X", label: SGD → MYR, tab: SGD/MYR, wise: {source: SGD, target: MYR}}
 
   - id: markets
     type: stock
@@ -125,7 +131,8 @@ widgets:
     size: wide
     options:
       days: 365                 # chart history; the page offers 1M / 3M / 6M / 1Y
-      crypto: true              # also plot the crypto Fear & Greed Index (same 0-100 scale)
+      crypto: true              # show the crypto Fear & Greed reading in the header
+      chart_crypto: false       # true = also plot it on the Fear & Greed chart
       volatility:               # the first three (VIX family, same % scale) share the Volatility chart
         - {symbol: "^VIX", label: VIX, note: S&P 500 expected volatility, next 30 days}
         - {symbol: "^VIX9D", label: VIX 9-day, note: next 9 days}

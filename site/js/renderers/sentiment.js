@@ -74,7 +74,9 @@ function drawChart(area, data, view, months) {
   if (view === "fg") {
     series = [];
     if (data.cnn) series.push({ label: "CNN Fear & Greed (stocks)", color: seriesColor(0), points: data.cnn.history || [] });
-    if (data.crypto) series.push({ label: "Crypto Fear & Greed", color: seriesColor(1), points: data.crypto.history || [] });
+    if (data.crypto && data.chart_crypto) {
+      series.push({ label: "Crypto Fear & Greed", color: seriesColor(1), points: data.crypto.history || [] });
+    }
     opts = { yMin: 0, yMax: 100, yFormat: (v) => String(Math.round(v)),
       bands: FG_ZONES.map((z) => ({ ...z, color: shade(z) })) };
   } else {
@@ -92,7 +94,7 @@ function drawChart(area, data, view, months) {
   const last = series.map((s) => s.points[s.points.length - 1][0]).sort().pop();
   const from = periodFrom(last, months);
   lineChart(area, series, { ...opts, minMs: dayMs(from), maxMs: dayMs(last) });
-  area.append(legend(series));
+  if (series.length > 1) area.append(legend(series));   // one line: the tab names it
 }
 
 function componentsTable(cnn) {

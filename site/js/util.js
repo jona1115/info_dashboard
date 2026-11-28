@@ -78,7 +78,8 @@ export function cssVar(name) {
   return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 }
 
-export const seriesColor = (i) => cssVar(`--series-${(i % 3) + 1}`);
+// Categorical slots in fixed order (reference palette); a chart should not need more than four.
+export const seriesColor = (i) => cssVar(`--series-${(i % 4) + 1}`);
 
 // ---------------------------------------------------------------- charts
 

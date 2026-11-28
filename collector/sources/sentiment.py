@@ -5,7 +5,8 @@ Fear & Greed Index, and Yahoo Finance chart data for the volatility indexes.
 
 options:
   days: 365                 # history kept for the chart (the page offers 1M / 3M / 6M / 1Y)
-  crypto: true              # also plot the crypto Fear & Greed Index (same 0-100 scale)
+  crypto: true              # also read the crypto Fear & Greed Index (shown next to the CNN score)
+  chart_crypto: false       # plot it on the Fear & Greed chart too (same 0-100 scale)
   volatility:               # Yahoo symbols; the first three of the same unit share the chart tab
     - {symbol: "^VIX", label: VIX}
     - {symbol: "^VIX3M", label: VIX 3-month}
@@ -219,11 +220,14 @@ def collect(ctx: Context) -> dict:
         term = {"near": a["label"], "far": b["label"], "ratio": ratio,
                 "state": "backwardation" if ratio > 1 else "contango"}
 
+    chart_crypto = bool(o.get("chart_crypto", False))
+    if crypto and not chart_crypto:
+        crypto = {k: v for k, v in crypto.items() if k != "history"}   # not plotted: don't ship it
     for part in (cnn, crypto):   # keep the configured window only
-        if part:
+        if part and "history" in part:
             part["history"] = [p for p in part["history"] if p[0] >= since]
     for q in vol:
         q["closes"] = [p for p in q["closes"] if p[0] >= since]
 
-    return {"days": days, "cnn": cnn, "crypto": crypto, "volatility": vol, "term": term,
+    return {"days": days, "cnn": cnn, "crypto": crypto, "chart_crypto": chart_crypto, "volatility": vol, "term": term,
             "as_of": iso(datetime.now(timezone.utc))}

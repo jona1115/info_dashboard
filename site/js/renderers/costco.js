@@ -6,7 +6,9 @@ export function render(body, data) {
   const hasDiesel = whs.some((w) => w.prices && w.prices.diesel != null);
   const regs = whs.map((w) => w.prices && w.prices.regular).filter((v) => v != null);
   const low = regs.length ? Math.min(...regs) : null;
-  const charted = Object.keys(data.history || {});
+  // Charted warehouses in table order (Object.keys would sort numeric-looking store ids by number).
+  const hist = data.history || {};
+  const charted = [...whs.map((w) => w.id).filter((id) => id in hist), ...Object.keys(hist).filter((id) => !whs.some((w) => w.id === id))];
 
   const head = el("tr", {}, el("th", {}, "Warehouse"), el("th", {}, "Miles"), el("th", {}, "Regular"),
     el("th", {}, "Premium"), hasDiesel ? el("th", {}, "Diesel") : null);

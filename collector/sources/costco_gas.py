@@ -7,6 +7,7 @@ options:
   longitude: -97.7627
   count: 5              # nearest N warehouses that sell gas
   chart_count: 3        # how many of them to plot (history builds up over time)
+  exclude: [Liberty Hill]   # warehouses to skip, by city name (case-insensitive)
   window_days: 180
 """
 from __future__ import annotations
@@ -75,14 +76,15 @@ def collect(ctx: Context) -> dict:
     count = int(o.get("count", 5))
     window = int(o.get("window_days", 180))
     r = http_get(URL, params={
-        "langId": -1, "storeId": 10301, "numOfWarehouses": max(count, 5), "hasGas": "true",
+        "langId": -1, "storeId": 10301, "numOfWarehouses": max(count + len(o.get("exclude") or []), 5), "hasGas": "true",
         "populateWarehouseDetails": "true", "latitude": lat, "longitude": lon, "countryCode": "US",
     }, browser=True, headers={"Accept": "application/json, text/plain, */*", "Referer": "https://www.costco.com/warehouse-locations"})
     try:
         payload = r.json()
     except ValueError:
         raise CollectError("Costco returned a non-JSON page (probably a bot check)")
-    whs = [w for w in parse_locator(payload) if w["prices"]][:count]
+    skip = {str(x).strip().lower() for x in o.get("exclude") or []}
+    whs = [w for w in parse_locator(payload) if w["prices"] and w["name"].lower() not in skip][:count]
     if not whs:
         raise CollectError("no warehouses with gas prices in response")
 

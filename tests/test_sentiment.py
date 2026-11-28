@@ -64,6 +64,11 @@ def test_collect_all_parts(monkeypatch, ctx):
     monkeypatch.setattr(c, "today", lambda: date(2026, 11, 26))
     d = sen.collect(c)
     assert d["cnn"]["score"] == 15.0 and d["crypto"]["score"] == 12.0
+    assert d["chart_crypto"] is False and "history" not in d["crypto"]     # not plotted: history not shipped
+    c2 = ctx({"days": 365, "chart_crypto": True, "volatility": ["^VIX"]})
+    monkeypatch.setattr(c2, "today", lambda: date(2026, 11, 26))
+    d2 = sen.collect(c2)
+    assert d2["chart_crypto"] is True and len(d2["crypto"]["history"]) == 4
     assert [(q["symbol"], q["label"], q["note"]) for q in d["volatility"]] == [
         ("^VIX", "^VIX", None), ("^VIX3M", "VIX 3-month", "3 months")]
     assert "extra" not in d["volatility"][0]

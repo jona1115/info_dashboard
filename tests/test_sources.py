@@ -576,3 +576,33 @@ def test_wise_rate_parse_and_fallback(monkeypatch, ctx):
     assert q["wise"]["value"] == 4.1155 and q["wise"]["stale"] and any("Wise" in x for x in c.warnings)
     q = stock.collect(ctx(opts))["groups"][0]["quotes"][0]            # no previous value: just omitted
     assert "wise" not in q and q["price"] == 4.113
+
+
+def test_costco_exclude_by_name(fake_http, ctx, monkeypatch):
+    calls = []
+    fake_http(costco_gas, {"costco.com": "costco.json"}, calls)
+    c = ctx({"latitude": 30.29, "longitude": -97.77, "count": 2, "chart_count": 2, "exclude": ["cedar park"]}, wid="costco")
+    monkeypatch.setattr(c, "today", lambda: date(2026, 11, 22))
+    data = costco_gas.collect(c)
+    assert [w["name"] for w in data["warehouses"]] == ["Austin", "Kyle"]        # Cedar Park skipped, next one fills in
+    assert set(data["history"]) == {"681", "1629"}
+    assert not any(s.startswith("1152:") for s in c.history().names())           # excluded: nothing recorded
+    assert calls[0][1]["numOfWarehouses"] == 5
+
+
+def test_stock_tabs_display_and_tab_labels(monkeypatch, ctx):
+    import json
+    base = json.loads(fixture_bytes("yahoo.json"))
+    monkeypatch.setattr(stock, "fetch_quote", lambda s, rng: {**stock.parse_chart(base), "symbol": "USD" + s})
+    monkeypatch.setattr(stock, "fetch_wise", lambda s, t: {"label": "Wise", "value": 1.5, "time": None, "url": f"u/{s}-{t}"})
+    monkeypatch.setattr(stock.time, "sleep", lambda s: None)
+    d = stock.collect(ctx({"display": "tabs", "tickers": [
+        {"symbol": "MYR=X", "label": "USD → MYR", "tab": "USD/MYR", "wise": {"source": "usd", "target": "myr"}},
+        {"symbol": "SGDMYR=X", "label": "SGD → MYR", "wise": {"source": "SGD", "target": "MYR"}}]}))
+    assert d["display"] == "tabs"
+    q1, q2 = d["groups"][0]["quotes"]
+    assert (q1["tab"], q1["wise"]["url"]) == ("USD/MYR", "u/USD-MYR")
+    assert "tab" not in q2 and q2["wise"]["url"] == "u/SGD-MYR"
+    assert (q1["symbol"], q2["symbol"]) == ("MYR=X", "SGDMYR=X")       # configured symbol, not Yahoo's alias
+    with pytest.raises(CollectError, match="cards, table or tabs"):
+        stock.collect(ctx({"display": "grid", "tickers": ["X"]}))

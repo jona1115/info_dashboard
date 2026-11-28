@@ -128,6 +128,7 @@ def collect(ctx: Context) -> dict:
             time.sleep(0.25)
         try:
             q = fetch_ohlc(t["symbol"])
+            q["symbol"] = t["symbol"]   # the configured symbol is the id (Yahoo may report another alias)
             closes = [c[4] for c in q["candles"]]
             q["ma"] = {str(n): sma(closes, n) for n in mas}
             ok += 1

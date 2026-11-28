@@ -6,10 +6,12 @@ options:
   groups: [{label: Indexes, tickers: [...]}, {label: Funds, tickers: [...]}]
   range: 6mo          # 1mo, 3mo, 6mo, 1y, 2y, 5y
   display: cards      # cards (big price + chart each) | table (compact rows with sparklines)
+                      # | tabs (one card at a time, a tab per ticker; first ticker is the default)
   sort: none          # none | day  (table rows by today's % change, best first)
 
 A currency ticker can also show Wise's rate (number + link, no chart):
-  tickers: [{symbol: "MYR=X", label: USD → MYR, wise: {source: USD, target: MYR}}]
+  tickers: [{symbol: "MYR=X", label: USD → MYR, tab: MYR, wise: {source: USD, target: MYR}}]
+  (tab: the short name on its tab when display is tabs; defaults to label)
 """
 from __future__ import annotations
 
@@ -152,8 +154,8 @@ def collect(ctx: Context) -> dict:
     if rng not in RANGES:
         raise CollectError(f"range must be one of {sorted(RANGES)}")
     display = o.get("display", "cards")
-    if display not in ("cards", "table"):
-        raise CollectError("display must be cards or table")
+    if display not in ("cards", "table", "tabs"):
+        raise CollectError("display must be cards, table or tabs")
     prev = {}
     for g in (ctx.previous or {}).get("groups", []):
         for q in g.get("quotes", []):
@@ -167,6 +169,7 @@ def collect(ctx: Context) -> dict:
             first = False
             try:
                 q = fetch_quote(t["symbol"], rng)
+                q["symbol"] = t["symbol"]   # the configured symbol is the id (Yahoo may answer CNY=X as USDCNY=X)
                 ok += 1
             except Exception as e:  # noqa: BLE001
                 ctx.warn(str(e))
@@ -174,6 +177,8 @@ def collect(ctx: Context) -> dict:
                     continue
                 q = {**prev[t["symbol"]], "stale": True}
             q["label"] = t.get("label") or q.get("name") or t["symbol"]
+            if t.get("tab"):
+                q["tab"] = str(t["tab"])
             wise = t.get("wise")
             if wise:
                 try:
