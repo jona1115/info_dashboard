@@ -24,6 +24,8 @@ site:
     - {id: news, title: News}
     - {id: sports, title: Sports}
     - {id: gas, title: Gas Prices}
+  # Default order of Home (pinned widgets); pinned widgets not listed follow in config order.
+  home_order: [gas-aaa, costco-gas, usd-myr, markets, key-dates]
 
 widgets:
   - id: gas-aaa
@@ -121,7 +123,7 @@ widgets:
         - {symbol: INTC, label: INTC}
       ma: [20, 50, 200]         # simple moving averages of the daily close
       periods: [1W, 1M, 3M, 6M, YTD, 1Y]     # MTD is also available
-      default_period: 3M
+      default_period: YTD
 
   - id: market-sentiment
     type: sentiment
@@ -131,6 +133,7 @@ widgets:
     size: wide
     options:
       days: 365                 # chart history; the page offers 1M / 3M / 6M / 1Y
+      default_period: 1Y
       crypto: true              # show the crypto Fear & Greed reading in the header
       chart_crypto: false       # true = also plot it on the Fear & Greed chart
       volatility:               # the first three (VIX family, same % scale) share the Volatility chart
@@ -196,6 +199,7 @@ widgets:
     type: calendar
     title: Key Dates
     section: markets
+    pinned: true
     refresh: 12h
     options:
       horizon_days: 90
@@ -352,6 +356,20 @@ widgets:
         - url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
           source: The Verge
 
+  - id: isu-sports
+    type: espn_team
+    title: Iowa State Cyclones · Scores
+    section: sports
+    refresh: 30m
+    size: wide
+    options:
+      team_id: 66               # ESPN's id for Iowa State
+      recent: 3                 # last 3 finals per sport; live games always shown
+      sports:
+        - {label: Football, path: football/college-football, periods: 4}
+        - {label: Men's Basketball, path: basketball/mens-college-basketball, periods: 2}
+        - {label: Women's Basketball, path: basketball/womens-college-basketball, periods: 4}
+
   - id: sports-news
     type: espn_news
     title: Sports · Game Results
@@ -379,20 +397,6 @@ widgets:
           rss: ["https://news.google.com/rss/search?q=Olympics+when:2d&hl=en-US&gl=US&ceid=US:en"]
           require: ['olympi', '\b(wins?|won|beats?|gold|silver|bronze|medals?|final|record)\b']
           active: [[2028-07-14, 2028-07-30]]   # LA 2028; add the next Games' dates here
-
-  - id: isu-sports
-    type: espn_team
-    title: Iowa State Cyclones · Scores
-    section: sports
-    refresh: 30m
-    size: wide
-    options:
-      team_id: 66               # ESPN's id for Iowa State
-      recent: 3                 # last 3 finals per sport; live games always shown
-      sports:
-        - {label: Football, path: football/college-football, periods: 4}
-        - {label: Men's Basketball, path: basketball/mens-college-basketball, periods: 2}
-        - {label: Women's Basketball, path: basketball/womens-college-basketball, periods: 4}
 
   - id: fpga-venues
     type: crossref

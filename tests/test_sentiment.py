@@ -65,6 +65,10 @@ def test_collect_all_parts(monkeypatch, ctx):
     d = sen.collect(c)
     assert d["cnn"]["score"] == 15.0 and d["crypto"]["score"] == 12.0
     assert d["chart_crypto"] is False and "history" not in d["crypto"]     # not plotted: history not shipped
+    assert d["default_period"] == "6M"
+    c3 = ctx({"default_period": "1y", "volatility": ["^VIX"]})
+    monkeypatch.setattr(c3, "today", lambda: date(2026, 11, 26))
+    assert sen.collect(c3)["default_period"] == "1Y"
     c2 = ctx({"days": 365, "chart_crypto": True, "volatility": ["^VIX"]})
     monkeypatch.setattr(c2, "today", lambda: date(2026, 11, 26))
     d2 = sen.collect(c2)
@@ -100,3 +104,5 @@ def test_collect_keeps_last_good_parts_on_failure(monkeypatch, ctx):
         sen.collect(ctx({"volatility": ["^VIX"]}))
     with pytest.raises(CollectError, match="days"):
         sen.collect(ctx({"days": 5}))
+    with pytest.raises(CollectError, match="default_period"):
+        sen.collect(ctx({"default_period": "2Y"}))

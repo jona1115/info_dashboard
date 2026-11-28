@@ -146,8 +146,9 @@ export function render(body, data, widget) {
   if (vol.length) views.push({ key: "vol", label: "Volatility (VIX)" });
   let view = state.get("view", views[0].key);
   if (!views.some((v) => v.key === view)) view = views[0].key;
-  let period = state.get("period", "6M");
-  if (!PERIODS.some(([p]) => p === period)) period = "6M";
+  const fallback = PERIODS.some(([p]) => p === data.default_period) ? data.default_period : "6M";
+  let period = state.get("period", fallback);
+  if (!PERIODS.some(([p]) => p === period)) period = fallback;
   const months = () => PERIODS.find(([p]) => p === period)[1];
 
   const area = el("div", { class: "tab-panel", role: "tabpanel" });

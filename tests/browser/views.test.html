@@ -158,6 +158,12 @@
       ok(ch.config.plugins.some((p) => p.id === "bands"), "zone bands plugin");
       eq(new Date(ch.options.scales.x.min).toISOString().slice(0, 10), "2026-05-25", "6M default");
 
+      const yr = mount();   // config default period, until the visitor picks one
+      localStorage.removeItem("dash:ui:sent-yr");
+      sentiment(yr, { ...SENT, default_period: "1Y" }, { id: "sent-yr" }, SITE);
+      ok(yr.querySelector('.seg button[data-key="1Y"]').classList.contains("active"), "1Y from config");
+      sentiment(mount(), { ...SENT, default_period: "5Y" }, { id: "sent-bad" }, SITE);
+
       const both = mount();
       sentiment(both, { ...SENT, chart_crypto: true }, { id: "sent-2b" }, SITE);
       const ch2 = Chart.getChart(both.querySelector(".tab-panel canvas"));

@@ -5,6 +5,7 @@ Fear & Greed Index, and Yahoo Finance chart data for the volatility indexes.
 
 options:
   days: 365                 # history kept for the chart (the page offers 1M / 3M / 6M / 1Y)
+  default_period: 6M        # the chart's period until a visitor picks another (1M, 3M, 6M or 1Y)
   crypto: true              # also read the crypto Fear & Greed Index (shown next to the CNN score)
   chart_crypto: false       # plot it on the Fear & Greed chart too (same 0-100 scale)
   volatility:               # Yahoo symbols; the first three of the same unit share the chart tab
@@ -165,6 +166,9 @@ def collect(ctx: Context) -> dict:
     days = int(o.get("days", 365))
     if not 30 <= days <= 1500:
         raise CollectError("options.days must be between 30 and 1500")
+    default_period = str(o.get("default_period", "6M")).upper()
+    if default_period not in ("1M", "3M", "6M", "1Y"):
+        raise CollectError("options.default_period must be 1M, 3M, 6M or 1Y")
     since = (ctx.today() - timedelta(days=days)).isoformat()
     prev = ctx.previous or {}
     parts_ok = 0
@@ -229,5 +233,5 @@ def collect(ctx: Context) -> dict:
     for q in vol:
         q["closes"] = [p for p in q["closes"] if p[0] >= since]
 
-    return {"days": days, "cnn": cnn, "crypto": crypto, "chart_crypto": chart_crypto, "volatility": vol, "term": term,
+    return {"days": days, "default_period": default_period, "cnn": cnn, "crypto": crypto, "chart_crypto": chart_crypto, "volatility": vol, "term": term,
             "as_of": iso(datetime.now(timezone.utc))}
