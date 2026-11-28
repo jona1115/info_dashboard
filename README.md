@@ -38,6 +38,8 @@ GitHub Actions (every 30 min)                       GitHub Pages
 | ai-news | `rss` | Google News + TechCrunch AI + The Verge AI, U.S. publishers only (`source_include`) |
 | sports-news | `espn_news` | Game results only (ESPN "Recap" articles) for NFL, NBA, NCAA football & basketball, FIFA/international and club soccer, MLB, NHL; Olympics (Google News) only during the Games; leagues with no recent games are hidden |
 | isu-sports | `espn_team` | Iowa State football, men's and women's basketball: final and quarter/half scores, live games (ESPN) |
+| conf-deadlines | `conf_deadlines` | Paper deadlines for FPGA, FCCM, FPL, FPT, ARITH, SC, DAC, ICCAD, DATE, ISCA, MICRO, HPCA, ASPLOS, Hot Chips, ASAP, ICCD, soonest first, with countdown, abstract deadline, track, dates and place. Data from ccf-deadlines (GitHub) or the EasyChair call (FPL, ARITH); when the next call isn't out yet, last year's date + 1 year, marked est. Research tab |
+| research-news | `rss` | Latest from Nature, Science (news + journal), IEEE Spectrum, Nature Electronics, Cell and PNAS (journal housekeeping like corrections filtered out). Research tab |
 | fpga-venues | `crossref` | Newest TRETS articles and FPL / FPT proceedings papers (Crossref) |
 | fpga-arxiv | `arxiv` | Newest FPGA/ASIC preprints on arXiv |
 | fpga-news | `rss` | Google News for FPGA / ASIC chip news (filters out Australia's ASIC regulator) |

@@ -254,3 +254,13 @@ li.ev-fed .ev-what { font-weight: 600; }
 .ev-key { color: var(--ink-2); }
 .ev-key .sw.ev-line { margin-right: 5px; }
 @media (max-width: 480px) { ul.ev li { grid-template-columns: 58px 1fr; } .ev-tag { display: none; } }
+
+/* conference deadlines */
+table.dl td { vertical-align: top; }
+table.dl td:first-child { white-space: normal; min-width: 140px; }
+table.dl td.dl-conf { white-space: normal; color: var(--ink-2); font-size: 12px; text-align: left; }
+table.dl th:last-child { text-align: left; }
+table.dl td.dl-left { color: var(--ink-2); font-size: 12px; }
+table.dl tr.dl-soon td.dl-left { color: var(--down); font-weight: 600; }
+table.dl tr.dl-est td { color: var(--muted); }
+table.dl tr.dl-est td a { color: var(--ink-2); }

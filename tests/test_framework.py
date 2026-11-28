@@ -234,10 +234,13 @@ def test_real_config_sections():
     pinned = [w["id"] for w in cfg["widgets"] if w["pinned"]]
     assert pinned == ["gas-aaa", "costco-gas", "usd-myr", "markets", "key-dates"]
     assert cfg["site"]["home_order"] == ["gas-aaa", "costco-gas", "usd-myr", "markets", "key-dates"]
+    assert [x["id"] for x in cfg["site"]["sections"]] == ["home", "markets", "gas", "news", "sports", "research"]
+    research = [w["id"] for w in cfg["widgets"] if w["section"] == "research"]
+    assert research == ["conf-deadlines", "research-news", "fpga-venues", "fpga-arxiv", "fpga-news"]
+    assert not any(w["pinned"] for w in cfg["widgets"] if w["section"] == "research")
     sports = [w["id"] for w in cfg["widgets"] if w["section"] == "sports"]
     assert sports == ["isu-sports", "sports-news"]
-    assert {w["section"] for w in cfg["widgets"]} == {"markets", "news", "sports", "gas"}
-    assert [s["id"] for s in cfg["site"]["sections"]] == ["home", "markets", "news", "sports", "gas"]
+    assert {w["section"] for w in cfg["widgets"]} == {"markets", "news", "sports", "gas", "research"}
     assert not [w["id"] for w in cfg["widgets"] if w["section"] in ("news", "sports") and w["pinned"]],         "no news/sports widget pinned by default"
     assert next(w for w in cfg["widgets"] if w["id"] == "isu-sports")["section"] == "sports"
     assert "intc-stock" not in {w["id"] for w in cfg["widgets"]}

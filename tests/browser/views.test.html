@@ -11,6 +11,7 @@
     import { render as stock, fx, fxDigits, baseCurrency } from "/js/renderers/stock.js";
     import { render as sentiment, zoneOf, periodFrom } from "/js/renderers/sentiment.js";
     import { render as costco } from "/js/renderers/costco.js";
+    import { render as deadlines, timeLeft } from "/js/renderers/deadlines.js";
 
     const results = [];
     async function t(name, fn) {
@@ -269,6 +270,41 @@
       eq(new Set(lines).size, 4, "four colors");
       eq(keys.map((c) => c.replace(/\s/g, "")), lines.map((c) => {
         const n = parseInt(c.slice(1), 16); return `rgb(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255})`; }), "table keys match lines");
+    });
+
+
+    await t("deadlines: time left wording", () => {
+      const now = Date.parse("2026-11-28T12:00:00Z");
+      eq(timeLeft("2026-11-28T20:00:00Z", now), "in 8 h");
+      eq(timeLeft("2026-11-30T00:00:00Z", now), "tomorrow");
+      eq(timeLeft("2026-12-13T11:59:59Z", now), "in 14 days");
+      eq(timeLeft("2027-06-20T11:59:59Z", now), "in 7 months");
+      eq(timeLeft("2026-11-01T00:00:00Z", now), "closed");
+    });
+
+    await t("deadlines: real rows first with countdown, estimates muted with ~month and last year's date", () => {
+      const soon = new Date(Date.now() + 5 * 86400000), later = new Date(Date.now() + 40 * 86400000);
+      const d = (x) => x.toISOString().slice(0, 10);
+      const b = mount();
+      deadlines(b, { items: [
+        { name: "ISCA", description: "Intl. Symposium on Computer Architecture", rank: { ccf: "A", core: "A*" },
+          deadline: soon.toISOString(), deadline_local: d(soon), abstract_local: d(new Date(soon - 7 * 86400000)),
+          tz: "AoE", comment: "Industry Track", link: "https://iscaconf.org/", conf_date: "June 5-9, 2027", place: "Atlanta, USA", estimated: false },
+        { name: "FCCM", deadline: later.toISOString(), deadline_local: d(later), tz: "AoE", link: "javascript:alert(1)", estimated: false },
+        { name: "FPL", deadline: "2027-04-04T11:59:59Z", deadline_local: "2027-04-03", tz: "AoE", estimated: true,
+          based_on: "2026-04-03", link: "https://2026.fpl.org/", stale: true }] }, {}, SITE);
+      const rows = [...b.querySelectorAll("tbody tr")];
+      eq(rows.length, 3);
+      ok(rows[0].classList.contains("dl-soon") && /in [45] days/.test(rows[0].querySelector(".dl-left").textContent), "soon highlighted");
+      ok(rows[0].textContent.includes("CORE A* · CCF A") && rows[0].textContent.includes("Industry Track"), rows[0].textContent);
+      ok(rows[0].textContent.includes("abstract") && rows[0].textContent.includes("June 5-9, 2027 · Atlanta, USA"), "abstract + where");
+      eq(rows[0].querySelector("a").href, "https://iscaconf.org/");
+      ok(!rows[1].querySelector("a") && !rows[1].classList.contains("dl-soon"), "unsafe link dropped; 40 days not highlighted");
+      ok(rows[2].classList.contains("dl-est"), "estimate muted");
+      ok(/^~Apr 2027/.test(rows[2].children[1].textContent) && rows[2].textContent.includes("est."), rows[2].children[1].textContent);
+      ok(rows[2].textContent.includes("last year Apr 3, 2026"), "based on last year");
+      eq(rows[2].querySelector(".dl-left").textContent, "", "no countdown for an estimate");
+      ok(rows[2].textContent.includes("stale"), "stale tag");
     });
 
     document.getElementById("results").textContent = JSON.stringify(results);

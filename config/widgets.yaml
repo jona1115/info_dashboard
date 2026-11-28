@@ -21,9 +21,10 @@ site:
   sections:
     - {id: home, title: Home}
     - {id: markets, title: Markets & Economy}
+    - {id: gas, title: Gas Prices}
     - {id: news, title: News}
     - {id: sports, title: Sports}
-    - {id: gas, title: Gas Prices}
+    - {id: research, title: Research}
   # Default order of Home (pinned widgets); pinned widgets not listed follow in config order.
   home_order: [gas-aaa, costco-gas, usd-myr, markets, key-dates]
 
@@ -444,10 +445,65 @@ widgets:
           require: ['olympi', '\b(wins?|won|beats?|gold|silver|bronze|medals?|final|record)\b']
           active: [[2028-07-14, 2028-07-30]]   # LA 2028; add the next Games' dates here
 
+  - id: conf-deadlines
+    type: conf_deadlines
+    title: Conference Deadlines · FPGA / ASIC / Architecture
+    section: research
+    refresh: 12h
+    size: wide
+    options:
+      # ccfddl: file under github.com/ccfddl/ccf-deadlines/conference/ (DS = architecture & systems)
+      # easychair: the call-for-papers slug, for conferences ccf-deadlines doesn't track
+      conferences:
+        - {name: FPGA, ccfddl: DS/fpga}
+        - {name: FCCM, ccfddl: DS/fccm}
+        - {name: FPL, easychair: "fpl{year}"}
+        - {name: FPT, ccfddl: DS/fpt}
+        - {name: ARITH, easychair: "ARITH{year}"}
+        - {name: SC, ccfddl: DS/sc}
+        - {name: DAC, ccfddl: DS/dac}
+        - {name: ICCAD, ccfddl: DS/iccad}
+        - {name: DATE, ccfddl: DS/date}
+        - {name: ISCA, ccfddl: DS/isca}
+        - {name: MICRO, ccfddl: DS/micro}
+        - {name: HPCA, ccfddl: DS/hpca}
+        - {name: ASPLOS, ccfddl: DS/asplos}
+        - {name: Hot Chips, ccfddl: DS/hotchips}
+        - {name: ASAP, ccfddl: DS/asap}
+        - {name: ICCD, ccfddl: DS/iccd}
+
+  - id: research-news
+    type: rss
+    title: Research News · Nature, Science, IEEE & more
+    section: research
+    refresh: 3h
+    size: wide
+    options:
+      max_items: 5
+      max_age_days: 10
+      # journal housekeeping, not news
+      exclude: ['^(author|publisher)?\s*correction', '^erratum', '^retraction', '^expression of concern',
+                '^in this issue', '^this week in', 'books in brief', '^daily briefing', '^editorial expression']
+      groups:
+        - label: Nature
+          feeds: [{url: "https://www.nature.com/nature.rss", source: Nature}]
+        - label: Science
+          feeds:
+            - {url: "https://www.science.org/rss/news_current.xml", source: Science News}
+            - {url: "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science", source: Science}
+        - label: IEEE Spectrum
+          feeds: [{url: "https://spectrum.ieee.org/feeds/feed.rss", source: IEEE Spectrum}]
+        - label: Nature Electronics
+          feeds: [{url: "https://www.nature.com/natelectron.rss", source: Nature Electronics}]
+        - label: Cell & PNAS
+          feeds:
+            - {url: "https://www.cell.com/cell/current.rss", source: Cell}
+            - {url: "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=pnas", source: PNAS}
+
   - id: fpga-venues
     type: crossref
     title: FPGA Research · TRETS / FPL / FPT
-    section: news
+    section: research
     refresh: 1d
     size: wide
     options:
@@ -465,7 +521,7 @@ widgets:
   - id: fpga-arxiv
     type: arxiv
     title: FPGA / ASIC Preprints · arXiv
-    section: news
+    section: research
     refresh: 6h
     options:
       query: '(cat:cs.AR OR cat:eess.SP OR cat:cs.LG) AND (abs:FPGA OR abs:ASIC OR ti:FPGA OR ti:ASIC)'
@@ -474,7 +530,7 @@ widgets:
   - id: fpga-news
     type: rss
     title: FPGA / ASIC Industry News
-    section: news
+    section: research
     refresh: 3h
     options:
       max_items: 10
