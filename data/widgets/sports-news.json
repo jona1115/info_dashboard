@@ -1,0 +1,191 @@
+{
+ "id": "sports-news",
+ "title": "Sports · Game Results",
+ "type": "espn_news",
+ "view": "list",
+ "config_hash": "170a4d8a1c95",
+ "attempted": "2026-12-05T20:55:05Z",
+ "status": "ok",
+ "updated": "2026-12-05T20:55:05Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "NBA",
+    "items": [
+     {
+      "title": "Wembanyama scores 40 to lead the Spurs to a 129-122 win over the Mavericks in NBA Cup quarterfinals",
+      "url": "https://www.espn.com/nba/recap?gameId=401909451",
+      "source": "ESPN",
+      "date": "2026-12-05T07:16:36Z"
+     },
+     {
+      "title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
+      "url": "https://www.espn.com/nba/recap?gameId=401909450",
+      "source": "ESPN",
+      "date": "2026-12-05T05:48:32Z"
+     },
+     {
+      "title": "Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz",
+      "url": "https://www.espn.com/nba/recap?gameId=401910089",
+      "source": "ESPN",
+      "date": "2026-12-04T05:46:32Z"
+     },
+     {
+      "title": "Allen and Mitchell each score 22 as the Cavaliers beat the Bulls 116-104 to end their 4-game skid",
+      "url": "https://www.espn.com/nba/recap?gameId=401910087",
+      "source": "ESPN",
+      "date": "2026-12-04T03:54:42Z"
+     },
+     {
+      "title": "Heat erase 16-point deficit on Thompson's big night, top Wizards 125-121 for 14th win in 17 games",
+      "url": "https://www.espn.com/nba/recap?gameId=401910086",
+      "source": "ESPN",
+      "date": "2026-12-04T03:11:34Z"
+     }
+    ]
+   },
+   {
+    "label": "NCAA Football",
+    "items": [
+     {
+      "title": "Gio Lopez and No. 7 Wake Forest battle back to beat No. 4 Miami 34-31 for ACC title, CFP berth",
+      "url": "https://www.espn.com/ncf/recap?gameId=401858318",
+      "source": "ESPN",
+      "date": "2026-12-05T20:36:32Z"
+     },
+     {
+      "title": "JD Pickles accounts for 4 TDs, Mercer rolls past North Dakota 55-14 in FCS playoffs",
+      "url": "https://www.espn.com/ncf/recap?gameId=401934104",
+      "source": "ESPN",
+      "date": "2026-12-05T20:23:32Z"
+     },
+     {
+      "title": "New Mexico wins Mountain West Conference championship 30-27 after NDSU misses late field goal",
+      "url": "https://www.espn.com/ncf/recap?gameId=401874049",
+      "source": "ESPN",
+      "date": "2026-12-05T14:32:32Z"
+     },
+     {
+      "title": "Utah, Devon Dampier rally for 34-33 win over Texas Tech on TD with 3 seconds left for Big 12 title",
+      "url": "https://www.espn.com/ncf/recap?gameId=401869533",
+      "source": "ESPN",
+      "date": "2026-12-05T07:20:32Z"
+     },
+     {
+      "title": "No. 23 Boise State beats San Diego State 28-17 in Pac-12 title game to likely wrap up playoff spot",
+      "url": "https://www.espn.com/ncf/recap?gameId=401869542",
+      "source": "ESPN",
+      "date": "2026-12-05T06:31:32Z"
+     }
+    ]
+   },
+   {
+    "label": "NCAA Basketball",
+    "items": [
+     {
+      "title": "Williamson and Rhode Island knock off Providence 75-71",
+      "url": "https://www.espn.com/ncb/recap?gameId=401909538",
+      "source": "ESPN",
+      "date": "2026-12-05T20:49:33Z"
+     },
+     {
+      "title": "Youngstown State earns 69-59 victory over Robert Morris",
+      "url": "https://www.espn.com/ncb/recap?gameId=401919213",
+      "source": "ESPN",
+      "date": "2026-12-05T20:43:46Z"
+     },
+     {
+      "title": "Roberts' 18 help Western Carolina beat Citadel 69-48",
+      "url": "https://www.espn.com/ncb/recap?gameId=401911820",
+      "source": "ESPN",
+      "date": "2026-12-05T20:43:38Z"
+     },
+     {
+      "title": "Pagotto's 21 lead Northern Kentucky over Detroit Mercy 69-63",
+      "url": "https://www.espn.com/ncb/recap?gameId=401919210",
+      "source": "ESPN",
+      "date": "2026-12-05T20:43:36Z"
+     },
+     {
+      "title": "Queens defeats Gardner-Webb 86-75",
+      "url": "https://www.espn.com/ncb/recap?gameId=401911397",
+      "source": "ESPN",
+      "date": "2026-12-05T20:43:34Z"
+     }
+    ]
+   },
+   {
+    "label": "Soccer · Clubs",
+    "items": [
+     {
+      "title": "Man United record much-needed win over Coventry after day of fan protests",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879210",
+      "source": "ESPN",
+      "date": "2026-12-05T20:45:42Z"
+     },
+     {
+      "title": "Aston Villa come back from three down to keep Crystal Palace waiting for win",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879215",
+      "source": "ESPN",
+      "date": "2026-12-05T17:24:17Z"
+     },
+     {
+      "title": "Dominic Calvert-Lewin continues fine form with double as Leeds beat Ipswich",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879211",
+      "source": "ESPN",
+      "date": "2026-12-05T17:13:34Z"
+     },
+     {
+      "title": "Hull stun Bournemouth with 2-0 win to end the Cherries' 12-match unbeaten streak",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879216",
+      "source": "ESPN",
+      "date": "2026-12-05T17:05:20Z"
+     },
+     {
+      "title": "Chelsea ease to 3-0 victory as Bradley Barcola sees red for Liverpool",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879213",
+      "source": "ESPN",
+      "date": "2026-12-05T15:54:04Z"
+     }
+    ]
+   },
+   {
+    "label": "NHL",
+    "items": [
+     {
+      "title": "Cutter Gauthier scores 25th goal of the season, helping the Ducks beat the Kraken 7-4",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892858",
+      "source": "ESPN",
+      "date": "2026-12-05T05:52:33Z"
+     },
+     {
+      "title": "Zach Benson has 2 goals and 2 assists in the Sabres' 6-4 victory over the Canucks",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892857",
+      "source": "ESPN",
+      "date": "2026-12-05T04:55:33Z"
+     },
+     {
+      "title": "Snuggerud, Hofer spark the Blues in a 3-0 win over the Blackhawks",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892856",
+      "source": "ESPN",
+      "date": "2026-12-05T03:46:42Z"
+     },
+     {
+      "title": "Marchment scores twice to help the Sharks beat the Islanders 3-2",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892855",
+      "source": "ESPN",
+      "date": "2026-12-05T02:44:48Z"
+     },
+     {
+      "title": "Wild goalie Jesper Wallstedt scores in 5-3 victory over the Kings",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892854",
+      "source": "ESPN",
+      "date": "2026-12-04T06:16:33Z"
+     }
+    ]
+   }
+  ]
+ }
+}

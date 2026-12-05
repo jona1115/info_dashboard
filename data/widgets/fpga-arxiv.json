@@ -1,0 +1,91 @@
+{
+ "id": "fpga-arxiv",
+ "title": "FPGA / ASIC Preprints · arXiv",
+ "type": "arxiv",
+ "view": "list",
+ "config_hash": "0582f65419a0",
+ "attempted": "2026-12-05T20:55:09Z",
+ "status": "ok",
+ "updated": "2026-12-05T20:55:09Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "An Open-Source CMOS ASIC for I/Q Based Electrode-Skin Impedance Mismatch Extraction",
+      "url": "https://arxiv.org/abs/2612.05793v1",
+      "source": "arXiv eess.SY",
+      "date": "2026-12-03T14:25:38Z",
+      "meta": "Imasha Nethmal, Lohan Atapattu, Erandee Jayathilaka et al."
+     },
+     {
+      "title": "Design and Evaluation of Mamba Inference on a Programmable CGLA",
+      "url": "https://arxiv.org/abs/2612.05664v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-03T13:18:28Z",
+      "meta": "Takuto Ando, Yasuhiko Nakashima"
+     },
+     {
+      "title": "Hardware and Software Implementation of Image Security Algorithms With AI-ML Integration : A Comprehensive Survey",
+      "url": "https://arxiv.org/abs/2612.05126v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-03T07:08:56Z",
+      "meta": "Poulomi Ghosh, Sudip Ghosh, Hafizur Rahaman"
+     },
+     {
+      "title": "NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation",
+      "url": "https://arxiv.org/abs/2612.04296v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-02T18:32:16Z",
+      "meta": "Michail Rontionov, Francisco Ayala Le Brun, Nassim Beladel et al."
+     },
+     {
+      "title": "In-Network PTP: Offloading IEEE-1588 to SmartNIC for Heterogeneous Cloud Environments",
+      "url": "https://arxiv.org/abs/2612.04149v1",
+      "source": "arXiv cs.NI",
+      "date": "2026-12-02T16:48:50Z",
+      "meta": "Shaun Ghosh, Pavani Kuppili, Miriam Leeser et al."
+     },
+     {
+      "title": "EMLUT: A Programmable Nonlinear Function Accelerator for Edge AI",
+      "url": "https://arxiv.org/abs/2612.04439v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-02T09:10:34Z",
+      "meta": "Inho Nam, Jaeseok Lee, Hyunseok Kwak et al."
+     },
+     {
+      "title": "Personalized and Efficient Speech Intelligence via Near-Sensor Hyperdimensional Computing",
+      "url": "https://arxiv.org/abs/2612.03244v1",
+      "source": "arXiv cs.SD",
+      "date": "2026-12-02T06:18:33Z",
+      "meta": "Chenyu Ge, Jinlin Wu, Carlos Lazcano et al."
+     },
+     {
+      "title": "Batched Robot Collision Checking on a CGLA",
+      "url": "https://arxiv.org/abs/2612.03086v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-02T03:47:00Z",
+      "meta": "Yoshifumi Munakata, Yasuhiko Nakashima"
+     },
+     {
+      "title": "Sattva: A Hardware-Algorithm Co-Designed SAT Solving Accelerator with Off-Chip Scalability",
+      "url": "https://arxiv.org/abs/2612.02939v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-02T00:49:49Z",
+      "meta": "Huifeng Ke, Michael Lo, Justin Oh et al."
+     },
+     {
+      "title": "Accelerating Complex-valued Uncertainty Estimation via Sparsity Exploration and Exploitation",
+      "url": "https://arxiv.org/abs/2612.02622v1",
+      "source": "arXiv cs.LG",
+      "date": "2026-12-01T19:05:47Z",
+      "meta": "Zehuan Zhang, Quan Deng, Wenxi Gao et al."
+     }
+    ]
+   }
+  ]
+ }
+}

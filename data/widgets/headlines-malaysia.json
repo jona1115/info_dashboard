@@ -1,0 +1,160 @@
+{
+ "id": "headlines-malaysia",
+ "title": "Headlines · Malaysia",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "5740ee5646ec",
+ "attempted": "2026-12-05T20:55:00Z",
+ "status": "ok",
+ "updated": "2026-12-05T20:55:00Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "星洲日报 Sin Chew",
+    "items": [
+     {
+      "title": "疑不满5千万拆迁补偿使用 台一宫庙主委遭信众2枪轰杀",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXRVODNiYV9renItb1lRWGdBeXRtYjBES3dGTWdzYjNyckhUaXZMblBOQWNnWVlMcldmNU0zTk4zWWw5NEpXWWhPWl9hNVA0ZS16MU8yRTBUMmp6SEJBRlcwcjg5X1laVUN0VFl4VmpBTERSOHhVeGwySUtBeGtjM1Zpai0?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-05T10:20:03Z"
+     },
+     {
+      "title": "对人工智能的担忧不容忽视",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdU5yVGtrVFF6OVdSc2hVS092ZlVrQ3ViMFBJMnh1ZWVZQzdvZ1lualRweExlNmJKemRFYU9ub1B4Uy1fYWlac2pQNDI0T0I5R09ONHdIeV9aQWY4ZlRNT05uUGtVUFE5NHo1MEhRQWc0SkpZdlo4WTc1TFJJMGJOU0U4ODc?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-05T09:57:18Z"
+     },
+     {
+      "title": "芬兰国庆儿童派对 552名学童成总理座上宾",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdDRUQ1RObFVNZDhTanpEU1RscE9DQUFpeXhGci1CMy10R0pxYVBVbWZrLTl1ODhrWnZjakdSZ0tuZnRxS1NjZVM4b2JuZ0ZVVHJoYW5NUDhwTzJLZ1NWRW1Ucy0yQ1B1UFdZcjZsczFmdnRKY29SYkRLSzk1TzZkQUZMX0c?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-05T09:05:19Z"
+     },
+     {
+      "title": "福建沈海高速公路隧道货车起火26死 生还者：百米冲刺逃生",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUVpacmFHRlkxZTRsamhhUWdIcVRFeWQ1eWtlRTc5RTVBMTE2MFhUUnd4SmxVQkMzWDYyQk1hVkVmRU1SY2VHU2ZST0JkUjFPei1ZOFkyTEdEbEl3c21aZmVDLUZ5MmVDd21oODh0cm80Ni1GdGtFMWxua1ljY2xuaWxtdEg?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-05T05:48:41Z"
+     },
+     {
+      "title": "英吉利海峡偷渡再酿悲剧 1女童身亡",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0FCMndpOUpxb05Va1dGd2twWDB0eERMMUtnUXBvcnBRUGh1LUg2Vmlac0VwZVQ2dnRGS05MQWtRRzhmMUdjdm5GMU5MNkQ2dHVRNHJhcDQ2dWlZVk8yVWI2WGllRXltSTBSdnpobGIyZzdEVXlWUWlOQWZEN1hMUExZUXM?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-05T05:16:27Z"
+     }
+    ]
+   },
+   {
+    "label": "New Straits Times",
+    "items": [
+     {
+      "title": "West Bank Christian town celebrates Christmas despite Israeli settler attacks",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM040eGdmNVFzdlhqZUE0LTVCT1RnRHl0cHU1d3h1bHM1eG1LX0xuOUZ1MG9Qa2tSQVJqV3R0anpFNmN1VWlHN0ctOUN2NEZHNjBjd0RhWHJaMUVtMHZpT1QtaklzcXVUTmZhUXo1R2ZjamVRTzZvN3Y5QzZOaFBNOVd5djNGYldlSWZ4V0lCbC12SXRDM2lpZnlmWU02enBic01PYWptN3hTdmhvTG1UV2lfRE9KT1JIOTln0gHAAUFVX3lxTE5tM1JBRHlKdmNwaE9HelRmNGlJWlU3cnJZQ0o2MHZrQklYbHBDU1h3cnItQjJiM1laWi12VElKYjFnTEpYbS14a2tZazVMTXNlZlNvQVNrZjB2QzFPNEltaW9tSjh5UTJ2YXF4dmNkM21udTZiZ2N0TFk5ME5hRTM5Z0Q0QWh6b25CeWowNTZMR2RkSmhiWjNJYXZJMU05cEJacjQtaHVnMkN2aXJrVkJKRUEwV2VXT1MwRTV2ZDhpdQ?oc=5",
+      "source": "NST",
+      "date": "2026-12-05T16:22:48Z"
+     },
+     {
+      "title": "Cops arrest man over assault on imam at Marang mosque",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWF2Mmc2WmhCWEJWY1pEYzlIblg5SW0temxJX1dDMl9ENjJhRXlxTXBSUHhxeV95N09jTEJqWktSd2NCMW1CbDQxaFBaQUw3aXQtS3hrWkp1MjRSLXNrTjFIUGdna094YTdVTVJ1M2dPZWNLenZxeEwtUDJnU3ZXMlZWemlDcUlfTjRfRGF0bGE2TUpiMjNGYWxGa0NtYklWRVHSAacBQVVfeXFMTmRFWVNvekNFemdXcXR3ZUdWT01hUWxTMlVLQ2p2MFFZTmdJRDd1VFMwYnctYmFpeFY5Sm52V0t2U3FXV0JoajRXa0RXc3RPaFRaYVpFcDhtNVdQZlF6bkd0emRFOFpNZF9iOW5iTTFGV01xNXg3Z0pYcUU5bGhtLXhRSGNoaElHU3RSdTdpYjVVSElZWDlXYnpvR2FLNDYyVEZSZGdfWk0?oc=5",
+      "source": "NST",
+      "date": "2026-12-05T16:11:57Z"
+     },
+     {
+      "title": "Cops probe AI-generated nude deepfakes involving underage girls",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFJaMnpUZDZTMEV4THlNV18tbUxtYXJjM2FPNU9nbXFhS3cyakhJSjBLZzZ2ZlpSc1RteFNta3hWVEdUXzRQaE1zV2pFTUZ3Ni1mT1ZPZHhrMm1RcVk2dzVvc2ozWm12R2c3Ty13bE15d1F4RWdTMkNBNnAxNGREbEFkZDhHN0NvRk81VGxmZFRaNVVjVi1PM0hJQkpQUE5SVWlxSnlYNkh1RkdMSldVc3ZPR0vSAboBQVVfeXFMTkUwdnExNUI5MkpIcnd2MGZmZ2xfbFBTNmlQZUtpUy1mU2N0bkpEUGpFd2xlMlIwd0RvTFJOZmpwaVBDMmVmMUwteU1rRFdkVzdZVzZUaWIyc0FHODF6TTJ6b2tyNmRsZ05QaldZZVV5WWlmQmhNcUI3N0hueW0yeHByT050SGVkZXZvRlQ4ZVdkT1RJSElhRTVieXBvTnpWVldvWkxfT1MxMU5MRkNiYlBNMGs0ZFpEM213?oc=5",
+      "source": "NST",
+      "date": "2026-12-05T15:51:14Z"
+     },
+     {
+      "title": "NST Leader: Stalled projects underscore need for tougher contract enforcement",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYTZRY3pKR3h3c2hsX3h1TUhBaGotMVIwVlNpM3dBb19PM1RPdlI3WVdnS0VNcTBtQldQdm9qcHVsbkxuVlFYTlQxdlJ1NC1SRk5tZGNmS0M5NGx4a3VOd2RRemlQTEt2b0w1N2FxNmV0ZlZRQ0I0WEdxeW14dEs3cS00OVB1UDJnVGttU1IteHkwWXQtM19tbDlPX05YUlhrcFV1a3ZwNlZMQVpoR3k0TWoyNjhhd9IBuwFBVV95cUxOMDlhMHhfd0pGWDllR25vbENnUllCeFhmMkE1MXhVTXZXWVVVSnRtaGFHV212VG5ROGc2UTB4anhTS2prdXBPWFVTMEdYU1B1TlpNUDlvN3ZRQ0k3OXA4dk82anNZXzlvSlhYQndLVzFWUzI0RXpVTFdDVEhzY1BoYlNWT0tJT3Z1cFNGMVdENl9Ea1EwalpsZGtIMWRCdExpRHd4SkdOWjVSWTlzSEFfenZZQ180UzdDeFRv?oc=5",
+      "source": "NST",
+      "date": "2026-12-05T15:00:16Z"
+     },
+     {
+      "title": "MCMC ready to help police trace SPM paper leak on social media",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdWxCN2Y2SXdJNFFqZ1BISzU5OHljVUpQRmlvclN0aXhIUXhZUmxLYVRtNUZTalZWZ2lZcFdXT0V4LXlha0JiWmFkbDdCbEZGMC1Gb1JFTV9UcTVKaWRHWmF0T2szbDByZy1FcjJqdUhLeFVWbHQxcHkxYTZ2SWd5NEMxUWFsZ2trNHN1TFBrd2FoS0hJU05lSnlXSWx2RXNDMHcxdlN6VzFxQ1nSAbABQVVfeXFMTTUyYllZdXpYZ2Y1TUFVcEExSDRNcW03X3lqQmVvRzhkVlktejdrYjU4N3pkaW5qMEpIcXN5ZUFZUTdaaktNWlVkZDNBeVRUSmxsWmk1UHBsalJ5TFhLOVVxNjM2clA4NVp3ZGhSRTM1U0VRb25iVEM1dExUaTJzWWR4Y1hWTUJIWmlHSGFiMmxTTEo3VWxUdERtNmRJUmxQZXE1dE1oTDZoZUpwQ2ROTkc?oc=5",
+      "source": "NST",
+      "date": "2026-12-05T14:02:41Z"
+     }
+    ]
+   },
+   {
+    "label": "Malaysiakini",
+    "items": [
+     {
+      "title": "M'sian embassy denies collecting bio-medical fees from Nepali workers",
+      "url": "https://www.malaysiakini.com/news/890586-msian-embassy-denies-collecting-bio-medical-fees-from-nepali-workers",
+      "source": "Malaysiakini",
+      "date": "2026-12-05T11:59:15Z"
+     },
+     {
+      "title": "Fadhlina's official Instagram, Threads accounts blocked by Meta",
+      "url": "https://www.malaysiakini.com/news/890581-fadhlinas-official-instagram-threads-accounts-blocked-by-meta",
+      "source": "Malaysiakini",
+      "date": "2026-12-05T08:02:05Z"
+     },
+     {
+      "title": "Samsuri's 'anak dara' quip draws flak for being sexist",
+      "url": "https://www.malaysiakini.com/news/890576-samsuris-anak-dara-quip-draws-flak-for-being-sexist",
+      "source": "Malaysiakini",
+      "date": "2026-12-05T06:35:37Z"
+     },
+     {
+      "title": "Rapped online, Gerakan rep apologises for using green umbrella with alcoholic beverage logo",
+      "url": "https://www.malaysiakini.com/news/890572-rapped-online-gerakan-rep-apologises-for-using-green-umbrella-with-alcoholic-beverage-brand",
+      "source": "Malaysiakini",
+      "date": "2026-12-05T04:45:01Z"
+     },
+     {
+      "title": "Case against Pasir Puteh MP for allegedly insulting prophet's companions postponed",
+      "url": "https://www.malaysiakini.com/news/890567-case-against-pasir-puteh-mp-for-allegedly-insulting-prophets-companions-postponed",
+      "source": "Malaysiakini",
+      "date": "2026-12-05T03:20:32Z"
+     }
+    ]
+   },
+   {
+    "label": "当今大马 Malaysiakini 中文",
+    "items": []
+   },
+   {
+    "label": "The Star",
+    "items": [
+     {
+      "title": "Latest",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTVVZsSXBveEgzYkxXdk5OV2RoWUhKMUQ0RWJnM2xYYnhDbDdTQ01UZ3llTzFKV2NNMTJTN1JlbkF5MkFkcEZxWkxVWm45aFJ4QzZfejFubWwtUksxcjk5UnlJSTV1X1Y4QmlueExJZFZUbHM2MjI1VC1hX1VQdw?oc=5",
+      "source": "The Star",
+      "date": "2026-12-05T19:35:34Z"
+     },
+     {
+      "title": "Risks and realities shaping the ESG agenda",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16YllVbHB1eFJWVmZTbmJ0enNsZXlwakdWSFMteTBsREV6bDdrTnVSeVNzczJVX0V4ZDdPdU1DRzhuYWhjdVRmNEhNeWxTcnRYYnJrdER1Ui1uTkR4V3NMMHBB?oc=5",
+      "source": "The Star",
+      "date": "2026-12-05T18:54:10Z"
+     },
+     {
+      "title": "Convoy of Venezuelan opposition leader Machado targeted with stones, bottles",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWtOZWo0M3lzamxpckQ0N2VhR0ZvMjZLVUQ0N1FqZjY1SmxLNEFhWnA0NERkNmZvLW5KSDFHYmYwQ1otaEtxWnRzT1VWQm5ERWZfOGZvY0lva3h2RkMyV1JYMHN1RWlWel8zRGU3N0RQMGxiNHpKbl8xd3dEVHdMZWNLZUstcEZrOFhvTks1MkZCM1VqSlg2Tm1iLU84M0NFX01VSWY3ZTg4V2paazRwNUpHWmNPWHNVc294SjQxcU1BUQ?oc=5",
+      "source": "The Star",
+      "date": "2026-12-05T15:08:00Z"
+     },
+     {
+      "title": "Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY3M5NGRUSEtvd2hIMnNXejUycXBNdWNsRnNFUTNKRmRncHdGRldMRWEtUnl3eVQtNU52NC00cTNzbVdJR2M0cjlkNWpEZ0ZRSjdSSUl3YlQyY3I3ZkRCbENDVWlPOXhnS25kb0lWdGszaDFleUwwZ3d1c1dCc2V5UWVDcm5wRFJLWVcyWEpHbG5vSENRS2hNZlVVeGxDM2ZKeDVVX08yejRoYjREM3VFTF9DVVVNR1hrT3dFTnBKV29zZw?oc=5",
+      "source": "The Star",
+      "date": "2026-12-05T14:56:00Z"
+     },
+     {
+      "title": "Topic: Flood Alert?tblci=Gideon Levy",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kUzA5bS00eVE0WFprTEJZZFpvcHU3VVgwTTB1eHlPSk1ZNnJxOFlyVzNSek52emFHU0N3ZXJabENuM1ZIendpd3VLanpPZVAtVGZmS3J3b0xIR1h4dmhONkZnWFBERnBwUVo2UA?oc=5",
+      "source": "The Star",
+      "date": "2026-12-05T13:35:51Z"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "id": "headlines-world",
+ "title": "Headlines · U.S. & World",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "787a9f02bd38",
+ "attempted": "2026-12-05T20:54:58Z",
+ "status": "ok",
+ "updated": "2026-12-05T20:54:58Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "CNN",
+    "items": [
+     {
+      "title": "Fort Hood shooter executed by firing squad",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUNldUJoWTRvTnBxdWFlWVdKbF9vOUQ4QnBVLWtpbVczUFoxRnY1WlBvdmxTbFBFN2VSZzVtSEktMllDLWhsU0pCeW1GUDBabGtKVnJ2UW53UkxsZGZ1aEQ3ekg3c3ZsRE0taTNpcXcyM3BlV1FkOHRGS0NXZUVpSUgzMHVJNXBGUllwNEF3RzdXN2VQQnJfeERB?oc=5",
+      "source": "CNN",
+      "date": "2026-12-05T20:32:00Z"
+     },
+     {
+      "title": "The AI Arms Race: Winning at What Cost? - Smerconish on CNN - Podcast on CNN Podcasts",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMklHbWFMUk9DQXR0eEg5WXV4WjRxU09HcVFvdVUxTENZRnJybTZvSjMtTE1VaXF2U2EzYlQyWDR4VzZvODNGek5QWDI0Ty1oNjl2Vlk0d3VCamRlTTN2N0VJeTA0RjFQV1RjM1NZQUpIaklXVEdqdXZnYTdrd0k0cEpfNHFNNDRZNC1zRlFZLVJwTTJKQy1OQzM0VXJYOGs?oc=5",
+      "source": "CNN",
+      "date": "2026-12-05T19:18:48Z"
+     },
+     {
+      "title": "Trump names UN ambassador Mike Waltz White House press secretary",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW9MTlNKRzZwekw4OEFMcVVrZjdQWUdhak5taHRRQldYNEJnaVFrbGpKcE5PMDhnc2w2eTc0ekZQN1NqTTV4MmdwbER2bko3OG5Za2M2NDBHd0lLTngzRVdUZl9wSDZMQmVPYXZnazQxcEZLRHhKY3BqcGxzc2NxV3hnWjVWaWF2VmczcFBSLU1TOXFGSUpCWjMxQVFYa0g0cnEwQWt3TWlqREdWaWtR?oc=5",
+      "source": "CNN",
+      "date": "2026-12-05T18:53:00Z"
+     },
+     {
+      "title": "One-on-One With Newly-Elected Chair of the Congressional Black Caucus",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODMwTGdON0xJSmk0bVd1ZzZXaDJTWEMyZlZtWFV2bkk3T2pfVjhCdVR5UEhfMXg1QVZwNV9mbmN5TUY0QXFSN0NIb0JkOWFNOWdCV3VLNWtwcnZzTnY2VGpJZU9XWHkzU0ZCOGQwaDVxYjRidWdNcmEzWkNnSW1LbHFDM2RzY1pXMnRNcEZ2UjVXYktPVkRCeHZhbEgzbU9FU0xjRVo0OE83Y2tUdHZ1cURjemVkZ1loNGZv?oc=5",
+      "source": "CNN",
+      "date": "2026-12-05T18:28:18Z"
+     },
+     {
+      "title": "What Mike Waltz gains with his new role as press secretary",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeFh0UnNvdWhXUmppTU1sNmIxU3kxblZGV3Bvc3FOaG5kTmVndU04WnJSU2dzTUZPSUJpTC1aaE1DTGlzak5WT0ZzRHNkQWU4UjJ5d19YdE90Zmd6MEdLTjd1eTRBemViOWN1d1JEZXlXNHZJSUdFbkliOV9SY1F2N1lqbDRjd3Bo?oc=5",
+      "source": "CNN",
+      "date": "2026-12-05T17:54:40Z"
+     }
+    ]
+   },
+   {
+    "label": "Wall Street Journal",
+    "items": [
+     {
+      "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGl5OUZtUUp6NzdlNjQwUWt2bVAtVFJVdGdYNTVfNFdoeHVGXzRiXzZIVTZheERsZkY3YlpmSTVyTlBWak1MbnhZT3duZ3NsQ3pkQ0MxbWlaTTR3S0Z4LUtQdW5ZTVZta0tXSlQzbnU1MWE4QmMtSjBEWVZPUFhkRjdoTndBem41UjhPWmlOVkd6U2JEWVl1VlBaek1mQnc?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-05T20:36:24Z"
+     },
+     {
+      "title": "These Parents Are ‘Harry Potter’ Fanatics—and an Embarrassment to Their Kids",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3hoRWplWl9RbU1UWWhTVksyam9YYm9hRDZfdUJEYWZwWGVZcExzNHFKbGcwb1dzRTZSdExnQTNDSVpQaHVQa3dNUk1MXy11N1laYlVDcFFrV1htZDJsbWJWT1J4MXdYaGpXdHFzOGNzWHM5ZTVkdDlEemtlZ0lWaGpCcjJwZTg4cE9GV091NFNYZDVIbEZEcUY4TzQwQmRqYVplSGduR2JfdDBpWE1LTg?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-05T20:27:16Z"
+     },
+     {
+      "title": "Meet the ‘Super Boomers’ Who Are Chasing Extreme Pursuits in Retirement",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaDhFaWduUnJ1ZUVnUDlPR19FQkpkRkZfRWZwQTR5R1laNGpGWU01ZXVWQkp2UWoyeExKZlNxQVZhRmJJOUVTSkQ3VEk5VEcyZnloZ01mQzFoT1BGRy1yQVN2MFF3bTRKZHRXa1JqdzlKc0RLNlc3WlVkOFFFWVgwV0pTYnk2X0h0ZmVDTnZCT2VRQ0dlVkxLd2ltS2lrZ0VEY2R1aHVrLXBwS0c4SU9pYXZDbERsNHM?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-05T20:10:30Z"
+     },
+     {
+      "title": "The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWG9sakN4U2NlWTBiREpnVzJ3MXJzV1J2MVg1RXdsR0Fmcmczak5wX0xyMGJBUGVKNGNoNnFzUGt2enlaUTRWcVdYMXR2Y1Foc1NJLUUwTjJ5Z1Zrd25rdDB5eVFydE1wcWlRMTBGLWtQX0J4ZjNQUFJ4SVhBVE9uYWlHMjZaZVVRZ3BIVzNuc1JRRjdEeTlFOGRlYmQ2LXJuWUl1Nzc5QzZoNUM3dHNQMWp3?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-05T20:00:00Z"
+     },
+     {
+      "title": "How Companies Can Manage Encryption Instability",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGZ2ZzcwS0hBWUs0Y292OG8zNWhZSzkyMV8ydjRrblNBNjUtREdYdmU1eWNmbHhPcVdFSFd1VFgxUDFiNkdxSXdSZTVyVDhlc1Z3bHhxUExFTEN0bmhsWGtxbDRvUkZfRUh6cjZnOEFfZnNzOXc0c2J5WmNsRVJ6ZW5LLUZMN3lKU2xObGV4a1F1QQ?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-05T19:31:58Z"
+     }
+    ]
+   },
+   {
+    "label": "Fox News",
+    "items": [
+     {
+      "title": "Actress Justine Bateman calls Taylor Swift's Hollywood sexism claims 'utter bulls---'",
+      "url": "https://www.foxnews.com/media/actress-justine-bateman-calls-taylor-swifts-hollywood-sexism-claims-utter-bulls",
+      "source": "Fox News",
+      "date": "2026-12-05T20:41:44Z"
+     },
+     {
+      "title": "Billie Holiday pardoned by President Donald Trump nearly 80 years after notorious hotel room drug raid",
+      "url": "https://www.foxnews.com/entertainment/billie-holiday-pardoned-president-donald-trump-nearly-80-years-notorious-hotel-room-drug-raid",
+      "source": "Fox News",
+      "date": "2026-12-05T20:26:50Z"
+     },
+     {
+      "title": "Nancy Mace calls for impeachment as Washington GOP urges judge’s removal over girls’ sports ruling",
+      "url": "https://www.foxnews.com/outkick-sports/nancy-mace-calls-impeachment-washington-gop-urges-judges-removal-girls-sports-ruling",
+      "source": "Fox News",
+      "date": "2026-12-05T20:24:58Z"
+     },
+     {
+      "title": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
+      "url": "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base",
+      "source": "Fox News",
+      "date": "2026-12-05T20:18:25Z"
+     },
+     {
+      "title": "Chicago man accused of wreaking havoc on state property before breaching Coast Guard ship",
+      "url": "https://www.foxnews.com/us/chicago-man-accused-wreaking-havoc-state-property-breaching-coast-guard-ship",
+      "source": "Fox News",
+      "date": "2026-12-05T20:00:20Z"
+     }
+    ]
+   },
+   {
+    "label": "New York Times",
+    "items": [
+     {
+      "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+      "source": "NYT",
+      "date": "2026-12-05T20:46:33Z"
+     },
+     {
+      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+      "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+      "source": "NYT",
+      "date": "2026-12-05T19:59:07Z"
+     },
+     {
+      "title": "Jensen Huang Is Republicans’ Get-Out-of-Trump-Free Card",
+      "url": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html",
+      "source": "NYT",
+      "date": "2026-12-05T18:09:30Z"
+     },
+     {
+      "title": "Grand Theft Chips",
+      "url": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html",
+      "source": "NYT",
+      "date": "2026-12-05T18:01:47Z"
+     },
+     {
+      "title": "Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.",
+      "url": "https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html",
+      "source": "NYT",
+      "date": "2026-12-05T14:07:13Z"
+     }
+    ]
+   },
+   {
+    "label": "Reuters",
+    "items": [
+     {
+      "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-05T19:58:12Z"
+     },
+     {
+      "title": "Michigan uses size to overwhelm No. 7 Louisville 91-74",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0tNdmludGRULVQ0YXJVQUQ1YmltYVMtVk9rbXFrUEQ1Y0FhXzQyUF9zVTZVMUpwdENwbWJLa09fak51bk5LVDVwZHZlTVV6UGtfYXcybXh5d0VLRFBTdW1BVnAyZXZMVkNhQXo4Y1pPS21jSWdzNWNhTUtRV2FzSVNGckNFNS02NFVvV1NsU1ZoeXNpQm9SZU5paDVOeDQ2Y09VZF9ORlo2TFVPNGc?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-05T19:54:39Z"
+     },
+     {
+      "title": "Ghana, South Africa edge closer to 2027 Women’s World Cup spot",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMjVDcTZXVXQzUVU1aDlqMlc4bWVZbVM0VF91RnNWd1VCUHVfUTlqSThVUkxLMVBwQWpvRTBHdTZVcGNUbGltMVo2eVJ2bTdHS2JmbHIxWW1Zb2QybURrYThKZWNLbGV4N0F0bUtlSlJvX253SDg4R3JEa3RHYnpJbUNnSnRRSDNLLXZHN2ducEtQc2VlRDB3c1MybnMzYmFsaXFUN3hNYUtoN1U?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-05T19:15:43Z"
+     },
+     {
+      "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-05T18:58:12Z"
+     },
+     {
+      "title": "As crisis bites, Cuba`s endangered sea turtles fend for themselves",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUDhOQlQ0TDl0UVR1ajZVc1lMR1p0Wk16VUZKXzZYVXVIUE1DdXZtN2lmVjJKcm9EaHdNNXJEN1JYMm1VbVJaQmpEbERxZjNQLVNPaUhzTmNQcWlUM3FtMVdlSE5PUjRoX3Q5Sm5jSzBDTElhQUotQ2J2SFZKVWxhZ1RHVWYwUkEwVFV6dWdlSFNpUGFvbl9MOGJDU1dfcUI5dDlWWDVUcVFxbnZRSzdXVzk5TGk?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-05T18:32:56Z"
+     }
+    ]
+   },
+   {
+    "label": "BBC",
+    "items": [
+     {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-05T20:41:14Z"
+     },
+     {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-05T20:30:55Z"
+     },
+     {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-05T20:16:36Z"
+     },
+     {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-05T19:04:15Z"
+     },
+     {
+      "title": "Two men die in Channel crossing after girl's death",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-05T18:59:11Z"
+     }
+    ]
+   }
+  ]
+ }
+}

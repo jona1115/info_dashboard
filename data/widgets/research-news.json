@@ -1,0 +1,142 @@
+{
+ "id": "research-news",
+ "title": "Research News · Nature, Science, IEEE & more",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "ea68e645ed49",
+ "attempted": "2026-12-05T20:55:07Z",
+ "status": "ok",
+ "updated": "2026-12-05T20:55:07Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "Nature",
+    "items": [
+     {
+      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "source": "Nature",
+      "date": "2026-12-05T00:00:00Z"
+     },
+     {
+      "title": "What’s going on with AI and Internet encryption?",
+      "url": "https://www.nature.com/articles/d41586-026-03989-x",
+      "source": "Nature",
+      "date": "2026-12-04T00:00:00Z"
+     },
+     {
+      "title": "A rare runaway pulsar hurtles away from home",
+      "url": "https://www.nature.com/articles/d41586-026-03915-1",
+      "source": "Nature",
+      "date": "2026-12-04T00:00:00Z"
+     },
+     {
+      "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "url": "https://www.nature.com/articles/d41586-026-03930-2",
+      "source": "Nature",
+      "date": "2026-12-04T00:00:00Z"
+     },
+     {
+      "title": "Why AI alone can’t end language inequality in science",
+      "url": "https://www.nature.com/articles/d41586-026-03959-3",
+      "source": "Nature",
+      "date": "2026-12-04T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "Science",
+    "items": [
+     {
+      "title": "A good shake makes bubbles unpoppable, engineers discover",
+      "url": "https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover",
+      "source": "Science News",
+      "date": "2026-12-04T12:25:00Z"
+     },
+     {
+      "title": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
+      "url": "https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome",
+      "source": "Science News",
+      "date": "2026-12-04T01:30:00Z"
+     },
+     {
+      "title": "‘Paralyzing’: How Trump brought chaos and uncertainty to a top research school",
+      "url": "https://www.science.org/content/article/paralyzing-how-trump-brought-chaos-and-uncertainty-top-research-school",
+      "source": "Science News",
+      "date": "2026-12-03T10:00:00Z"
+     },
+     {
+      "title": "Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeb5120?af=R",
+      "source": "Science",
+      "date": "2026-12-03T08:00:00Z"
+     },
+     {
+      "title": "Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee5904?af=R",
+      "source": "Science",
+      "date": "2026-12-03T08:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "IEEE Spectrum",
+    "items": [
+     {
+      "title": "The Ups and Downs of Robot Sounds",
+      "url": "https://spectrum.ieee.org/robot-sounds",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-05T14:00:01Z"
+     },
+     {
+      "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-04T14:00:01Z"
+     },
+     {
+      "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+      "url": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-03T19:00:01Z"
+     },
+     {
+      "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
+      "url": "https://spectrum.ieee.org/ieee-president-note-december-2026",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-01T19:00:01Z"
+     },
+     {
+      "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+      "url": "https://spectrum.ieee.org/erector-set-inventor",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-01T15:00:01Z"
+     }
+    ]
+   },
+   {
+    "label": "Nature Electronics",
+    "items": [
+     {
+      "title": "Understanding the value of conference proceedings with strong industry presence",
+      "url": "https://www.nature.com/articles/s41928-026-01752-8",
+      "source": "Nature Electronics",
+      "date": "2026-12-01T00:00:00Z"
+     },
+     {
+      "title": "Semiconductor-induced gap states for hole doping in two-dimensional p-type semiconductors",
+      "url": "https://www.nature.com/articles/s41928-026-01739-5",
+      "source": "Nature Electronics",
+      "date": "2026-12-01T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "Cell & PNAS",
+    "items": []
+   }
+  ]
+ }
+}

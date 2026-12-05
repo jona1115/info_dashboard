@@ -1,0 +1,355 @@
+{
+ "id": "isu-sports",
+ "title": "Iowa State Cyclones · Scores",
+ "type": "espn_team",
+ "view": "scores",
+ "config_hash": "4567e3f9a4ad",
+ "attempted": "2026-12-05T20:55:02Z",
+ "status": "ok",
+ "updated": "2026-12-05T20:55:02Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "Football",
+    "periods": 4,
+    "games": [
+     {
+      "id": "401856878",
+      "date": "2026-11-28T19:00Z",
+      "state": "post",
+      "status": "Final",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401856878",
+      "teams": [
+       {
+        "abbr": "KSU",
+        "name": "Kansas State Wildcats",
+        "home": false,
+        "score": 20,
+        "lines": [
+         7,
+         3,
+         3,
+         7
+        ],
+        "winner": false,
+        "us": false
+       },
+       {
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "home": true,
+        "score": 38,
+        "lines": [
+         0,
+         17,
+         7,
+         14
+        ],
+        "winner": true,
+        "us": true
+       }
+      ]
+     },
+     {
+      "id": "401856869",
+      "date": "2026-11-20T23:00Z",
+      "state": "post",
+      "status": "Final",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401856869",
+      "teams": [
+       {
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "home": false,
+        "score": 17,
+        "lines": [
+         3,
+         7,
+         7,
+         0
+        ],
+        "winner": false,
+        "us": true
+       },
+       {
+        "abbr": "UCF",
+        "name": "UCF Knights",
+        "home": true,
+        "score": 48,
+        "lines": [
+         3,
+         21,
+         7,
+         17
+        ],
+        "winner": true,
+        "us": false
+       }
+      ]
+     },
+     {
+      "id": "401856859",
+      "date": "2026-11-14T17:00Z",
+      "state": "post",
+      "status": "Final",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401856859",
+      "teams": [
+       {
+        "abbr": "CIN",
+        "name": "Cincinnati Bearcats",
+        "home": false,
+        "score": 13,
+        "lines": [
+         7,
+         6,
+         0,
+         0
+        ],
+        "winner": false,
+        "us": false
+       },
+       {
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "home": true,
+        "score": 41,
+        "lines": [
+         21,
+         10,
+         0,
+         10
+        ],
+        "winner": true,
+        "us": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Men's Basketball",
+    "periods": 2,
+    "games": [
+     {
+      "id": "401925689",
+      "date": "2026-12-02T01:00Z",
+      "state": "post",
+      "status": "Final",
+      "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925689",
+      "teams": [
+       {
+        "abbr": "ALCN",
+        "name": "Alcorn State Braves",
+        "home": false,
+        "score": 50,
+        "lines": [
+         18,
+         32
+        ],
+        "winner": false,
+        "us": false
+       },
+       {
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "home": true,
+        "score": 96,
+        "lines": [
+         45,
+         51
+        ],
+        "winner": true,
+        "us": true
+       }
+      ]
+     },
+     {
+      "id": "401920533",
+      "date": "2026-11-27T18:00Z",
+      "state": "post",
+      "status": "Final",
+      "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920533",
+      "teams": [
+       {
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "home": false,
+        "score": 75,
+        "lines": [
+         40,
+         35
+        ],
+        "winner": false,
+        "us": true
+       },
+       {
+        "abbr": "SJU",
+        "name": "St. John's Red Storm",
+        "home": true,
+        "score": 80,
+        "lines": [
+         38,
+         42
+        ],
+        "winner": true,
+        "us": false
+       }
+      ]
+     },
+     {
+      "id": "401920529",
+      "date": "2026-11-26T20:30Z",
+      "state": "post",
+      "status": "Final",
+      "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920529",
+      "teams": [
+       {
+        "abbr": "TENN",
+        "name": "Tennessee Volunteers",
+        "home": false,
+        "score": 75,
+        "lines": [
+         31,
+         44
+        ],
+        "winner": true,
+        "us": false
+       },
+       {
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "home": true,
+        "score": 64,
+        "lines": [
+         19,
+         45
+        ],
+        "winner": false,
+        "us": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Women's Basketball",
+    "periods": 4,
+    "games": [
+     {
+      "id": "401917935",
+      "date": "2026-12-01T17:00Z",
+      "state": "post",
+      "status": "Final",
+      "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401917935",
+      "teams": [
+       {
+        "abbr": "NORF",
+        "name": "Norfolk State Spartans",
+        "home": false,
+        "score": 36,
+        "lines": [
+         4,
+         8,
+         13,
+         11
+        ],
+        "winner": false,
+        "us": false
+       },
+       {
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "home": true,
+        "score": 87,
+        "lines": [
+         18,
+         25,
+         20,
+         24
+        ],
+        "winner": true,
+        "us": true
+       }
+      ]
+     },
+     {
+      "id": "401917934",
+      "date": "2026-11-29T18:30Z",
+      "state": "post",
+      "status": "Final",
+      "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401917934",
+      "teams": [
+       {
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "home": false,
+        "score": 59,
+        "lines": [
+         17,
+         11,
+         13,
+         18
+        ],
+        "winner": false,
+        "us": true
+       },
+       {
+        "abbr": "USC",
+        "name": "USC Trojans",
+        "home": true,
+        "score": 90,
+        "lines": [
+         24,
+         27,
+         25,
+         14
+        ],
+        "winner": true,
+        "us": false
+       }
+      ]
+     },
+     {
+      "id": "401917933",
+      "date": "2026-11-27T21:00Z",
+      "state": "post",
+      "status": "Final",
+      "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401917933",
+      "teams": [
+       {
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "home": false,
+        "score": 89,
+        "lines": [
+         18,
+         20,
+         30,
+         21
+        ],
+        "winner": true,
+        "us": true
+       },
+       {
+        "abbr": "BEL",
+        "name": "Belmont Bruins",
+        "home": true,
+        "score": 54,
+        "lines": [
+         4,
+         13,
+         7,
+         30
+        ],
+        "winner": false,
+        "us": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

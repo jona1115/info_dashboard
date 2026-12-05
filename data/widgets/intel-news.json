@@ -1,0 +1,81 @@
+{
+ "id": "intel-news",
+ "title": "Intel Stock News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "6c2a1ac6c5ed",
+ "attempted": "2026-12-05T20:54:57Z",
+ "status": "ok",
+ "updated": "2026-12-05T20:54:57Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy?",
+      "url": "https://www.tikr.com/blog/intel-is-up-45-in-a-year-doubling-its-server-chip-capacity-is-still-not-enough-time-to-buy?ref=yahoofinance&tlnk=yf-261205-m9fv249f&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-05T20:22:04Z"
+     },
+     {
+      "title": "Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78%",
+      "url": "https://www.tikr.com/blog/intel-lost-39-in-three-months-its-data-center-sales-just-grew-78?ref=yahoofinance&tlnk=yf-261205-p538jj4h&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-05T20:21:35Z"
+     },
+     {
+      "title": "Musk Says US Chip Fabs Are “Optimistically 10 Percent” of Asia’s. That’s Intel’s Pitch",
+      "url": "https://www.tikr.com/blog/musk-says-us-chip-fabs-are-optimistically-10-percent-of-asias-thats-intels-pitch?ref=yahoofinance&tlnk=yf-261205-45q3r2vp&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-05T17:51:04Z"
+     },
+     {
+      "title": "Intel Stock $58.51: 7% Drop Erases the Tesla Talks Rally",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzNlR3F5V3FOZzVJcmlVWWhsWS1FeWV0RXhMM1VkazFlVGxFb09Relc3WnU0dXVQa016QVdhdnhYZ3BTejhTWTVXOE15QWVodFk2Z3BOajVfMFZ0bThvMzFHRkJHM3ZsaVlET2VmMC1tc3AxZ0U3X1FEZW9HUEh2clBKcTlzYWtmVm5SYXB0aFBPaTU1R3ZpN1lPM3B3RUo3bGRGbU5aQUpkQXI5WEV3cnJxN0xteTRVQ0lCSDdB?oc=5",
+      "source": "FinanceFeeds",
+      "date": "2026-12-05T13:17:28Z"
+     },
+     {
+      "title": "Intel (NASDAQ:INTC) Stock Plunges 7% as AI Sell-Off Overshadows Tesla Chipmaking Hopes",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DSzVyanRkRDVwNWFfb2tHblNHYXUwUkN6WDFRcThPTFNIU29hMjVWbVljS3NicnNFSG8xSVVXRDFod0hUYWxleUZpazNRMld6RFN6TFZYYkVZQWhIWjJtcW9GTG9CaUstaGk1R1JjMWg4dmNaV0RR?oc=5",
+      "source": "Stocks Down Under",
+      "date": "2026-12-04T23:23:09Z"
+     },
+     {
+      "title": "Why Intel (INTC) Dipped More Than Broader Market Today",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-dipped-more-214503853.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-04T21:45:03Z"
+     },
+     {
+      "title": "Intel Corp. stock outperforms competitors despite losses on the day",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWp2a3pfWlktLUZTbjdreTUtdFU3ck9ZRmxPVkVMUHNoa2lhMExaUlZRb1pOOURqYnBzMXh3YlFWY215RUtiN1ZyaGRjcUNxdTMtT1l6THhHMDF6UFlyTjRQMnByb1VaX2ppU2xPRDVoblFCVjRlWHRHZEtTRmtKOHZQT3NMWktXUVJfc3J1aWQ5aWNmVGtBcUsyd2xpV01wd25yamU4c0RjckJ2ZmljZVhXMC1WdC1oOWNidFFIM3JHcDZH?oc=5",
+      "source": "MarketWatch",
+      "date": "2026-12-04T21:30:00Z"
+     },
+     {
+      "title": "Intel (NASDAQ: INTC) stock falls 6% as OpenAI revenue concerns hit semiconductor shares",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1V6TkJSWW1JLTlzQ29JQVJKeU1QM3AyV2s5SVFQRnlvZ0gtU3M0SDI0aF9TX0wtX2Y2eXR2THV1MFNPOWhPTHFFRU80WVp1MFppMUd3cWxqOVZ3SlRtTjZMeUNtQnU1ckphTFE4VFYtUUNKSWhzb280NEVJWFhBbzg3NkxRbnRTT0l0ZWFuTXpLdDFHc3FZSy1XeVA?oc=5",
+      "source": "Beinsure",
+      "date": "2026-12-04T21:20:25Z"
+     },
+     {
+      "title": "Intel (INTC) Handed Nearly 10% Of Its Equity To The U.S. Government",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-handed-nearly-10-191436040.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-04T19:14:36Z"
+     },
+     {
+      "title": "Intel Stocks Slide 6.39% as Chip Rout Meets a Stretched Valuation",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-slide-6-39-190122397.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-04T19:01:22Z"
+     }
+    ]
+   }
+  ]
+ }
+}

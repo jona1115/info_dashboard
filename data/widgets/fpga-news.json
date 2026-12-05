@@ -1,0 +1,81 @@
+{
+ "id": "fpga-news",
+ "title": "FPGA / ASIC Industry News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "1e3beee5f17d",
+ "attempted": "2026-12-05T20:55:09Z",
+ "status": "ok",
+ "updated": "2026-12-05T20:55:09Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "Broadcom vs. Marvell Technology: Which Is the Better Custom ASIC Stock to Own for the Next 5 Years?",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaFVHbmx2YjNVVmc3LTRxTDRrOHA1dGphWVRjU1VrcGtQZUROQ283TUhQamRja2loUXFaUGJJck9xOGVPSFVoOExIdXhoR3I2M283d1hzWE9QbVdYRXZYVlNvWFZRNTFxNkdBa1BhM0x5MXZCaFlORDk4UmwzQmFwYk96TU5feC1RTXNjVkRNRmdwZTViYUxrVk1hay1yMUZYbWxocmhXQUdzdXh2aDYtbHFLRFVZeVBuVUxGaEJ1Z2p3MmZBcUFqSEZBajh3QUlkbHVHRDJR?oc=5",
+      "source": "The Motley Fool",
+      "date": "2026-12-05T17:15:02Z"
+     },
+     {
+      "title": "FPGA Oscillators: The Speed of Sound",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nUWNXRUhybHN5cWFCaHBLVkdrdC04WGFKN0pfV2NoWVl1Wm9JOGtjOGFhanJTaHB1WGFvbVhZal9COWV2akp3YU0wTkRkTXp5TTB4akNzcGdhN2xO?oc=5",
+      "source": "Gearnews.com",
+      "date": "2026-12-05T17:00:00Z"
+     },
+     {
+      "title": "MediaTek and Ayar Labs Advance Optical Engine Tape-outs for CPO/NPO: Enhancing AI ASIC High-Speed Communication with TSMC's COUPE Technology｜Semiconductor Geek",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUNDRLQU5MdVVfaFdOQkpaV0RZSks1ZWV6VlF5dHZmZHhyVTZZX1FXOTI2X2tmamM2SFNCbHZTNkYwQkxNN04tVnFCd0tpa21VN0VpcUxoSFdnSzdaeTlyVFk1RkJaUQ?oc=5",
+      "source": "note",
+      "date": "2026-12-04T23:30:00Z"
+     },
+     {
+      "title": "Top FPGA Development Barriers to Be Fully Broken Down: Ultimate Accessibility Revolution",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzcFJFclhXcVV2MjY3Q201OWxNOWU4UnN5dTFQZ09oMjFES3Vxc0FIY082LWo5Zm80QU4wNmdQMlJsWUhzUF9HRmQwWkVmNFNVaXF3?oc=5",
+      "source": "eu.36kr.com",
+      "date": "2026-12-04T01:53:58Z"
+     },
+     {
+      "title": "Taki Udon Develops New SNES-Style FPGA Console",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RaElVejg0bEtSYXpySnFBR1NiSXpnNktXb0tadlpGa3VIUWt1bFVLampDS3MxZ3JubWQ5eWd5WjR2ejdRbzFXSnVKVHlHUUNKejVJNjlOb3B1MTVncUQyeVp5M3pmY0c5UkxqeEItU2NCdmln?oc=5",
+      "source": "Wisevoter",
+      "date": "2026-12-04T01:20:13Z"
+     },
+     {
+      "title": "SNES Gets New 4K-Compatible Console That Plays Original Cartridges",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnRxVTdhRkdtUjhwaFJ6cFhlQVk5aXhlQXVpelhkUmw3X2dqakk0ZjNqVzZKbjhRZ1JmT0VZTEJ4alllZm5KMVNTZDNNT3h5eWRnbDF4UEpxNlBBNm5wSTgwdk1qYmJfZ2JZcEQyWmlnZHA0cVNBUlZaRDRReTVWZlZVM3NYdFMtZ19oWFE3bUc?oc=5",
+      "source": "Comic Book Resources",
+      "date": "2026-12-04T00:50:00Z"
+     },
+     {
+      "title": "GÖPEL electronic's new 6242 PCIe automotive Ethernet card runs custom FPGA test functions",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZW0yd2VaMFhTdlVjbndkME9yRXktVkJKOFpMQ1VBLTdDTHdnN0xpWWlMSHFYa1ZUTkJxdHkwNUhQNmxtUHBFMkJnUWN0dWE2ZGp2bHRGWllvQTVWQkYycjdoNWEwN3dWc1Q2TFJOaFJhdDNxVk5lWVZCNEx3OU5iTDhrTDl3WHpBSnZMS09tRllldE9PZmc3V09IR1pJUmZ6aS1JenEtU0tBTXpzNEpTSGVESEtYbnBtdVUtRjJR?oc=5",
+      "source": "Charged EVs",
+      "date": "2026-12-03T17:20:48Z"
+     },
+     {
+      "title": "QuickLogic Secures Follow-On FPGA Chiplet Order",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzBhVFY2dy1MRDY2WmpHYWRIQjZTcnpPZUZweGhreGR0N2Y4QkMtd1pZNWlTU2h4RGYtZUxhU2FzR2FVVTlJTFRUbzZOaDR1QTR1TGt4cDhCWm45djlBeXpWNE1TY053ZGhkYXNuUWhwc2tHN2gxVGVmWnhPZnA1bXFKLXMwZ1RoYVotTQ?oc=5",
+      "source": "Wisevoter",
+      "date": "2026-12-03T13:09:41Z"
+     },
+     {
+      "title": "Top FPGA Semiconductor Manufacturers in 2026: Customers, AI Infrastructure, Telecom Projects and Technology Investments",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZjZUaUhCMjlvaTV3YVJ1QW9XR3NMQjQwV0d1OGhJcDBMZ3VVc1E5QVNURWZZWmtieWF0ajB3cktPV1hpMFEwZlJQaG05Nk1HVWZFcFkwTG5rNFJzQS1lSVVHdW93Y2wwdjQ0MG1ZUTI1V0RqVFJWLWp5SmV1R0sxMU5GSkZ0UjZ4YTUtb2dkUm9xYUZzMno5MzJMYldmeUNvTlVlX1ZlY21RQXZUZ0Y0MTUtODc4cVpYQmY2a3cwa293aE9mUF9GMFpPM2VFX3RxZHpnLUVIajR3UFFFN3laaFg4MzdpTFowSjJLSzI4eXnSAfgBQVVfeXFMT1RhLUQtYmtYajJBbFB6Z1doRkRZdmpYTmZJeGdNTzVUakhvbHpDSjViS0hvSUx3X0NscmloY3M5dFNwQ19oUFVVUENTNVJXa2lzd0hCYmZVUnRCMzJjNlUzZlJHVDZnZGFncTk0Z1BfcjJiS3YzdWNzTWRvR1FTTGRuakU0YlpjX2lWcE0zQWRkVFpaekFWN2tlb1p2aXBMNnFpei1Ya0dVaXFtcXJFMmRPT3labXZ0LW9IUmFNOWxFYzBJWVhBR2REN2MyemZXQlpVMHFRWDN4SnhIdmxUd3VfV3dXZDdBUl9kSlpuaE15bzVrUzNVbUs?oc=5",
+      "source": "InfotechLead",
+      "date": "2026-12-03T11:29:20Z"
+     },
+     {
+      "title": "FPGA 'Dead or Pocket' Cartridge aiming to bring Sega Model 2 and more to Analogue Pocket",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTzB3MDZLVVZDRzB6c21ZSXVfdXQ1cHctekE2ZUJYM2Q2TUxTd1V3bXVRdDljMDN2Snp1elVzekRyN18yOXFIeHp5ZGl6aFJPaFAwZEE5YzZtOTBKRmV1bHZPNWwyYWR6aTNqWDFqcW9namNmWEtjaDZCSGZUME5SdmNPd1d0TV9UZXVqTFlHOXRHcFg2OERzZHFsYXY4SXU3aWVFa0FURDI1QzhJS2liWGdxQ0YzZ1NlM3RmNHNFNUNyZmEtZ1JNcQ?oc=5",
+      "source": "Time Extension",
+      "date": "2026-12-03T11:06:10Z"
+     }
+    ]
+   }
+  ]
+ }
+}
