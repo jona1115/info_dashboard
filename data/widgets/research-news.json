@@ -1,0 +1,191 @@
+{
+ "id": "research-news",
+ "title": "Research News · Nature, Science, IEEE & more",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "ea68e645ed49",
+ "attempted": "2026-12-12T11:22:46Z",
+ "status": "ok",
+ "updated": "2026-12-12T11:22:46Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "Nature",
+    "items": [
+     {
+      "title": "US lawmakers block controversial White House science overhaul",
+      "url": "https://www.nature.com/articles/d41586-026-04068-x",
+      "source": "Nature",
+      "date": "2026-12-12T00:00:00Z"
+     },
+     {
+      "title": "How humpback whales beat the heat in tropical waters",
+      "url": "https://www.nature.com/articles/d41586-026-03995-z",
+      "source": "Nature",
+      "date": "2026-12-11T00:00:00Z"
+     },
+     {
+      "title": "Briefing Chat: Live from the world’s biggest AI conference",
+      "url": "https://www.nature.com/articles/d41586-026-04071-2",
+      "source": "Nature",
+      "date": "2026-12-11T00:00:00Z"
+     },
+     {
+      "title": "Surge in delayed grant renewals at NIH linked to political screening",
+      "url": "https://www.nature.com/articles/d41586-026-04062-3",
+      "source": "Nature",
+      "date": "2026-12-11T00:00:00Z"
+     },
+     {
+      "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "url": "https://www.nature.com/articles/d41586-026-03914-2",
+      "source": "Nature",
+      "date": "2026-12-11T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "Science",
+    "items": [
+     {
+      "title": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
+      "url": "https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material",
+      "source": "Science News",
+      "date": "2026-12-11T12:41:00Z"
+     },
+     {
+      "title": "Trigger for Earth’s greatest mass extinction may be buried in the mantle",
+      "url": "https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle",
+      "source": "Science News",
+      "date": "2026-12-11T11:05:00Z"
+     },
+     {
+      "title": "Watch the world’s fastest swimming bacterium in action",
+      "url": "https://www.science.org/content/article/watch-world-s-fastest-swimming-bacterium-action",
+      "source": "Science News",
+      "date": "2026-12-11T04:55:00Z"
+     },
+     {
+      "title": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
+      "url": "https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised",
+      "source": "Science News",
+      "date": "2026-12-11T03:25:00Z"
+     },
+     {
+      "title": "Southern Ocean nears ominous shell-dissolving threshold",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "source": "Science News",
+      "date": "2026-12-11T03:18:00Z"
+     }
+    ]
+   },
+   {
+    "label": "IEEE Spectrum",
+    "items": [
+     {
+      "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+      "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-11T19:00:01Z"
+     },
+     {
+      "title": "Humans Have Rights. Machines Do Not",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-11T13:06:01Z"
+     },
+     {
+      "title": "How to Future-Proof Careers in the Age of AI",
+      "url": "https://spectrum.ieee.org/future-proof-careers-ai",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-09T19:00:02Z"
+     },
+     {
+      "title": "New Data Center Demos an Energy-Saving Mode",
+      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-09T14:00:01Z"
+     },
+     {
+      "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+      "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-07T19:00:01Z"
+     }
+    ]
+   },
+   {
+    "label": "Nature Electronics",
+    "items": [
+     {
+      "title": "HEMTs that keep their current",
+      "url": "https://www.nature.com/articles/s41928-026-01761-7",
+      "source": "Nature Electronics",
+      "date": "2026-12-11T00:00:00Z"
+     },
+     {
+      "title": "Interfacing MoS2 with oxide dielectrics in gate-all-around transistors",
+      "url": "https://www.nature.com/articles/s41928-026-01762-6",
+      "source": "Nature Electronics",
+      "date": "2026-12-11T00:00:00Z"
+     },
+     {
+      "title": "Making compute-in-memory flexible",
+      "url": "https://www.nature.com/articles/s41928-026-01758-2",
+      "source": "Nature Electronics",
+      "date": "2026-12-11T00:00:00Z"
+     },
+     {
+      "title": "Atomically thin channels for ferroelectric 3D NAND",
+      "url": "https://www.nature.com/articles/s41928-026-01756-4",
+      "source": "Nature Electronics",
+      "date": "2026-12-11T00:00:00Z"
+     },
+     {
+      "title": "TSMC’s A14 platform extends scaling beyond the transistor level",
+      "url": "https://www.nature.com/articles/s41928-026-01754-6",
+      "source": "Nature Electronics",
+      "date": "2026-12-11T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "Cell & PNAS",
+    "items": [
+     {
+      "title": "The Picasso principle for AI-assisted science",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01280-8?rss=yes",
+      "source": "Cell",
+      "date": "2026-12-10T00:00:00Z"
+     },
+     {
+      "title": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01336-X?rss=yes",
+      "source": "Cell",
+      "date": "2026-12-10T00:00:00Z"
+     },
+     {
+      "title": "When development runs in reverse: Lessons from a jellyfish that reverses its life cycle",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01397-8?rss=yes",
+      "source": "Cell",
+      "date": "2026-12-10T00:00:00Z"
+     },
+     {
+      "title": "Everything everywhere all at once: Will spatial transcriptomics dethrone mutants?",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01388-7?rss=yes",
+      "source": "Cell",
+      "date": "2026-12-10T00:00:00Z"
+     },
+     {
+      "title": "Genome reprogramming drives life cycle reversal and organismal rejuvenation",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01341-3?rss=yes",
+      "source": "Cell",
+      "date": "2026-12-10T00:00:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}

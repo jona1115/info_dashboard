@@ -1,0 +1,1468 @@
+{
+ "id": "us-key-events",
+ "title": "U.S. Key Events · Fed, Policy & Events",
+ "type": "key_events",
+ "view": "events",
+ "config_hash": "aaa1f7e91693",
+ "attempted": "2026-12-12T08:22:58Z",
+ "status": "ok",
+ "updated": "2026-12-12T08:22:58Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "as_of": "2026-12-12",
+  "days": 365,
+  "categories": [
+   {
+    "id": "fed",
+    "label": "Fed",
+    "chart": true
+   },
+   {
+    "id": "policy",
+    "label": "Policy",
+    "chart": true
+   },
+   {
+    "id": "event",
+    "label": "Event",
+    "chart": true
+   }
+  ],
+  "events": [
+   {
+    "date": "2025-12-24",
+    "end": null,
+    "title": "2025 deployment of federal forces: The Supreme Court blocks a request by president Trump to deploy the National Guard to Chicago, Illinois, rendering Operation Midway Blitz illegal.",
+    "url": "https://en.wikipedia.org/wiki/2025_deployment_of_federal_forces_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2025-12-30",
+    "end": null,
+    "title": "Alicia Johnson becomes the first Black woman to be elected to the Georgia Public Service Commission after winning the election for District 2.",
+    "url": "https://en.wikipedia.org/wiki/Alicia_Johnson",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-01-03",
+    "end": null,
+    "title": "The U.S. launches airstrikes on Venezuela and captures Venezuelan president Nicolás Maduro and his wife, Cilia Flores. The operation is named Absolute Resolve.",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-01-17",
+    "end": null,
+    "title": "Trump confirms that European countries will be hit with a 10% tariff on \"all or any goods\" exported to the US from February 1, amid the dispute over Greenland.",
+    "url": "https://en.wikipedia.org/wiki/Greenland_crisis",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-01-22",
+    "end": null,
+    "title": "Trump's Executive Order 14253 is carried out, removing exhibits commemorating the history of slavery in the United States at the President's House.",
+    "url": "https://en.wikipedia.org/wiki/Executive_Order_14253",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-01-23",
+    "end": null,
+    "title": "The Office of Foreign Assets Control imposes sanctions on British-Palestinian activist Zaher Birawi, alleging that he has ties with Hamas.",
+    "url": "https://en.wikipedia.org/wiki/Office_of_Foreign_Assets_Control",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-01-24",
+    "end": null,
+    "title": "Trump threatens Canada with 100% tariffs on all goods if the country's prime minister Mark Carney strikes a trade deal with China.",
+    "url": "https://en.wikipedia.org/wiki/Mark_Carney",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-01-28",
+    "end": null,
+    "title": "Fed holds rates at 3.5–3.75%",
+    "category": "fed",
+    "action": "hold",
+    "range": [
+     3.5,
+     3.75
+    ],
+    "change_bp": 0,
+    "detail": "vote 10–2; dissent: Stephen I. Miran, Christopher J. Waller (preferred a 25 bp cut)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+    "source": "Federal Reserve",
+    "chart": true
+   },
+   {
+    "date": "2026-01-28",
+    "end": null,
+    "title": "FBI investigation into the 2020 United States presidential election in Georgia: the Federal Bureau of Investigation raids the election center in Fulton County, Georgia.",
+    "url": "https://en.wikipedia.org/wiki/FBI_investigation_into_the_2020_United_States_presidential_election_in_Georgia",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-01-31",
+    "end": null,
+    "title": "A federal government shutdown begins.",
+    "url": "https://en.wikipedia.org/wiki/January%E2%80%93February_2026_United_States_federal_government_shutdown",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-02-03",
+    "end": null,
+    "title": "The government shutdown ends with a bill that funds DHS for two weeks.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-02-20",
+    "end": null,
+    "title": "Legal affairs of the second Trump presidency: The U.S. Supreme Court holds in a 6–3 ruling that the IEEPA does not give the President the power to set tariffs, striking down Trump's sweeping emergency tariffs via executive orders.",
+    "url": "https://en.wikipedia.org/wiki/Legal_affairs_of_the_second_Trump_presidency",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-02-21",
+    "end": null,
+    "title": "Trump announces that he will increase global tariffs to 15% following the Supreme Court decision the previous day, effective from February 24.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-02-27",
+    "end": null,
+    "title": "An extra-governmental group is reportedly working with the Trump administration to draft an executive order which would declare a national emergency and give the Trump administration extended powers over the administration of the 2026 United States elections. Trump denies his knowledge of the existence of such an executive order.",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_elections",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-02-28",
+    "end": null,
+    "title": "Iran war: The U.S. and Israel launch attacks on cities in Iran, and assassinate Iran's Supreme Leader Ali Khamenei. Iran launches retaliatory strikes against U.S. and Israeli military bases in the Gulf, with explosions reported in Bahrain, Iraq, Kuwait, Oman, Qatar, Saudi Arabia, and the United Arab Emirates, as well as additional spillover in Jordan and Syria.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-02-28",
+    "end": null,
+    "title": "Iran war protests",
+    "url": "https://en.wikipedia.org/wiki/Protests_against_the_2026_Iran_war_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-01",
+    "end": null,
+    "title": "2026 Austin bar shooting: Four people are killed, including the perpetrator, and 15 others are injured in a mass shooting at a bar in Austin, Texas. The FBI investigates the attack as potential terrorism, with the possible motive being linked to the U.S. strikes on Iran.",
+    "url": "https://en.wikipedia.org/wiki/2026_Austin_bar_shooting",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-04",
+    "end": null,
+    "title": "Defense Secretary Hegseth announces that a U.S. submarine has sunk an Iranian naval frigate in the Indian Ocean with a single Mark 48 torpedo, the first such sinking of an enemy ship since World War II. The Sri Lankan navy reports the IRIS Dena went down in the Indian Ocean, with 140 people on board missing. On the same day, the U.S. House Ethics Committee launches a formal investigation into Tony Gonzales.",
+    "url": "https://en.wikipedia.org/wiki/Islamic_Republic_of_Iran_Navy",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-04",
+    "end": "2026-03-05",
+    "title": "The Senate and House of Representatives reject War Powers Resolutions to halt Trump's actions in the 2026 Iran War without congressional approval.",
+    "url": "https://en.wikipedia.org/wiki/War_Powers_Resolution",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-17",
+    "end": null,
+    "title": "Trump criticizes NATO and other U.S. allies, saying he's been told they \"don't want to get involved\" in the Iran war.",
+    "url": "https://en.wikipedia.org/wiki/NATO",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-18",
+    "end": null,
+    "title": "Fed holds rates at 3.5–3.75%",
+    "category": "fed",
+    "action": "hold",
+    "range": [
+     3.5,
+     3.75
+    ],
+    "change_bp": 0,
+    "detail": "vote 11–1; dissent: Stephen I. Miran (preferred a 25 bp cut)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+    "source": "Federal Reserve",
+    "chart": true
+   },
+   {
+    "date": "2026-03-18",
+    "end": null,
+    "title": "2026 Minab school attack: Win Without War protestors display children's backpacks on Capitol Hill in protest of the Minab elementary school airstrike that killed 160 children. Several Democrats from Congress attend the protest.",
+    "url": "https://en.wikipedia.org/wiki/2026_Minab_school_attack",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-19",
+    "end": null,
+    "title": "The Pentagon seeks $200 billion in additional funds for the Iran war.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-21",
+    "end": null,
+    "title": "An anti-war protest is held in Philadelphia to call for U.S. Senators John Fetterman and Dave McCormick to bring an end to the war.",
+    "url": "https://en.wikipedia.org/wiki/Philadelphia",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-23",
+    "end": null,
+    "title": "Trump announces a postponement of U.S. strikes against Iranian power plants after what he calls \"productive\" negotiations. However, Iran's foreign ministry denies that such talks have taken place.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-24",
+    "end": null,
+    "title": "Democrat Emily Gregory wins a special election to represent the 87th House district of Florida which contains Mar-a-Lago.",
+    "url": "https://en.wikipedia.org/wiki/Emily_Gregory_(politician)",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-25",
+    "end": null,
+    "title": "Trump signs an executive order requiring proof of U.S. citizenship for voter registration.",
+    "url": "https://en.wikipedia.org/wiki/Voter_registration_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-03-27",
+    "end": null,
+    "title": "A House Ethics Committee panel finds that Florida Democratic Representative Sheila Cherfilus-McCormick committed ethics violations in misappropriating federal disaster money for her re-election campaign.",
+    "url": "https://en.wikipedia.org/wiki/United_States_House_Committee_on_Ethics",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-28",
+    "end": null,
+    "title": "Protests against Donald Trump: The third No Kings protests are held in all 50 U.S. states against the policies of Trump and his administration including the Iran war, ICE operations, and the January shootings of Renée Good and Alex Pretti.",
+    "url": "https://en.wikipedia.org/wiki/Protests_against_Donald_Trump",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-03-31",
+    "end": null,
+    "title": "Trump signs an executive order directing DHS to create voter lists and USPS to mail ballots only to people on the list.",
+    "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Homeland_Security",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-03-31",
+    "end": null,
+    "title": "A federal judge rules that Trump's Executive Order 14290 barring federal funding for NPR and PBS violates the First Amendment.⁠",
+    "url": "https://en.wikipedia.org/wiki/Executive_Order_14290",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-03-31",
+    "end": null,
+    "title": "The U.S. Supreme Court rules 8–1 that talk therapy used in conversion therapy is protected speech under the First Amendment and orders lower courts to apply strict scrutiny to a Colorado law banning conversion therapy on minors. This ruling potentially strikes down existing restrictions on conversion therapy in the U.S.",
+    "url": "https://en.wikipedia.org/wiki/Chiles_v._Salazar",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-04-01",
+    "end": null,
+    "title": "The Supreme Court hears oral arguments over the constitutionality of Trump's Executive Order 14160 ending birthright citizenship. Trump is in attendance, a first for a sitting president.",
+    "url": "https://en.wikipedia.org/wiki/Trump_v._Barbara",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-04-02",
+    "end": null,
+    "title": "The Colorado Court of Appeals vacates the nine-year sentence of 2020 election denier Tina Peters on First Amendment free speech grounds and remands the case for resentencing.",
+    "url": "https://en.wikipedia.org/wiki/Colorado_Court_of_Appeals",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-07",
+    "end": null,
+    "title": "Iran war",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-07",
+    "end": null,
+    "title": "Assistant District Attorney Clay Fuller, a Trump-endorsed Republican, wins the special election in Georgia to replace Marjorie Taylor Greene, who resigned in January following a public fallout with Trump.",
+    "url": "https://en.wikipedia.org/wiki/Clay_Fuller",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-07",
+    "end": null,
+    "title": "Judge Chris Taylor, the Democratic-backed candidate, wins election to the Wisconsin Supreme Court. The result expands the court's liberal majority to 5–2.",
+    "url": "https://en.wikipedia.org/wiki/Chris_Taylor_(judge)",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-08",
+    "end": null,
+    "title": "Trump threatens 50% tariffs on countries who distribute weapons to Iran.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-04-10",
+    "end": null,
+    "title": "Iran war: U.S. inflation rises to 3.3% year-on-year in March, a two-year high, driven by higher energy and goods prices linked to disruptions caused by the Iran war.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-11",
+    "end": null,
+    "title": "Iran and the United States hold ceasefire talks in Islamabad, Pakistan, making it the first highest-level engagement between the two countries since the Iranian Revolution in 1979. The U.S. delegation is led by Vance.",
+    "url": "https://en.wikipedia.org/wiki/Islamabad_Talks",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-15",
+    "end": null,
+    "title": "John Eastman is disbarred in California for his role in attempting to overturn the 2020 presidential election.",
+    "url": "https://en.wikipedia.org/wiki/John_Eastman",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-18",
+    "end": null,
+    "title": "Reactions to the Iran War: During the Coachella festival, The Strokes denounce the US-Israel strikes against Iran and accuse the Central Intelligence Agency of using violence to promote regime change while performing Oblivius.",
+    "url": "https://en.wikipedia.org/wiki/Reactions_to_the_2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-20",
+    "end": null,
+    "title": "Around 62 U.S. military veterans are arrested by the U.S. Capitol Police inside the United States Capitol in Washington, D.C. during a protest against the Iran war after occupying the Cannon House Office Building. Among those arrested are Center on Conscience & War executive director Mike Prysner and client Tyler Romero.",
+    "url": "https://en.wikipedia.org/wiki/United_States_Armed_Forces",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-21",
+    "end": null,
+    "title": "2026 Virginia redistricting amendment: Voters in Virginia approve a redistricting referendum aimed at boosting Democrats' chance of winning seats in the upcoming midterms.",
+    "url": "https://en.wikipedia.org/wiki/2026_Virginia_redistricting_amendment",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-25",
+    "end": null,
+    "title": "The US military announces that its strike on an alleged drug boat in the eastern Pacific killed two people.",
+    "url": "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-27",
+    "end": null,
+    "title": "The suspect in the White House Correspondents' Dinner shooting is charged with attempting to assassinate the president, along with weapon offences relating to the incident at the Washington DC Hilton. He does not enter a plea.",
+    "url": "https://en.wikipedia.org/wiki/Washington_Hilton",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-04-29",
+    "end": null,
+    "title": "Fed holds rates at 3.5–3.75%",
+    "category": "fed",
+    "action": "hold",
+    "range": [
+     3.5,
+     3.75
+    ],
+    "change_bp": 0,
+    "detail": "vote 8–4; dissent: Stephen I. Miran (preferred a 25 bp cut); dissent: Beth M. Hammack, Neel Kashkari, Lorie K. Logan",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+    "source": "Federal Reserve",
+    "chart": true
+   },
+   {
+    "date": "2026-04-30",
+    "end": null,
+    "title": "Trump signs a bill to fund the Department of Homeland Security, the Secret Service, the Coast Guard, FEMA, TSA, and the Cybersecurity and Infrastructure Security Agency, ending a 76-day partial government shutdown.",
+    "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Homeland_Security",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-05-01",
+    "end": null,
+    "title": "Iran war: President Donald Trump notifies lawmakers in Congress that the Iran war has been \"terminated\" ahead of a 60-day deadline under the War Powers Resolution which military operations must halt unless lawmakers authorize military force.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-05-03",
+    "end": null,
+    "title": "Iran war: President Trump announces Operation Project Freedom in an effort to secure commercial traffic across the Strait of Hormuz.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-05-04",
+    "end": null,
+    "title": "Iran war:",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-05-05",
+    "end": null,
+    "title": "Iran war:",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-05-06",
+    "end": null,
+    "title": "Iran war: Amid negotiations over the Strait of Hormuz crisis, President Trump says that the U.S. and Israeli war against Iran could end if Iran accepts a U.S. proposal, but warns that bombing would resume at \"a much higher level and intensity\" if it rejects the terms. Iran says it is reviewing the proposal.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-05-08",
+    "end": null,
+    "title": "Tariffs in the second Trump administration: the U.S. Court of International Trade rules that the 10% global tariffs imposed by Trump are illegal.",
+    "url": "https://en.wikipedia.org/wiki/Tariffs_in_the_second_Trump_administration",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-05-21",
+    "end": null,
+    "title": "DNC chair Ken Martin releases the full autopsy report into the Democratic Party's defeat in the 2024 U.S. presidential election, including criticism into the presidential campaign of then-US Vice President Kamala Harris.",
+    "url": "https://en.wikipedia.org/wiki/Democratic_National_Committee",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-05-25",
+    "end": null,
+    "title": "Iran war:",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-05-26",
+    "end": null,
+    "title": "2028 United States presidential election: American television writer Dan Greaney announces that he will run for the Republican nomination to succeed incumbent U.S. president Donald Trump in 2028.",
+    "url": "https://en.wikipedia.org/wiki/2028_United_States_presidential_election",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-05-26",
+    "end": null,
+    "title": "The South Carolina Senate rejects a redistricting effort to eliminate the state's single majority-Black district, held by Democrat U.S. Representative Jim Clyburn, before the upcoming U.S. midterms.",
+    "url": "https://en.wikipedia.org/wiki/South_Carolina_Senate",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-05-28",
+    "end": null,
+    "title": "Axios reports that U.S. and Iran negotiators have reached a ceasefire extension deal, pending Trump's approval.",
+    "url": "https://en.wikipedia.org/wiki/Axios_(website)",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-05-30",
+    "end": null,
+    "title": "The U.S. Southern Command announces that it conducted a strike on a vessel in the eastern Pacific, killing three male \"narco-terrorists\".",
+    "url": "https://en.wikipedia.org/wiki/United_States_Southern_Command",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-01",
+    "end": null,
+    "title": "Axios reports that Trump yelled at Benjamin Netanyahu over Israel's escalation in Lebanon amid a ceasefire, which threatened the U.S.-Iran negotiations to end the Iran War. Trump allegedly told Netanyahu, \"You're fucking crazy. You'd be in prison if it weren't for me. I'm saving your ass. Everybody hates you now. Everybody hates Israel because of this.\" Trump later confirms he had called Netanyahu \"crazy\".",
+    "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-02",
+    "end": null,
+    "title": "The U.S. Supreme Court allows Alabama to redistrict its congressional map for the upcoming midterm elections. The new map favors the Republican Party.",
+    "url": "https://en.wikipedia.org/wiki/Alabama",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-06-02",
+    "end": null,
+    "title": "The Trump administration proposes a 10% tariff on countries who failed to enforce bans on products made with forced labor.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-06-03",
+    "end": null,
+    "title": "The U.S. House passes a resolution by a vote of 215–208 to limit Trump's war powers and end hostilities in the Iran war with four Republicans (Tom Barrett (MI), Warren Davidson (OH), Brian Fitzpatrick (PA), and Thomas Massie (KY)) joining all Democrats. The resolution is seen as symbolic as it would need to pass the U.S. Senate and survive a presidential veto; Trump derides the defecting Republicans as \"grandstanders\".",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-06-04",
+    "end": null,
+    "title": "Arizona Attorney General Kris Mayes says she will seek new indictments against fake electors involved in attempting to overturn the 2020 election in the state following a denial of an appeal by Mayes that would require prosecutors to send the case back to the grand jury.",
+    "url": "https://en.wikipedia.org/wiki/Arizona_Attorney_General",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-04",
+    "end": null,
+    "title": "The U.S. House passes legislation to provide new aid to Ukraine and new sanctions on Russia.",
+    "url": "https://en.wikipedia.org/wiki/Ukraine",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-06-06",
+    "end": null,
+    "title": "Iran war: The United States military strikes Iranian coastal radar sites after shooting down Iranian drones launched towards the Strait of Hormuz. Iran responds by launching missiles and drones towards U.S. military facilities in Bahrain and Kuwait.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-09",
+    "end": null,
+    "title": "Controversial candidate Graham Platner wins the Democratic primary for the US Senate election in Maine.",
+    "url": "https://en.wikipedia.org/wiki/Graham_Platner",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-09",
+    "end": null,
+    "title": "Iran war: The U.S. military launches new strikes against Iran in response to the downing of a U.S. Army Apache helicopter near the Strait of Hormuz, further straining a fragile ceasefire.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-10",
+    "end": null,
+    "title": "The Florida Supreme Court declines to block a new Republican-drawn congressional map from being used in the midterm elections. The map could enable Republicans to gain as many as four additional seats in the U.S. House.",
+    "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_Florida",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-14",
+    "end": null,
+    "title": "Iran war: Trump and Iran announce that they have reached an agreement to end the war and reopen the Strait of Hormuz. Trump also says that he has authorized the lifting of the US naval blockade of Iran. The US military later clarifies that the blockade will remain in effect until the agreement is signed on 19 June.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-15",
+    "end": null,
+    "title": "Iran War: US Vice President JD Vance announces that the Islamabad Memorandum was digitally signed by the US and Iran the previous day.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-17",
+    "end": null,
+    "title": "Fed holds rates at 3.5–3.75%",
+    "category": "fed",
+    "action": "hold",
+    "range": [
+     3.5,
+     3.75
+    ],
+    "change_bp": 0,
+    "detail": "vote 12–0",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+    "source": "Federal Reserve",
+    "chart": true
+   },
+   {
+    "date": "2026-06-17",
+    "end": null,
+    "title": "Iran war:",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-23",
+    "end": null,
+    "title": "Iran war: The Senate, by a vote of 50–48, mandates the United States to either end its war operations or seek congressional consent to continue fighting.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-24",
+    "end": null,
+    "title": "President Trump cancels a planned signing ceremony for the bipartisan 21st Century ROAD to Housing Act, saying that he will not sign the bill until Congress passes the unrelated SAVE America Act, a voter identification and proof-of-citizenship bill.",
+    "url": "https://en.wikipedia.org/wiki/21st_Century_ROAD_to_Housing_Act",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-06-25",
+    "end": null,
+    "title": "In Mullin v. Al Otro Lado, the U.S. Supreme Court rules 6–3 that migrants stopped on the Mexican side of the U.S.–Mexico border have not \"arrived in the United States\" for the purposes of federal immigration law, allowing the federal government to revive its \"metering\" policy for asylum seekers at border crossings.",
+    "url": "https://en.wikipedia.org/wiki/Mullin_v._Al_Otro_Lado",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-06-27",
+    "end": null,
+    "title": "Iran war: the US military announces that it struck Iranian military surveillance infrastructure, communication systems, air defense sites, drone storage facilities, and minelayer capabilities at the commander-in-chief's direction in retaliation for an alleged Iranian attack against a ship in the Hormuz.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-28",
+    "end": null,
+    "title": "Iran war: the U.S. and Iran agree to stop the exchange of attacks between them.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-29",
+    "end": null,
+    "title": "In Trump v. Slaughter, the US Supreme Court rules 6–3 that the president may remove Federal Trade Commission commissioners at will, overturning the 1935 precedent set by Humphrey's Executor v. United States and expanding presidential removal power over independent regulatory agencies. In a separate 5–4 ruling in Trump v. Cook, the Court leaves in place an injunction blocking Trump's attempted removal of Federal Reserve Board of Governors member Lisa D. Cook, holding that Federal Reserve governors retain for-cause removal protections.",
+    "url": "https://en.wikipedia.org/wiki/Trump_v._Slaughter",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-06-30",
+    "end": null,
+    "title": "Iran war: Iran announces that it was unable to export any oil during the US blockade of its ports.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-06-30",
+    "end": null,
+    "title": "In Trump v. Barbara, the US Supreme Court rules 5-4 that birthright citizenship is guaranteed under the Fourteenth Amendment and strikes down Trump's Executive Order 14160. Justice Kavanaugh concurs that the executive order should be struck down, but he believes that birthright citizenship is in federal statutory law rather than the Constitution.",
+    "url": "https://en.wikipedia.org/wiki/Trump_v._Barbara",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-06-30",
+    "end": null,
+    "title": "In West Virginia v. B.P.J. and Little v. Hecox, the US Supreme Court rules 6–3 that states may ban transgender athletes from participating in women and girls' sports.",
+    "url": "https://en.wikipedia.org/wiki/West_Virginia_v._B._P._J.",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-06-30",
+    "end": null,
+    "title": "In National Republican Senatorial Committee v. FEC, the US Supreme Court rules 6–3 that federal limits on political parties for campaign finance violate the First Amendment's Free Speech Clause and strikes down those provisions in the Federal Election Campaign Act.",
+    "url": "https://en.wikipedia.org/wiki/National_Republican_Senatorial_Committee_v._FEC",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-07-01",
+    "end": null,
+    "title": "Trade Representative Jamieson Greer announces that the US will not renew the USMCA free trade agreement signed during Trump's first administration.",
+    "url": "https://en.wikipedia.org/wiki/Jamieson_Greer",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-07-08",
+    "end": null,
+    "title": "Iran war: the interim ceasefire between the United States and Iran breaks down after Iranian attacks on commercial vessels in the Strait of Hormuz. Trump declares the agreement \"over\", while saying that negotiations may continue.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-07-08",
+    "end": null,
+    "title": "At the 2026 NATO summit in Ankara, Trump says that he has ordered Treasury Secretary Scott Bessent to halt all U.S. trade with Spain, calls Spain a \"terrible partner\" in NATO amid disputes over Spain's defense spending and the Iran War, and declares that the US will provide Ukraine a license to build Patriot missiles.",
+    "url": "https://en.wikipedia.org/wiki/2026_NATO_summit",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-07-11",
+    "end": null,
+    "title": "Iran war: Iran's IRGC navy says that it has closed the Strait of Hormuz until further notice after firing a warning shot at a vessel trying to transit through an unapproved route.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-07-13",
+    "end": null,
+    "title": "2026 Iran war: Trump announces that the US will reinstate the \"Iranian blockade in the Strait of Hormuz\" and impose a 20% toll on cargo shipping through the strait. American-led Combined Maritime Forces' Joint Maritime Information Centre (JMIC) announces that the US naval blockade on Iran will start the following day. Trump formally informs the US Congress that the country has renewed hostilities against Iran.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-07-14",
+    "end": null,
+    "title": "2026 Iran war: Trump cancels plans to impose fees in the Strait of Hormuz.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-07-20",
+    "end": null,
+    "title": "2026 Iran war: The U.S. military conducts a ninth consecutive night of strikes on Iranian targets, which President Trump says are retaliation for the deaths of three American soldiers.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-07-21",
+    "end": null,
+    "title": "The US announces a trade agreement with Jordan.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-07-22",
+    "end": null,
+    "title": "2026 Iran war: The US conducts its 11th consecutive night of strikes in Iran. Trump states that the US would strike and destroy Iran's bridges and power plants for each ship it attacks in the Strait of Hormuz.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-07-23",
+    "end": null,
+    "title": "2026 Iran war: The US conducts its 12th consecutive night of strikes in Iran. The American military uses a B-1 long-range bomber to strike IRGC targets in Iran for the first time since fighting with Iran resumed 12 days prior. The US House approves a symbolic legislation instructing Trump to cease US military action against Iran, but the Senate backs Trump.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-07-23",
+    "end": null,
+    "title": "United States Trade Representative Jamieson Greer imposes tariffs of 10% or 12.5% on most imports from 60 major trading partners, including China, the United Kingdom and the European Union, citing their failure to adequately restrict imports produced using forced labour. The countries and territories affected account for 99.4% of US imports.",
+    "url": "https://en.wikipedia.org/wiki/Jamieson_Greer",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-07-25",
+    "end": null,
+    "title": "2026 Iran war: US forces cease overnight strikes against Iran after 13 nights of attacks.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-07-29",
+    "end": null,
+    "title": "Fed holds rates at 3.5–3.75%",
+    "category": "fed",
+    "action": "hold",
+    "range": [
+     3.5,
+     3.75
+    ],
+    "change_bp": 0,
+    "detail": "vote 9–3; dissent: Beth M. Hammack, Neel Kashkari, Lorie K. Logan (preferred a 25 bp hike)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+    "source": "Federal Reserve",
+    "chart": true
+   },
+   {
+    "date": "2026-07-30",
+    "end": null,
+    "title": "The US awards Lockheed Martin a record $58.6 billion contract to manufacture Patriot missile interceptors, as the Middle Eastern crisis and the Russo-Ukrainian war reduced global US military armament stocks.",
+    "url": "https://en.wikipedia.org/wiki/Lockheed_Martin",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-07-30",
+    "end": null,
+    "title": "Iran war:",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-07-31",
+    "end": null,
+    "title": "Trump orders the military to undertake massive military strikes against Iran, which may begin as early as that weekend and last for several days, in order to push the Iranian regime to negotiate.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-08-01",
+    "end": null,
+    "title": "Cyberwarfare during the Iran war: The New York Times reports, citing state and local officials, that evidence leads to Iran in a series of cyberattacks against water systems in at least seven US states, with Michigan being the second state to report the attacks publicly.",
+    "url": "https://en.wikipedia.org/wiki/Cyberwarfare_during_the_2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-08-02",
+    "end": null,
+    "title": "2026 Iran war: Following Qatari diplomatic efforts to avert planned strikes and reopen the Strait of Hormuz, and concerns raised by Saudi Crown Prince Mohammed bin Salman over the proposed operation, Trump says that the United States and Israel have called off an attack on Iran after Tehran requested additional time to reach an agreement. Trump nevertheless stresses that the United States remains prepared to launch a large-scale bombing campaign against Iran.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-08-07",
+    "end": null,
+    "title": "A sweeping Russia sanctions bill negotiated by the late Senator Lindsey Graham is passed by the Senate to force Russian President Vladimir Putin to end the Russo-Ukrainian war.",
+    "url": "https://en.wikipedia.org/wiki/Lindsey_Graham",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-08-08",
+    "end": null,
+    "title": "The United States Department of Defense asks the US defense sector to accelerate the manufacturing and delivery of armaments, including ammunition that is in short supply because of the 2026 Iran war.",
+    "url": "https://en.wikipedia.org/wiki/United_States_Department_of_Defense",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-08-12",
+    "end": null,
+    "title": "2026 Iran war: US media reports that sailors on the Abraham Lincoln attempted to jump overboard owing to poor conditions such as food shortages, a mental health crisis, and broken toilets that affected all crew members, including female soldiers. Pete Hegseth, the US secretary of defense, denounces the sailors as liars. The US eventually opts to send the aircraft carrier USS George Washington to the Middle East to replace the Lincoln, removing its last aircraft carrier in the Pacific.",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-08-15",
+    "end": null,
+    "title": "The Democratic National Committee votes to approve South Carolina as the first U.S. state of the 2028 presidential primaries cycle for the Democratic Party in the upcoming presidential election.",
+    "url": "https://en.wikipedia.org/wiki/Democratic_National_Committee",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-08-17",
+    "end": null,
+    "title": "Trump orders the Pentagon to reduce yearly joint exercises with South Korea, saying that Seoul refused to help with the 2026 Iran war and citing his good relationship with North Korean leader Kim Jong Un.",
+    "url": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-08-17",
+    "end": null,
+    "title": "The 60-day deadline for the US and Iran to negotiate a \"final deal\" to end the 2026 Iran war expires. Following the official end of the US-Iran ceasefire, Trump urges Iran to surrender.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-08-18",
+    "end": null,
+    "title": "President Tomoko Akane of the International Criminal Court and a senior trial lawyer at the court who was part of a team which sought an arrest warrant for Israeli Prime Minister Benjamin Netanyahu for alleged war crimes in the Gaza war is sanctioned by the US.",
+    "url": "https://en.wikipedia.org/wiki/Tomoko_Akane",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-08-19",
+    "end": null,
+    "title": "Jessica Bowie, a 35-year-old woman, is arrested over an alleged Islamic State-inspired terrorist attack on the New York State capital.",
+    "url": "https://en.wikipedia.org/wiki/Islamic_State",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-08-22",
+    "end": null,
+    "title": "50% tariffs are imposed by the Trump administration on Canadian exports.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-08-27",
+    "end": null,
+    "title": "Trump signs an executive order to rename Lake Ontario as \"Lake America\" in federal agency usage.",
+    "url": "https://en.wikipedia.org/wiki/Lake_Ontario",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-08-29",
+    "end": null,
+    "title": "A federal court in California rules that Trump cannot deport students who criticize the Israeli war in Gaza.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-09-02",
+    "end": null,
+    "title": "Birthright citizenship in the United States: American federal judge Deborah Boardman of the U.S. District Court for the District of Maryland blocks an attempt by the Trump administration to implement an executive order aimed at ending birthright citizenship in the United States.",
+    "url": "https://en.wikipedia.org/wiki/Birthright_citizenship_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-09-04",
+    "end": null,
+    "title": "The price of diesel hits an all-time high of $5.85 per gallon, compared to an average of $3.71 a year ago and exceeding the previous high following Russia's full-scale invasion of Ukraine.",
+    "url": "https://en.wikipedia.org/wiki/Diesel_fuel",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-09-05",
+    "end": null,
+    "title": "Steve Witkoff and Jared Kushner meet Russian president Vladimir Putin in Moscow to deliver a proposal to end the war in Ukraine.",
+    "url": "https://en.wikipedia.org/wiki/Steve_Witkoff",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-09-09",
+    "end": null,
+    "title": "Trump promises a $5,000 \"Trump dividend\" to every adult US citizen if the Republican Party retains control of both chambers of Congress in the November midterm elections. The proposal, which could cost $1.3 trillion and would require congressional approval, raises legal questions because the payments are conditional on a Republican electoral victory.",
+    "url": "https://en.wikipedia.org/wiki/Republican_Party_(United_States)",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-09-14",
+    "end": null,
+    "title": "The Supreme Court rejects the Trump administration's request to lift an injunction blocking new United States Postal Service restrictions on mail-in voting ahead of the midterm elections.",
+    "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-09-16",
+    "end": null,
+    "title": "Fed raises rates 25 bp to 3.75–4%",
+    "category": "fed",
+    "action": "hike",
+    "range": [
+     3.75,
+     4
+    ],
+    "change_bp": 25,
+    "detail": "vote 12–0",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+    "source": "Federal Reserve",
+    "chart": true
+   },
+   {
+    "date": "2026-09-17",
+    "end": null,
+    "title": "Lockheed Martin receives the first batch of Patriot interceptor parts from General Motors less than a month after the two companies signed a manufacturing agreement, in a success for the Pentagon's push for faster weapon production, particularly the Patriot missile defense system, as it remained one of the world's most sought-after weapons for the US war in Iran and Russia's war in Ukraine.",
+    "url": "https://en.wikipedia.org/wiki/Lockheed_Martin",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-09-18",
+    "end": null,
+    "title": "Russia and China veto a US proposal for UN experts to continue monitoring UN sanctions on Iran over its nuclear program.",
+    "url": "https://en.wikipedia.org/wiki/International_sanctions_against_Iran",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-09-19",
+    "end": null,
+    "title": "Trump signs the \"Lindsey O Graham Sanctioning Russia and Iran Act of 2026,\" which allows him to impose tariffs of up to 100 percent on Russian oil buyers, including China and India, in response to the country's war in Ukraine, as well as to extend existing sanctions on Iran.",
+    "url": "https://en.wikipedia.org/wiki/Lindsey_O._Graham_Sanctioning_Russia_and_Iran_Act_of_2026",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-09-19",
+    "end": null,
+    "title": "The United States Southern Command states that its strike on a vessel in the Caribbean killed four people, adding that confirmed intelligence indicated the vessel's active participation in narco-trafficking.",
+    "url": "https://en.wikipedia.org/wiki/United_States_Southern_Command",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-09-23",
+    "end": null,
+    "title": "Iranian president Masoud Pezeshkian arrives in New York to speak at the United Nations General Assembly, the first time an elected leader from a nation at war with the United States sets foot on American soil to address a UN gathering.",
+    "url": "https://en.wikipedia.org/wiki/Masoud_Pezeshkian",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-09-24",
+    "end": null,
+    "title": "The Navy confirms that eight sailors from the USS Lincoln group, which spent a record-setting amount of time at sea in support of the Iran war, attempted suicide.",
+    "url": "https://en.wikipedia.org/wiki/USS_Abraham_Lincoln_(CVN-72)",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-09-26",
+    "end": null,
+    "title": "Trump rejects Iran's seven-day ceasefire proposal over nuclear concerns.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-09-28",
+    "end": null,
+    "title": "Secretary of State Marco Rubio orders that the Iranian delegation to the UN General Assembly immediately leave the country after overstaying amid stalled negotiations to end the war between both nations.",
+    "url": "https://en.wikipedia.org/wiki/Marco_Rubio",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-09-30",
+    "end": null,
+    "title": "The Trump administration concludes the withdrawal of US soldiers from their final bases in Iraq, marking the end of the US-led coalition's war against ISIL.",
+    "url": "https://en.wikipedia.org/wiki/Operation_Inherent_Resolve",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-10-01",
+    "end": null,
+    "title": "The US imposes new sanctions on Iran, targeting rail, automotive, manufacturing, and steel sectors, as well as overseas suppliers, saying that the goal is to economically isolate the Iranian government.",
+    "url": "https://en.wikipedia.org/wiki/Government_of_Iran",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-10-02",
+    "end": null,
+    "title": "The US imposes sanctions on Hamas' financing network, which includes two French-based funds.",
+    "url": "https://en.wikipedia.org/wiki/Hamas",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-10-05",
+    "end": null,
+    "title": "Responding to diesel price spikes tied to the conflict in Iran, Trump signs Executive Order 14435, permitting highway use of dyed diesel and deferring the 24.4-cent federal excise tax through 31 December.",
+    "url": "https://en.wikipedia.org/wiki/Dyed_diesel",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-10-08",
+    "end": null,
+    "title": "The US imposes additional sanctions on Iran's shadow fleet.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-10-08",
+    "end": null,
+    "title": "Trump instructs the Pentagon to prepare military options in case active combat operations against Iran resume even as he said on that day that strikes would not renew prior to the midterm elections on November 3.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-10-09",
+    "end": null,
+    "title": "During a White House event, Trump declares that the war with Iran will \"be over soon, one way or the other,\" suggesting that the almost eight-month-old conflict would either be resolved diplomatically or militarily.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-10-13",
+    "end": null,
+    "title": "Trump says the US will make a decision on Iran \"very soon\", describing it as a \"failed country\" and claiming its inflation has reached 300%. His remarks coincide with reports that Israeli prime minister Benjamin Netanyahu urged renewed military action against Iran before the 27 October Israeli election, which Netanyahu's office denies.",
+    "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-10-20",
+    "end": null,
+    "title": "Trump signs an act into law designating the Chiricahua National Monument near Willcox, Arizona, as a national park, the first new national park in six years.",
+    "url": "https://en.wikipedia.org/wiki/Chiricahua_National_Park",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-10-22",
+    "end": null,
+    "title": "The Department of Justice accuses the Democrats of promoting a spoiler candidate with the same name as Republican incumbent candidate Dan Sullivan in the 2026 United States Senate election in Alaska to confuse voters. The DOJ sues the state of Alaska to block the results if Senator Sullivan loses the election by a small margin.",
+    "url": "https://en.wikipedia.org/wiki/Spoiler_effect",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-10-23",
+    "end": null,
+    "title": "The White House announces that a ceasefire in the Russian-occupied Ukrainian city of Oleshky has been agreed by President Putin and President Zelenskyy, mediated by First Lady Melania Trump.",
+    "url": "https://en.wikipedia.org/wiki/Oleshky",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-10-28",
+    "end": null,
+    "title": "Fed holds rates at 3.75–4%",
+    "category": "fed",
+    "action": "hold",
+    "range": [
+     3.75,
+     4
+    ],
+    "change_bp": 0,
+    "detail": "vote 10–2; dissent: Lisa D. Cook, Beth M. Hammack (preferred a 25 bp hike)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "source": "Federal Reserve",
+    "chart": true
+   },
+   {
+    "date": "2026-11-03",
+    "end": null,
+    "title": "2026 United States midterm elections: in a blue wave, the Democratic Party wins majorities in both the House of Representatives and the Senate.",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_elections",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-11-04",
+    "end": null,
+    "title": "The US imposes new sanctions on companies and individuals in India and Turkey with ties to the Iranian government.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-11-05",
+    "end": null,
+    "title": "A Venezuelan man is detained near the White House on suspicion of plotting to assassinate Trump.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-11-06",
+    "end": null,
+    "title": "Trump declares that the US conducted \"minor\" strikes against Iran, targeting \"a little bit of an anti-aircraft device.\"",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-11-10",
+    "end": null,
+    "title": "The House of Representatives blocks an impeachment effort against Defense Secretary Pete Hegseth initiated by outgoing Rep. Thomas Massie (R-KY) by a vote of 211–204. The vote is along party lines with the exception of Massie, and eleven Democrats are no-shows for the vote.",
+    "url": "https://en.wikipedia.org/wiki/United_States_House_of_Representatives",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-11-11",
+    "end": null,
+    "title": "Democrat Scott Colom defeats incumbent Cindy Hyde-Smith in the Mississippi Senate election, becoming the state's first Black person elected to the United States Senate since 1874 and the first Democrat elected to the seat since 1982.",
+    "url": "https://en.wikipedia.org/wiki/Scott_Colom",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-11-17",
+    "end": null,
+    "title": "A federal judge in Brooklyn sentences Pakistani national Asif Merchant to 27½ years imprisonment for plotting with the Iranian government to assassinate U.S. officials, including Trump, Biden, and Nikki Haley.",
+    "url": "https://en.wikipedia.org/wiki/Nikki_Haley",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-11-17",
+    "end": null,
+    "title": "Democrat Mary Peltola defeats incumbent Republican senator Dan Sullivan in the 2026 United States Senate election in Alaska, becoming the first Alaska Native elected to the United States Senate and the first Democrat to win a Senate election in the state since 2008.",
+    "url": "https://en.wikipedia.org/wiki/Mary_Peltola",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-11-22",
+    "end": null,
+    "title": "The Democratic Party secures its largest House majority since 1992, after the race is called for Democrat Chuck Hubbard in North Carolina's 5th congressional district. His win, against Republican incumbent Virginia Foxx, takes the party's total number of seats to 258, with four midterm races yet to be called.",
+    "url": "https://en.wikipedia.org/wiki/Democratic_Party_(United_States)",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-11-23",
+    "end": null,
+    "title": "The US imposes sanctions on dozens of individuals related to the Iranian government's shadow banking networks.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States",
+    "source": "Wikipedia",
+    "category": "policy",
+    "chart": true
+   },
+   {
+    "date": "2026-12-03",
+    "end": null,
+    "title": "2026 United States House of Representatives elections: the Democratic Party wins its 260th seat in the United States House of Representatives for the upcoming 120th United States Congress after Jake Johnson wins the election in Minnesota's 1st congressional district, the largest Democratic majority since 1992.",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-12-08",
+    "end": null,
+    "title": "Democratic representative Alexandria Ocasio-Cortez announces her candidacy for the 2028 United States Senate election in New York, following Senate Minority Leader Chuck Schumer's announcement that he will retire in 2028.",
+    "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   },
+   {
+    "date": "2026-12-09",
+    "end": null,
+    "title": "Fed raises rates 25 bp to 4–4.25%",
+    "category": "fed",
+    "action": "hike",
+    "range": [
+     4,
+     4.25
+    ],
+    "change_bp": 25,
+    "detail": "vote 12–0",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "source": "Federal Reserve",
+    "chart": true
+   },
+   {
+    "date": "2026-12-11",
+    "end": null,
+    "title": "Trump announces that Russian president Vladimir Putin agreed to a temporary ceasefire with Ukraine for New Year's (31 December to 2 January) and Orthodox Christmas (6 to 8 January), and that a 3,404-person POW exchange negotiated in Abu Dhabi has been finalized.",
+    "url": "https://en.wikipedia.org/wiki/Orthodox_Christmas",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": true
+   }
+  ]
+ }
+}

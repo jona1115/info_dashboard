@@ -1,0 +1,226 @@
+{
+ "id": "headlines-world",
+ "title": "Headlines · U.S. & World",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "787a9f02bd38",
+ "attempted": "2026-12-12T11:22:41Z",
+ "status": "ok",
+ "updated": "2026-12-12T11:22:41Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "CNN",
+    "items": [
+     {
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQkQ2Y25FX0R2cWw1TnFJRk1GUDZlYURUOFhUY0lzZWNHRHVUbk5LeF9pSFY5V3B2d3NONy12dzRUMEQ5VzV3NjRHZ2NRNHdKZXVmVFJ2Z2VNTFREMGVoMV9ZRWdZeXJjMWZhSzVqTUprYzgzOHJsS1E1SEE1XzFLSFRtUlp3VWRUNGNR?oc=5",
+      "source": "CNN",
+      "date": "2026-12-12T11:17:51Z"
+     },
+     {
+      "title": "Rallies and vigils to be held coast-to-coast to demand justice in fatal NYC subway beating of Jacky Liang",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XbXVfOF9qZDEyY3dqNnRaQzJYVUNWeGlJNnlmX0ZnOVZlQzlSOUF2RlpQYWppcUdQel9sMFhiQnVmMUlfRUM3NFU4dTRoTkE1OG1BNldyNFRsd2FESUR6aUhQZDltc01ndThlbEJqcw?oc=5",
+      "source": "CNN",
+      "date": "2026-12-12T11:00:49Z"
+     },
+     {
+      "title": "It was shaping up to be my best career day. Then came a surprise cancer diagnosis",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TX2FUNGg5V2NYN2ZZQVl5OEFDeTNMUFNLOGVCbjlLRXdDQzVpRWZiOWNaZUo3THpJN2Z4UktLaUtEQUQ3Z2FsS2JqY0NUR21PMF9sUkRzVjczVDdGb1Z1RWNlNFJRTEtfNnlV?oc=5",
+      "source": "CNN",
+      "date": "2026-12-12T11:00:23Z"
+     },
+     {
+      "title": "Louisiana runoffs cap off the midterms. Do they also mark an end to GOP redistricting ambitions?",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ycWFHZDdpanh1RFpNczZfcWhLbUVBbmZPYWN1cEs2VjlYWVBTazFiY3g3WU0wbXNlY2d0UXlhY1luOWYxWG5ndjAyMnRMVjNIQkhkVUl1ODFWZXRMRWdPUkFBaWYtOVU4eEdnN3Nod20?oc=5",
+      "source": "CNN",
+      "date": "2026-12-12T11:00:22Z"
+     },
+     {
+      "title": "Tragedy brings spotlight to New York’s subway",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa25Cal9STVl0bjVxZGZha1VfV1d3eEpTZ2czbGhwaWduQkU1SC1PdUdzbXZXT3B6Z2lIay1POXVHUDdwNjhZX0EwMmtyVzVDOGlQalVxeHphMlRVdEZ5aUJhTWZwT0FqaEhKYUVNVmNUeG5jcXJLVktBdzR2Y2hza1NndXNIbzdYVUtwcFVlVG9zS3NpRnRSVEJfTG0?oc=5",
+      "source": "CNN",
+      "date": "2026-12-12T11:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "Wall Street Journal",
+    "items": [
+     {
+      "title": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejU0cTZidzZwQmswWnF6Mm5PV3NtenV2QmtVbzB3LVpyeXZDMmpFcVJzYlljeXBXWW9aT1o2M0hJYXNscnRUdnQ0TG5pa0twcHpBNnRvalJicGdLUWdJVG41bUo3MWpvZXhyX3NIdXJHZjlOaXVLYUFpakRNdHY2T3Q5YmZ0TG1vMGxFaEpJOGNOSWR4Y3JNZVpubUFfb2xlTG1IUWZXb29tamc?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-12T11:19:43Z"
+     },
+     {
+      "title": "FBI Director Patel Makes Unannounced Trip to Russia",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXpCSXlnWnBCakFnOXVoYXliU2s3ODZTd1RiWFdNSk1pbktuTFlOXzFtUGVKRzdsT1pNd19MQzg5d2JGa1hPM3dpTG1Pc09INHhrbHRNQkljYkdjaXFBSUdCZUlrTTYwd2Zra3ZaQWhleWlCcjlyODVUVlROc1pQTDJrOXRTMXY5eWxOVE0tN3Nobk5rTWk0?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-12T10:43:24Z"
+     },
+     {
+      "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-12T10:30:00Z"
+     },
+     {
+      "title": "How Lego Trounced the Rest of the Toy Industry",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzUwRURaeWF2T0xMcVFSUHhHRm5MQ01nZ0pLSVlfOFd5d0wzWUlHNU11eE1ZV0QyTTRKRV8xZkpSQl9NcVJoNjNFTXFMX3BDWGh6QU01bTY5a2FHWFNMaHdIQkpDdV9yclVhMkFtZGVNZUFKaDlka0E1Yk1EWmRvZjZvYWt5WlZrb2VEbW9COGVrMTJiRUE?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-12T10:22:00Z"
+     },
+     {
+      "title": "China’s Censors Tackle Billionaire Romance and Other ‘Vulgar’ Microdrama Tropes",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR0FTYU5aMnhFZVVwdkttNU9NLTZHV2xCYmFkY0xlVlJ0SHdYc083alJ6OFJSWnMzamNhMzBRUEpQcTNablRBbm5zWG8tWm4yUHhzdjdkRlVpSVExODdraEZzdUloX3JCNmdmTS1XTXlIZWNhempvVnZQUnhxVk1oQlBkNUdLS1V2NjlQZF96cS1vZTVaNnBRWWlQT1hDM3UwbW1vNTFZeEZOQ2pVNDFEbExjNUZXYlJN?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-12T10:11:20Z"
+     }
+    ]
+   },
+   {
+    "label": "Fox News",
+    "items": [
+     {
+      "title": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
+      "url": "https://www.foxnews.com/world/exclusive-former-balkan-leader-delivers-grim-ukraine-war-prediction-trump-pushes-peace",
+      "source": "Fox News",
+      "date": "2026-12-12T11:00:48Z"
+     },
+     {
+      "title": "GLP-1 dining trend is 'quicker path' to processed food, restaurant owner warns",
+      "url": "https://www.foxnews.com/food-drink/glp-1-dining-trend-quicker-path-processed-food-restaurant-owner-warns",
+      "source": "Fox News",
+      "date": "2026-12-12T11:00:19Z"
+     },
+     {
+      "title": "Anti-white racism, rape allegation, residency questions cloud final two midterm races to decide House split",
+      "url": "https://www.foxnews.com/politics/anti-white-racism-rape-allegation-residency-questions-cloud-final-two-midterm-races-decide-house-split",
+      "source": "Fox News",
+      "date": "2026-12-12T11:00:09Z"
+     },
+     {
+      "title": "From decorated military career to accused murderer: Who is the husband charged in Arkansas socialite's death?",
+      "url": "https://www.foxnews.com/us/decorated-military-career-accused-murderer-husband-charged-arkansas-socialite-death",
+      "source": "Fox News",
+      "date": "2026-12-12T11:00:09Z"
+     },
+     {
+      "title": "Who goes next? Trump’s Cabinet faces exit pressure before Dem Senate takeover",
+      "url": "https://www.foxnews.com/politics/trump-cabinet-faces-exit-pressure-dem-senate-takeover",
+      "source": "Fox News",
+      "date": "2026-12-12T11:00:06Z"
+     }
+    ]
+   },
+   {
+    "label": "New York Times",
+    "items": [
+     {
+      "title": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
+      "url": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+      "source": "NYT",
+      "date": "2026-12-12T10:15:08Z"
+     },
+     {
+      "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+      "source": "NYT",
+      "date": "2026-12-12T10:01:33Z"
+     },
+     {
+      "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
+      "source": "NYT",
+      "date": "2026-12-12T10:01:26Z"
+     },
+     {
+      "title": "Iran War Could Usher in a New Energy World Order",
+      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "source": "NYT",
+      "date": "2026-12-12T10:01:04Z"
+     },
+     {
+      "title": "Trump Expands Use of Political Appointees Across Federal Government",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+      "source": "NYT",
+      "date": "2026-12-12T10:00:26Z"
+     }
+    ]
+   },
+   {
+    "label": "Reuters",
+    "items": [
+     {
+      "title": "Blasts at Serbian defence facility cause deaths, 700 injured",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-12T11:15:43Z"
+     },
+     {
+      "title": "Catalan separatist Puigdemont returns to Spain from nine-year exile after amnesty ruling",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-12T09:49:43Z"
+     },
+     {
+      "title": "Harry and Meghan among millions whose passport data may have been breached",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-12T09:32:03Z"
+     },
+     {
+      "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-12T09:01:44Z"
+     },
+     {
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-12T08:59:46Z"
+     }
+    ]
+   },
+   {
+    "label": "BBC",
+    "items": [
+     {
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-12T11:14:55Z"
+     },
+     {
+      "title": "Australia face battle to save first Test against New Zealand",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-12T10:37:38Z"
+     },
+     {
+      "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-12T10:08:37Z"
+     },
+     {
+      "title": "Tributes to world's oldest person after death at 117",
+      "url": "https://www.bbc.co.uk/news/articles/c623j5g7d0xro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-12T09:34:07Z"
+     },
+     {
+      "title": "Moment blast rips through Serbia explosives factory",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-12T09:30:13Z"
+     }
+    ]
+   }
+  ]
+ }
+}

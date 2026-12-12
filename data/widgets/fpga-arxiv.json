@@ -1,0 +1,91 @@
+{
+ "id": "fpga-arxiv",
+ "title": "FPGA / ASIC Preprints · arXiv",
+ "type": "arxiv",
+ "view": "list",
+ "config_hash": "0582f65419a0",
+ "attempted": "2026-12-12T08:23:24Z",
+ "status": "ok",
+ "updated": "2026-12-12T08:23:24Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "HESTIA: Storage-Centric Algorithm-Hardware Co-Design for Efficient Query Processing on Homomorphically Encrypted Databases",
+      "url": "https://arxiv.org/abs/2612.16627v1",
+      "source": "arXiv cs.CR",
+      "date": "2026-12-10T12:12:41Z",
+      "meta": "Mayank Kabra, Harshita Gupta, Phillip Widdowson et al."
+     },
+     {
+      "title": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
+      "url": "https://arxiv.org/abs/2612.15178v1",
+      "source": "arXiv cs.NE",
+      "date": "2026-12-09T15:45:40Z",
+      "meta": "Riccardo Revalor, Adam H. Ross, Jalees Rehman et al."
+     },
+     {
+      "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+      "url": "https://arxiv.org/abs/2612.15051v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-09T14:21:59Z",
+      "meta": "Maximilian Jakob Heer, Andrei Girjoaba, Yongjun He et al."
+     },
+     {
+      "title": "SmartNIC-Accelerated Object Access for Distributed NVMe Storage",
+      "url": "https://arxiv.org/abs/2612.14951v1",
+      "source": "arXiv cs.DC",
+      "date": "2026-12-09T13:16:26Z",
+      "meta": "Nehal Baganal Krishna, Kenny Albes, Daniel Lohmann et al."
+     },
+     {
+      "title": "SEAL: A Single-Event Architecture for In-Sensor Visual Localization",
+      "url": "https://arxiv.org/abs/2612.14425v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-09T06:27:16Z",
+      "meta": "Ryan Hou, Thomas Twomey, Vasileios Milionis et al."
+     },
+     {
+      "title": "WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation",
+      "url": "https://arxiv.org/abs/2612.14096v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-08T23:39:28Z",
+      "meta": "Soheil Gholami Shahrouz, Yulang Luo, Vaughn Betz"
+     },
+     {
+      "title": "Hardblocks Without the Hard Work: A Retargetable Compilation Framework for DL-Optimized FPGAs",
+      "url": "https://arxiv.org/abs/2612.13880v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-08T19:12:27Z",
+      "meta": "Ruthwik Reddy sunketa, Abhishek Kumar Jain, Aman Arora"
+     },
+     {
+      "title": "HyperWeave: A Python-to-FPGA Framework for Composing Hyperdimensional Computing Applications",
+      "url": "https://arxiv.org/abs/2612.13618v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-08T18:09:15Z",
+      "meta": "Jebacyril Arockiaraj, Haoyang Fan, Bhavesh Phundkar et al."
+     },
+     {
+      "title": "FPGAI: Executable Tensor Contracts for Architecture-Aware FPGA Compilation, Separating Source Conformance from Hardware Realization",
+      "url": "https://arxiv.org/abs/2612.13340v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-08T15:07:07Z",
+      "meta": "Umut Can Altin, Marcel van Gerven"
+     },
+     {
+      "title": "Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs",
+      "url": "https://arxiv.org/abs/2612.12701v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-08T08:09:40Z",
+      "meta": "Kevin Jude Concessao, Unnikrishnan Cheramangalath"
+     }
+    ]
+   }
+  ]
+ }
+}

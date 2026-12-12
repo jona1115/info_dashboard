@@ -1,0 +1,583 @@
+{
+ "id": "malaysia-key-events",
+ "title": "Malaysia Key Events",
+ "type": "key_events",
+ "view": "events",
+ "config_hash": "36b1adc583d9",
+ "attempted": "2026-12-12T08:23:02Z",
+ "status": "ok",
+ "updated": "2026-12-12T08:23:02Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "as_of": "2026-12-12",
+  "days": 365,
+  "categories": [
+   {
+    "id": "event",
+    "label": "Malaysia",
+    "chart": true
+   }
+  ],
+  "events": [
+   {
+    "date": "2025-12-14",
+    "end": null,
+    "title": "2025 Penang Bridge International Marathon at Sultan Abdul Halim Muadzam Shah Bridge.",
+    "url": "https://en.wikipedia.org/wiki/Penang_Bridge_International_Marathon",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2025-12-22",
+    "end": null,
+    "title": "The High Court rejects a request by former prime minister Mohammad Najib Abdul Razak to serve the remainder of his six-year prison sentence for graft over the 1MDB scandal under house arrest.",
+    "url": "https://en.wikipedia.org/wiki/Najib_Razak",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2025-12-26",
+    "end": null,
+    "title": "The High Court convicts former prime minister Mohammad Najib Abdul Razak on charges of abuse of power and money laundering of $700 million in funds over the 1MDB scandal and sentences him to 15 years' imprisonment and a fine of 13.5 billion ringgit ($3.3 billion).",
+    "url": "https://en.wikipedia.org/wiki/Najib_Razak",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2025-12-31",
+    "end": null,
+    "title": "The Malaysian government resumes its search for Malaysia Airlines Flight MH370.",
+    "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_370",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-01-01",
+    "end": null,
+    "title": "The Online Safety Act 2025 passes into law, extending the reach of the Malaysian Communications and Multimedia Commission (MCMC) over platforms with over 8 million users in Malaysia.",
+    "url": "https://en.wikipedia.org/wiki/Malaysian_Communications_and_Multimedia_Commission",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-01-11",
+    "end": null,
+    "title": "The government blocks access to Grok AI over its usage in generating sexualised images of women and children.",
+    "url": "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-01-12",
+    "end": null,
+    "title": "An air conditioning unit under maintenance explodes inside a cafeteria at HELP University, killing one person and injuring nine others.",
+    "url": "https://en.wikipedia.org/wiki/Air_conditioning",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-01-14",
+    "end": null,
+    "title": "A late-night fire engulfs four factories at the Olak Lempit Industrial Area in Banting, Kuala Langat, killing three people.",
+    "url": "https://en.wikipedia.org/wiki/Banting",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-01-22",
+    "end": null,
+    "title": "The Malaysian Anti-Corruption Commission charges two former generals including former Chief of Army Muhammad Hafizuddeain Jantan and former Chief of Defence Force Mohd Nizam Jaffar with money laundering, abuse of power and criminal breach of trust following an investigation into alleged irregularities in defence procurement deals.",
+    "url": "https://en.wikipedia.org/wiki/Malaysian_Anti-Corruption_Commission",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-01-24",
+    "end": null,
+    "title": "2026 Kinabatangan and Lamag by-election.",
+    "url": "https://en.wikipedia.org/wiki/2026_Kinabatangan_by-election",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-01-28",
+    "end": null,
+    "title": "— The executive committee of the Football Association of Malaysia resigns amid accusations by FIFA that the former had forged citizenship documents to enable seven foreign-born athletes to play for the Malaysia national football team.",
+    "url": "https://en.wikipedia.org/wiki/Football_Association_of_Malaysia",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-01-29",
+    "end": null,
+    "title": "The Malaysian Maritime Enforcement Agency seizes 512 million ringgit ($129.9 million) in crude oil from two tankers conducting an illegal ship-to-ship transfer off the coast of Penang.",
+    "url": "https://en.wikipedia.org/wiki/Malaysian_Maritime_Enforcement_Agency",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-02-04",
+    "end": null,
+    "title": "The Malaysian Anti-Corruption Commission issues a ban on the importation of electronic waste.",
+    "url": "https://en.wikipedia.org/wiki/Malaysian_Anti-Corruption_Commission",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-02-16",
+    "end": null,
+    "title": "The Malaysian Communications and Multimedia Commission (MCMC) formally withdraws a defamation case it filed in a Thai court against Australian journalist and Thai resident Murray Hunter over articles published on his Substack newsletter after reaching a settlement.",
+    "url": "https://en.wikipedia.org/wiki/Malaysian_Communications_and_Multimedia_Commission",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-02-23",
+    "end": null,
+    "title": "A magnitude 7.1 earthquake hits off the coast of Sabah.",
+    "url": "https://en.wikipedia.org/wiki/Sabah",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-02-25",
+    "end": null,
+    "title": "The MCMC blocks the social media apps Grindr and Blued as part of a government crackdown on LGBTQ activities.",
+    "url": "https://en.wikipedia.org/wiki/Grindr",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-03-27",
+    "end": null,
+    "title": "Prime Minister Anwar Ibrahim confirms that Iran has allowed Malaysian oil tankers to pass through the Strait of Hormuz during the ongoing Iran war.",
+    "url": "https://en.wikipedia.org/wiki/Anwar_Ibrahim",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-04-01",
+    "end": null,
+    "title": "The Malaysian government withdraws its appeal against the Kuala Lumpur High Court's decision to grant Pastor Raymond Koh's family access to a classified report.",
+    "url": "https://en.wikipedia.org/wiki/High_court_(Malaysia)",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-04-16",
+    "end": null,
+    "title": "Prime Minister Anwar Ibrahim and Australian Prime Minister Anthony Albanese sign a mutual energy agreement with Malaysian oil and gas company Petronas agreeing to supply fuel to Australia in return for Australia prioritising its liquefied natural gas exports to Malaysia.",
+    "url": "https://en.wikipedia.org/wiki/Anwar_Ibrahim",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-04-17",
+    "end": null,
+    "title": "The Malaysian Maritime Enforcement Agency intercepts a boat carrying 25 migrants from Myanmar in Penang.",
+    "url": "https://en.wikipedia.org/wiki/Malaysian_Maritime_Enforcement_Agency",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-04-19",
+    "end": null,
+    "title": "A farmer opens fire in front of a restaurant in Kota Tinggi, Johor, killing three people.",
+    "url": "https://en.wikipedia.org/wiki/Kota_Tinggi",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-04-19",
+    "end": null,
+    "title": "A fire at a coastal kampung in Sandakan District, Sabah, destroys around 1,000 houses and displaces 9,000 people.",
+    "url": "https://en.wikipedia.org/wiki/Kampong",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-05-11",
+    "end": null,
+    "title": "A boat carrying migrants from Indonesia capsizes off Pangkor Island in Perak, leaving 14 passengers missing and 23 rescued.",
+    "url": "https://en.wikipedia.org/wiki/Pangkor_Island",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-05-15",
+    "end": null,
+    "title": "Prime Minister Anwar Ibrahim announces that the Malaysian Cabinet will create a new pathway for graduates from Chinese independent high schools to enrol in Malaysian public universities. Students will still be required to pass the Malay language and history subjects at the Sijil Pelajaran Malaysia (SPM) level.",
+    "url": "https://en.wikipedia.org/wiki/Anwar_Ibrahim",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-05-24",
+    "end": null,
+    "title": "Police arrest 51 men (including 28 foreigners) in connection with a drug-fuelled \"gay party\" held at a Kuala Lumpur hotel. They also seize RM 103,070 (US$ 26,021) worth of illicit drugs including MDMA, ecstasy and ketamine.",
+    "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-06-01",
+    "end": null,
+    "title": "The Malaysian Communications and Multimedia Commission gives social media users under the age of 16 six months to download or transfer their social media data before the Online Safety Act 2025's age verification comes into effect in December 2026.",
+    "url": "https://en.wikipedia.org/wiki/Malaysian_Communications_and_Multimedia_Commission",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-06-01",
+    "end": null,
+    "title": "The Johor State Legislative Assembly is dissolved in anticipation of the 2026 Johor state election.",
+    "url": "https://en.wikipedia.org/wiki/Johor_State_Legislative_Assembly",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-06-01",
+    "end": null,
+    "title": "A car collides with five other vehicles in Simpang Renggam near Kluang, Johor, killing five people.",
+    "url": "https://en.wikipedia.org/wiki/Simpang_Renggam",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-06-05",
+    "end": null,
+    "title": "The Negeri Sembilan State Legislative Assembly is dissolved in anticipation of the 2026 Negeri Sembilan state election.",
+    "url": "https://en.wikipedia.org/wiki/Negeri_Sembilan_State_Legislative_Assembly",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-06-07",
+    "end": null,
+    "title": "An SUV collides with a lorry in Sungai Petani, Kedah, killing six people including an infant.",
+    "url": "https://en.wikipedia.org/wiki/Sungai_Petani",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-06-12",
+    "end": null,
+    "title": "More than 1,000 Orang Asli from 19 tribes and communities join a rally in Putrajaya, Malaysia demanding for the recognition of their ancestral land and an end of evictions of the Orang Asli for land development.",
+    "url": "https://en.wikipedia.org/wiki/Orang_Asli",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-07-11",
+    "end": null,
+    "title": "Barisan Nasional wins a landslide victory during the 2026 Johor state election.",
+    "url": "https://en.wikipedia.org/wiki/Barisan_Nasional",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-07-24",
+    "end": null,
+    "title": "The United States imposes a 10% tariff on Malaysia, citing the presence of alleged forced labour in the supply chain.",
+    "url": "https://en.wikipedia.org/wiki/2026_in_Malaysia",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-07-24",
+    "end": null,
+    "title": "The United States Department of State summons Malaysia's Ambassador to the United States, Muhammad Shahrul Ikram Yaakob, over Malaysia's policy of banning Israelis from entering the country.",
+    "url": "https://en.wikipedia.org/wiki/United_States_Department_of_State",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-07-27",
+    "end": null,
+    "title": "More than 100 Rohingya refugees are detained by authorities near the UNHCR office in Kuala Lumpur after attempted to seek assistance and being evicted by locals in Penang. The refugees are later released by authorities and sent to various locations in the country with the assistance of the UNHCR and NGOs.",
+    "url": "https://en.wikipedia.org/wiki/Rohingya_people",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-07-29",
+    "end": null,
+    "title": "After negotiations between the two countries, Prime Minister Anwar Ibrahim announces that Myanmar agreed to accept back around 5,000 Rohingya refugees residing in Malaysia.",
+    "url": "https://en.wikipedia.org/wiki/Anwar_Ibrahim",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-08-01",
+    "end": null,
+    "title": "An electoral pact consisting Barisan Nasional and Perikatan Nasional win a majority of seats in the Negeri Sembilan State Legislative Assembly during the 2026 Negeri Sembilan state election.",
+    "url": "https://en.wikipedia.org/wiki/Barisan_Nasional",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-08-07",
+    "end": null,
+    "title": "A container believed to be undergoing transit to Israel is seized by the Malaysia Border Control and Protection Agency (MCBA) at the Port of Tanjung Pelepas in Iskandar Puteri, Johor.",
+    "url": "https://en.wikipedia.org/wiki/Port_of_Tanjung_Pelepas",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-08-10",
+    "end": null,
+    "title": "2026 Southeast Asian haze: Several outdoor activities and events in Kuching, Samarahan, and the Serian Division are postponed or delayed due to the ongoing haze season in Sarawak.",
+    "url": "https://en.wikipedia.org/wiki/2026_Southeast_Asian_haze",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-08-12",
+    "end": null,
+    "title": "2026 Southeast Asian haze: The Sarawak government closes 108 schools in Serian area after the air pollutant index (API) exceeded over 200.",
+    "url": "https://en.wikipedia.org/wiki/2026_Southeast_Asian_haze",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-08-15",
+    "end": "2026-08-24",
+    "title": "2026 Sukma Games in Selangor.",
+    "url": "https://en.wikipedia.org/wiki/2026_Sukma_Games",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-08-27",
+    "end": null,
+    "title": "Former prime minister Ismail Sabri Yaakob is charged with failure to provide a complete declaration of his assets.",
+    "url": "https://en.wikipedia.org/wiki/Ismail_Sabri_Yaakob",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-09-03",
+    "end": null,
+    "title": "A student from UiTM Jengka in Maran, Pahang dies due to heat-related symptoms and eight others are hospitalised following an endurance challenge in the campus.",
+    "url": "https://en.wikipedia.org/wiki/Universiti_Teknologi_MARA",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-09-04",
+    "end": null,
+    "title": "2026 Southeast Asian haze: A state of emergency is declared in Serian after the AQI reaches over 500.",
+    "url": "https://en.wikipedia.org/wiki/2026_Southeast_Asian_haze",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-09-05",
+    "end": "2026-09-10",
+    "title": "2026 Para Sukma Games in Selangor.",
+    "url": "https://en.wikipedia.org/wiki/2026_Para_Sukma_Games",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-09-08",
+    "end": null,
+    "title": "Five people are killed in a helicopter crash in Sarawak.",
+    "url": "https://en.wikipedia.org/wiki/2026_Long_Lellang_helicopter_crash",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-09-23",
+    "end": null,
+    "title": "The Malacca State Legislative Assembly is dissolved in anticipation of the 2026 Malacca state election.",
+    "url": "https://en.wikipedia.org/wiki/Malacca_State_Legislative_Assembly",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-09-29",
+    "end": null,
+    "title": "Malaysia begins the repatriation of 5,000 Rohingya refugees to Myanmar.",
+    "url": "https://en.wikipedia.org/wiki/Rohingya_people",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-10-03",
+    "end": "2026-10-10",
+    "title": "Inaugural Asia Pacific Deaf Multi-Sports Championships in Penang.",
+    "url": "https://en.wikipedia.org/wiki/Asia_Pacific_Deaf_Games",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-10-09",
+    "end": null,
+    "title": "2026 Southeast Asian haze: Heavy haze from Indonesia leads to the closure of schools across the federal territories of Kuala Lumpur and Putrajaya, and the states of Selangor, Negeri Sembilan, Malacca, Johor and Pahang.",
+    "url": "https://en.wikipedia.org/wiki/2026_Southeast_Asian_haze",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-10-17",
+    "end": null,
+    "title": "Israeli chess players announce that they were not allowed to compete in the World Amateur Chess Championship in Malaysia due to the country's immigration policy.",
+    "url": "https://en.wikipedia.org/wiki/Boycotts_of_Israel_in_sports",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-10-20",
+    "end": null,
+    "title": "The Malaysian Government orders civil servants to stop using the Israeli navigation app Waze due to data security and privacy concerns arising from it being subject to Israeli laws.",
+    "url": "https://en.wikipedia.org/wiki/Waze",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-10-21",
+    "end": null,
+    "title": "An axe attack at a school in Kuching, Sarawak, leaves a teacher injured and results in the arrest of a 16-year-old student.",
+    "url": "https://en.wikipedia.org/wiki/Kuching",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-11-10",
+    "end": null,
+    "title": "Former prime minister Mohammad Najib Abdul Razak is transferred to serve a two-year house arrest in Kuala Lumpur as part of a conditional pardon following his conviction over the 1MDB scandal.",
+    "url": "https://en.wikipedia.org/wiki/Najib_Razak",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-11-14",
+    "end": null,
+    "title": "2026 Malacca state election.",
+    "url": "https://en.wikipedia.org/wiki/2026_Malacca_state_election",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-11-25",
+    "end": null,
+    "title": "Malaysia Airlines announces an order for 10 Boeing 787-10s. Delivery is set to be begin in 2032.",
+    "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-12-02",
+    "end": null,
+    "title": "Three people are arrested on suspicion of leaking Sijil Pelajaran Malaysia (SPM) examination papers in Perak. In response, the government announces that five papers are to be retaken by students from 11 January to 21 January 2027.",
+    "url": "https://en.wikipedia.org/wiki/Sijil_Pelajaran_Malaysia",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-12-02",
+    "end": null,
+    "title": "Kelantanese shadow puppetry is declared as Intangible Cultural Heritage by UNESCO.",
+    "url": "https://en.wikipedia.org/wiki/Kelantan",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-12-03",
+    "end": null,
+    "title": "Chief of Kelantan's security force, Captain Kamal Mohamad, announces an increase of border security at the Malaysia–Thailand border following allegations by prime minister Anwar of Israeli intelligence operatives in southern Thailand.",
+    "url": "https://en.wikipedia.org/wiki/Malaysia%E2%80%93Thailand_border",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-12-12",
+    "end": null,
+    "title": "2026 Sarawak state election.",
+    "url": "https://en.wikipedia.org/wiki/2026_Sarawak_state_election",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-12-12",
+    "end": "2026-12-19",
+    "title": "2026 ASEAN University Games in Kuala Lumpur.",
+    "url": "https://en.wikipedia.org/wiki/2026_ASEAN_University_Games",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   },
+   {
+    "date": "2026-12-13",
+    "end": null,
+    "title": "2026 Penang Bridge International Marathon at Sultan Abdul Halim Muadzam Shah Bridge.",
+    "url": "https://en.wikipedia.org/wiki/Penang_Bridge_International_Marathon",
+    "source": "Wikipedia",
+    "category": "event",
+    "chart": false
+   }
+  ]
+ }
+}

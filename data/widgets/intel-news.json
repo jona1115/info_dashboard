@@ -1,0 +1,81 @@
+{
+ "id": "intel-news",
+ "title": "Intel Stock News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "6c2a1ac6c5ed",
+ "attempted": "2026-12-12T11:22:41Z",
+ "status": "ok",
+ "updated": "2026-12-12T11:22:41Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQNzVoWnhKWjJ5R0RPOTRGaktkVVdWaDJLaWk1QjFnOGRTRFlJTi1Ea0RWTXZwZzB5YWNmcnJQbWlUVEFBMWs3UnNmVkg0UlBMLUlQbXZydlVCLS1VOF90a3U1bjVZYmRDRE5fOXFjN3FMMnpwdUl5SzlHSkdiMXZhcjV1VTZPZUw5WnZkd0g4ZTJzUkhjLVVoVVpRWmZkdHU5Zm9XWXh6SkNDQkg4LWVVd09WU2NlRTBwTS1BU19VdjVFVUJvQXJzNzJGRmRlYURWaW01SjUxeWd2bm9jTFFhcjNIZW5rM3ZTQkZlZ0tDQnZpRlhIajAyOWtobW9SbEwtTVRiT09rS2JKRlFXdUpmVTZmWDZsQk00?oc=5",
+      "source": "The Globe and Mail",
+      "date": "2026-12-12T09:17:14Z"
+     },
+     {
+      "title": "Intel Corporation (INTC) Securities Fraud Class Action Lawsuit Fi",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdEc4Rkl5ek5UMXU1VENNcTdVVEk3UU9OZTQwZkdoZjRSRk8xRzlRMkYyY2hXeFkwVEZPeXFmTkg4U25ZbkE1M2xzS1VtUW1NbnpUcUdxMDRsbU9MM0Q1UXNSeHg5SllpQWFUR0RKYktibTZkTTVWQkNyWlY4bGpNelNnQ2ROalo4aE5fTkZzYWxvblJpMUFZYmNWR3IzTS1ZUFF2cG5Bel9yMUNpRmN6ZEhiQWY?oc=5",
+      "source": "The National Law Review",
+      "date": "2026-12-12T00:45:23Z"
+     },
+     {
+      "title": "Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-gets-fair-001546226.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-12T00:15:46Z"
+     },
+     {
+      "title": "Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1Z1UG1xaVgtNG5LeDVNVDVCUGxXWDZjT0d1Z3JwaC1DZ0w5SDB2VUFZd2R3NElyQjBYRWlYbkxFbC1DbnEycGdpcWhBS21SaER6SmFETlhMdmFUaGtDbWJEN29NMGRsWTB1dWl3UTZFWVBOdG41TzJibi0wazVPc1hzQm5YY0VRQURtQmVqVnBFZEdkb0lEWUJFWDBvSmg1?oc=5",
+      "source": "TIKR.com",
+      "date": "2026-12-11T18:43:41Z"
+     },
+     {
+      "title": "Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026”",
+      "url": "https://247wallst.com/investing/2026/12/11/jim-cramer-calls-intel-his-biggest-investing-mistake-of-2026/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-11T18:33:10Z"
+     },
+     {
+      "title": "Intel vs. Marvell Technology: Which Technology Stock Is a Better Buy for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/intel-vs-marvell-technology-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-11T17:05:02Z"
+     },
+     {
+      "title": "Intel Corporation (bStocks Tokenized) price today, INTC.BS to USD live price, marketcap and chart",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3QkpzT2Fob1E3US1MZzFpSnJ0UkFCLXpyZXYxaUZxc0tlTjcyNWMzVGctcTRsVVdfa0lWakg4SnJpd3BOSTlEcGdhV1RuVXltSmo2ZVk1YjJxUGFXZDRIb1QzN09BSEU1NE5qRmp6QkJaUWNE?oc=5",
+      "source": "CoinDesk",
+      "date": "2026-12-11T16:30:14Z"
+     },
+     {
+      "title": "Intel CPU Demand Surges, but Supply Remains a Hurdle - Intel (NASDAQ:INTC)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa21CYmc5OFZ6enFQcG9tWWVDUjlEdXFRSENDRVhSSFk4WThxWFFMdUVnZnFnM3NhQzhjbzNkcmFvczVVSWt5R3R0b1RRNVluMFIxRzhDblRnUW5oc1hCSjdNWVJkMC1wVjRpNFBoU0o1cWYxVW9mTW5iOHRlUWt6VU9LWEc0anljb2ZaTE5BQlVUZw?oc=5",
+      "source": "Benzinga",
+      "date": "2026-12-11T15:43:01Z"
+     },
+     {
+      "title": "AI Edge Computing Presents a $137.7 Billion Global Market Opportunity by 2032 - AWS, Cisco, Intel, IBM, and Huawei Battle for Share",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-edge-computing-presents-137-145400675.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-11T14:54:00Z"
+     },
+     {
+      "title": "$1,000 in Intel 10 Years Ago Is Worth $1,579 Today. $1,000 in the S&P 500? $3,324",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV2VTSXpoQzd5eDhsWTVlX2ZOVWd3VUVTcnpJMjdDQzB2MFJ1bGNzaGhiY2R4dUgzWlU0d3N3bnhIMzh0UmRqdGNTQkxHYkdTQjNlT2IyUHVKdi0zWWZrMTRielJmRlI2X3BpUUFOeEY3SnpMQ0oyT3BXS21SOXVyalBHSmhyTk9oQ0NERHhEZjc5anFqVnV3dTh0VDRUQzhrTlp4REhuRDl1Ujk1bjlrOFJCa0NkakIxRmNaSy1CamhCSFVCUU00UVR1TlRCZmJaNldB?oc=5",
+      "source": "TIKR.com",
+      "date": "2026-12-11T14:03:45Z"
+     }
+    ]
+   }
+  ]
+ }
+}

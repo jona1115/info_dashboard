@@ -1,0 +1,175 @@
+{
+ "id": "fpga-venues",
+ "title": "FPGA Research · TRETS / FPL / FPT",
+ "type": "crossref",
+ "view": "list",
+ "config_hash": "52fcb1eb0d88",
+ "attempted": "2026-12-11T20:23:21Z",
+ "status": "ok",
+ "updated": "2026-12-11T20:23:21Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "TRETS",
+    "items": [
+     {
+      "title": "A Flexible Framework for Layer-Parallel CNN Training on FPGA Clusters",
+      "url": "https://doi.org/10.1145/3841481",
+      "source": "TRETS",
+      "date": "2026-12-08T00:00:00Z",
+      "date_label": "Dec 8, 2026",
+      "meta": "Philipp Kreowsky, Justin Knapheide, Benno Stabernack"
+     },
+     {
+      "title": "ARMOR: Robust and Efficient CNN-Based SAR ATR through Model-Hardware Co-Design",
+      "url": "https://doi.org/10.1145/3839367",
+      "source": "TRETS",
+      "date": "2026-12-08T00:00:00Z",
+      "date_label": "Dec 8, 2026",
+      "meta": "Sachini Wickramasinghe, Tian Ye, Cauligi Raghavendra et al."
+     },
+     {
+      "title": "SkipOPU: An FPGA-based Overlay Processor for Large Language Models with Dynamically Allocated Computation",
+      "url": "https://doi.org/10.1145/3837086",
+      "source": "TRETS",
+      "date": "2026-12-08T00:00:00Z",
+      "date_label": "Dec 8, 2026",
+      "meta": "Zicheng He, Anhao Zhao, Xiaoyu Shen et al."
+     },
+     {
+      "title": "A High-Throughput and Efficient Hardware Architecture for SPHINCS+",
+      "url": "https://doi.org/10.1145/3831712",
+      "source": "TRETS",
+      "date": "2026-12-08T00:00:00Z",
+      "date_label": "Dec 8, 2026",
+      "meta": "Yuhao Sun, Dejian Li, Bin Wei et al."
+     },
+     {
+      "title": "SoTTEE: A SoC-Architecture Agnostic Trusted Execution Environment Leveraging Bi-Level Isolation for FPGA Platforms",
+      "url": "https://doi.org/10.1145/3831250",
+      "source": "TRETS",
+      "date": "2026-12-08T00:00:00Z",
+      "date_label": "Dec 8, 2026",
+      "meta": "Simon Baissat-Chavent, Lilian Bossuet, Cédric Killian"
+     },
+     {
+      "title": "Evaluating Monotonic Functions Using Binary Search",
+      "url": "https://doi.org/10.1145/3838192",
+      "source": "TRETS",
+      "date": "2026-12-08T00:00:00Z",
+      "date_label": "Dec 8, 2026",
+      "meta": "Pierrick Joseph, Martin Kumm, Florent de Dinechin"
+     }
+    ]
+   },
+   {
+    "label": "FPL",
+    "items": [
+     {
+      "title": "Jack of All Scales: A Versatile FPGA Tensor Block for MXFP Precisions",
+      "url": "https://doi.org/10.23919/fplcps00026.2026.00034",
+      "source": "FPL",
+      "date": "2026-09-01T00:00:00Z",
+      "date_label": "Sep 2026",
+      "meta": "Marwan Mekhemer, Ahmed Elsousy, Balaji Venkatesh et al."
+     },
+     {
+      "title": "Rena: An HLS Accelerator for Resonator Networks on FPGAs",
+      "url": "https://doi.org/10.23919/fplcps00026.2026.00025",
+      "source": "FPL",
+      "date": "2026-09-01T00:00:00Z",
+      "date_label": "Sep 2026",
+      "meta": "Caio Vieira, Antonio Carlos Schneider Beck"
+     },
+     {
+      "title": "Scalable Packet Tracking on FPGAs for Erasure-Coded RDMA over Lossy WANs",
+      "url": "https://doi.org/10.23919/fplcps00026.2026.00046",
+      "source": "FPL",
+      "date": "2026-09-01T00:00:00Z",
+      "date_label": "Sep 2026",
+      "meta": "Yicheng Qian, Konstantin Taranov, Yevgeny Yankilevich et al."
+     },
+     {
+      "title": "ClusterEXP4LLM: A MiniWarp-Aware Clustering Accelerator for Exponential Functions in LLM Inference",
+      "url": "https://doi.org/10.23919/fplcps00026.2026.00024",
+      "source": "FPL",
+      "date": "2026-09-01T00:00:00Z",
+      "date_label": "Sep 2026",
+      "meta": "Jiyuan Miao, Shiyu Wang, Xi Cao et al."
+     },
+     {
+      "title": "Spike-FINN: An End-to-End Open-Source Framework for Spiking Neural Networks on FPGAs",
+      "url": "https://doi.org/10.23919/fplcps00026.2026.00019",
+      "source": "FPL",
+      "date": "2026-09-01T00:00:00Z",
+      "date_label": "Sep 2026",
+      "meta": "Henrik Iver Thoroe, Vincent Meyers, Mehdi Tahoori"
+     },
+     {
+      "title": "ExSpike: A General Full-Event Neuromorphic Architecture for Exploiting Irregular Sparsity with Event Compression",
+      "url": "https://doi.org/10.23919/fplcps00026.2026.00037",
+      "source": "FPL",
+      "date": "2026-09-01T00:00:00Z",
+      "date_label": "Sep 2026",
+      "meta": "Yuehai Chen, Farhad Merchant"
+     }
+    ]
+   },
+   {
+    "label": "FPT",
+    "items": [
+     {
+      "title": "An Efficient FPGA Accelerator for Learning Image Compression",
+      "url": "https://doi.org/10.1109/icfpt67023.2025.00017",
+      "source": "FPT",
+      "date": "2025-12-02T00:00:00Z",
+      "date_label": "Dec 2, 2025",
+      "meta": "Shengtao Zhao, Yingchang Mao, Zhaohui Guo et al."
+     },
+     {
+      "title": "Pairl: Physical-Aware Iterative Retiming with Configurable Latches for FPGA Optimization",
+      "url": "https://doi.org/10.1109/icfpt67023.2025.00036",
+      "source": "FPT",
+      "date": "2025-12-02T00:00:00Z",
+      "date_label": "Dec 2, 2025",
+      "meta": "Kaixiang Zhu, Jide Zhang, Wai-Shing Luk et al."
+     },
+     {
+      "title": "Neurocore: A GNN Approach to Configurable IP Core Identification in FPGA Netlists",
+      "url": "https://doi.org/10.1109/icfpt67023.2025.00026",
+      "source": "FPT",
+      "date": "2025-12-02T00:00:00Z",
+      "date_label": "Dec 2, 2025",
+      "meta": "Dallin Dahl, Keenan Faulkner, James Usevitch et al."
+     },
+     {
+      "title": "High-Dimension Linear System Computation Based on Efficient Integrated Online Arithmetic",
+      "url": "https://doi.org/10.1109/icfpt67023.2025.00019",
+      "source": "FPT",
+      "date": "2025-12-02T00:00:00Z",
+      "date_label": "Dec 2, 2025",
+      "meta": "Chifeng Song, He Li"
+     },
+     {
+      "title": "Toward Domain-Aware Energy-Efficient Reconfigurable Architectures",
+      "url": "https://doi.org/10.1109/icfpt67023.2025.00055",
+      "source": "FPT",
+      "date": "2025-12-02T00:00:00Z",
+      "date_label": "Dec 2, 2025",
+      "meta": "Ensieh Aliagha, Diana Göhringer"
+     },
+     {
+      "title": "CAN't Be Hacked: A Decision Tree-Based Intrusion Detection System for CAN Security",
+      "url": "https://doi.org/10.1109/icfpt67023.2025.00015",
+      "source": "FPT",
+      "date": "2025-12-02T00:00:00Z",
+      "date_label": "Dec 2, 2025",
+      "meta": "Hyungchul Im, Sangmin Park, Sua Shin et al."
+     }
+    ]
+   }
+  ]
+ }
+}

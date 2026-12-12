@@ -1,0 +1,143 @@
+{
+ "id": "sports-news",
+ "title": "Sports · Game Results",
+ "type": "espn_news",
+ "view": "list",
+ "config_hash": "170a4d8a1c95",
+ "attempted": "2026-12-12T11:22:45Z",
+ "status": "ok",
+ "updated": "2026-12-12T11:22:45Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "NBA",
+    "items": [
+     {
+      "title": "Celtics deny Victor Wembanyama in another trophy bid, top Spurs 94-84 for NBA Cup title",
+      "url": "https://www.espn.com/nba/recap?gameId=401909456",
+      "source": "ESPN",
+      "date": "2026-12-12T04:22:32Z"
+     },
+     {
+      "title": "Keyonte George hits 3 with 0.2 seconds remaining as Jazz rally to stun Lakers 120-119",
+      "url": "https://www.espn.com/nba/recap?gameId=401937115",
+      "source": "ESPN",
+      "date": "2026-12-11T06:41:32Z"
+     },
+     {
+      "title": "Durant, Sengun carry Rockets past Clippers for 7th consecutive win",
+      "url": "https://www.espn.com/nba/recap?gameId=401937117",
+      "source": "ESPN",
+      "date": "2026-12-11T06:17:34Z"
+     },
+     {
+      "title": "Lendeborg scores 25, Curry has 23 as Warriors beat Nuggets 142-117 in highest scoring game of season",
+      "url": "https://www.espn.com/nba/recap?gameId=401937114",
+      "source": "ESPN",
+      "date": "2026-12-11T06:17:32Z"
+     },
+     {
+      "title": "Kings rally to beat Timberwolves 109-106 for 3rd victory of the season",
+      "url": "https://www.espn.com/nba/recap?gameId=401937116",
+      "source": "ESPN",
+      "date": "2026-12-11T06:10:34Z"
+     }
+    ]
+   },
+   {
+    "label": "NCAA Football",
+    "items": [
+     {
+      "title": "Jones sets program TD record and Montana State beats Mercer 45-3 to reach 3rd straight semifinal",
+      "url": "https://www.espn.com/ncf/recap?gameId=401934111",
+      "source": "ESPN",
+      "date": "2026-12-12T05:14:32Z"
+     }
+    ]
+   },
+   {
+    "label": "NCAA Basketball",
+    "items": [
+     {
+      "title": "Rioux scores 18, UC Irvine knocks off Northern Iowa 89-79",
+      "url": "https://www.espn.com/ncb/recap?gameId=401927391",
+      "source": "ESPN",
+      "date": "2026-12-12T06:17:32Z"
+     },
+     {
+      "title": "Davis has 17 in San Diego State's 81-60 win over Montana State",
+      "url": "https://www.espn.com/ncb/recap?gameId=401925883",
+      "source": "ESPN",
+      "date": "2026-12-12T06:16:32Z"
+     },
+     {
+      "title": "Gory scores 31, Oregon State beats Lamar 117-90",
+      "url": "https://www.espn.com/ncb/recap?gameId=401925016",
+      "source": "ESPN",
+      "date": "2026-12-12T05:40:32Z"
+     },
+     {
+      "title": "San Diego defeats Prairie View A&M 87-66",
+      "url": "https://www.espn.com/ncb/recap?gameId=401917566",
+      "source": "ESPN",
+      "date": "2026-12-12T05:03:32Z"
+     },
+     {
+      "title": "Henley and Grand Canyon secure 84-78 OT win over Memphis",
+      "url": "https://www.espn.com/ncb/recap?gameId=401911402",
+      "source": "ESPN",
+      "date": "2026-12-12T04:46:32Z"
+     }
+    ]
+   },
+   {
+    "label": "Soccer · Clubs",
+    "items": [
+     {
+      "title": "Liverpool stunned by late goals as Porto get first ever win in England",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401915369",
+      "source": "ESPN",
+      "date": "2026-12-09T22:28:14Z"
+     }
+    ]
+   },
+   {
+    "label": "NHL",
+    "items": [
+     {
+      "title": "Sharks beat the Kings 5-2 to split a home-and-home set",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892908",
+      "source": "ESPN",
+      "date": "2026-12-12T06:05:33Z"
+     },
+     {
+      "title": "Cuylle scores his second goal of game at 1:25 of OT to lift Rangers past Red Wings, 5-4",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892905",
+      "source": "ESPN",
+      "date": "2026-12-12T05:39:32Z"
+     },
+     {
+      "title": "Tyson Foerster has natural hat trick, Woll makes 33 saves in Flyers' 4-0 win over Flames",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892906",
+      "source": "ESPN",
+      "date": "2026-12-12T03:25:32Z"
+     },
+     {
+      "title": "Aho scores 56 seconds into OT to give the Hurricanes a 3-2 win over the Islanders",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892907",
+      "source": "ESPN",
+      "date": "2026-12-12T03:05:47Z"
+     },
+     {
+      "title": "Cole Hutson and Boone Jenner each score twice in Capitals' 6-3 victory over Kraken",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892904",
+      "source": "ESPN",
+      "date": "2026-12-11T05:29:33Z"
+     }
+    ]
+   }
+  ]
+ }
+}

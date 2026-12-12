@@ -1,0 +1,160 @@
+{
+ "id": "headlines-malaysia",
+ "title": "Headlines · Malaysia",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "5740ee5646ec",
+ "attempted": "2026-12-12T11:22:42Z",
+ "status": "ok",
+ "updated": "2026-12-12T11:22:42Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "星洲日报 Sin Chew",
+    "items": [
+     {
+      "title": "西安事变90周年 王沪宁声称张学良杨虎城是“中华民族千古功臣”",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDl5TkhGUk1GemFuX09vTUh0YjRfVEFfWVFwT1ZKeEJESkhhbGxwT0tsZmNyemJ1aUJVTTFWdzdIOFAtcFlzZUNkd0M0clFsczh2dC1JN0tQaWszQTJzbnBVakRLeUptanhXbGRXa2FkUlZET0NRRzJmRzFLdjFOUTdvR04?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-12T05:04:41Z"
+     },
+     {
+      "title": "齐聚第二届国际汉学研讨会 学者交流激发研究新思维",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CTEw2eUhFandtSi1qeEpKeUlFTHJfYThFQnhpRVlLY0Z0WFd5SVhHeTBWX2V5V3JpNlVfMjBjSTBnUVUwMnBOQ2U5R2tpNGJyMW05dDNaal9fM01rOVNTaTIzdWxjeHRSWndqWlRpRjZ5NG1mcWE1Wkp2Zw?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-12T04:00:24Z"
+     },
+     {
+      "title": "基辅汽车爆炸案酿4死 乌克兰指控俄罗斯主使",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDFFZGY5U0ZjX0xuTUZUd3FMSjljc240Sk51ME1MYmo0aHd0cTlrLVpLc3ZzcDRyNGxkZFJ1UW1PZnAtSEctQl9lcGJsaFBJQWZLTUZvY3RELVpNaFNXSFhHT0VLV0hrU0ZjaGtCd0M1Y01oVlZJb25SLVpvMnZRb1VQelg?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-11T16:23:12Z"
+     },
+     {
+      "title": "华裔厨师纽约地铁遇袭亡 13岁少年嫌犯坦承很后悔",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZG8xcnFGWmNmdTNvWkRZYVhGNmI5UGZPUnNYeFVwQk90OHhpTVZoOENienNVY2hxVFQ2X1NjbnZheC1Oa1B4endlZVdieUpqR3o4VDRtUXQzNXVac0g5emtYTmxIWFdmQWVNWWxkWjkwNUxpX3FGQTNpMlhkbWh6NGxpMmw?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-11T15:40:34Z"
+     },
+     {
+      "title": "马电讯3.65亿回购总部",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nUEphcEdqbmpLZkdiWS1uRVQ3WmlaVHNzdksxODNGelBQcTNiQWcyQS1sVFN3M012T3A3aGxlVkFjaXpzcklQbnJEemhBNEE2UDlxRWVuSEZ1b3ZpMHlwNEt0VjRFdzhSQjdmM2EzU2taMmdHLUZSUGNUekQ?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-11T12:47:31Z"
+     }
+    ]
+   },
+   {
+    "label": "New Straits Times",
+    "items": [
+     {
+      "title": "[LIVE] UNOFFICIAL: GPS secures simple majority in Sarawak with 42 seats",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdUxqUmR5ZDRhZzlpM2NkOWtOc0FKbk1iT0kzbkF3MjNpZ2QyRWVjTXdFRTVPZmpQSm5CQzNCQUZBWWUwanUxalVUQzB5akVNNzZTWFJxc2pKVVJOelladlJ3cTFVZ1FMWnAzaVR4WkhsRkkyMnRLVzRYOEZ5MWEyMmZWd2kwRlJmWXdSSm5FTHZBUlRjTXVaRzNMcmxGZmZFSlNKbDQ1ODhMQ19vMnpuUtIBtgFBVV95cUxOOEZ6S294bVJBUFhKMWhVZWd2YkhnTndJSXlxLWg0aXBrV2tXNkQzTDBXVGZtN2VYSFZCN1pXeHExc3ZaSGdvWHVBUUUxRlU2VUlKN19MZUowWmxtbnd0Ui1XbmdzQnBBV3NsRDZwWWprWEdDLVFjd3M0TFZEQ1QyblBOMVVfMFg1ajQ3T0tkNEttaHFNM2tNczdoSFJuMWFYRGllX0EzdF9NeU9pSTV0am84Z0Jndw?oc=5",
+      "source": "NST",
+      "date": "2026-12-12T11:02:32Z"
+     },
+     {
+      "title": "Sarawak polls: Alice Lau concedes defeat in Bawang Assan",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSURuajZGbDVDbUNidW40Y0NiLXpoV3pTVWJxWVYtaWZxRmxqZ3h1cTR0MW0zWGtkQjJ6dXBjMFdGVWxkTjAtNVVPZkJRTWhXMnp4WUQ0b2hDRDktMnN1bGZyamVPR2Fwb2dDSkp0WDlfdXhUem1IeFRyU1pINWdvZTB4NVVpTVVKYVNaVDRjd05Jb05rMlRJRHdKUGE4SjBWTVl6OGFnS0E4Y05FZG4xYXBtejlVYV9O0gGrAUFVX3lxTE5jYWtQeVcycWIyeXFLYmI1TjJuMm1JNklscnZockVyTENPcmdCR05OSHhvQlFYc0t5WmtQTTdQaWd6WlY1bTFMcHRsZkptRjNRaE1wVzVjNlZETkhObGZmbFZDWEU2TXpreXpMeXlEekg4akRpUHpOUERFMUlLTFlUNERqa3lsWDRTWXlkOWVqWkNlM1FTa3BabVBXTGNOeWkyaHFDbkRUZW9xdw?oc=5",
+      "source": "NST",
+      "date": "2026-12-12T10:42:47Z"
+     },
+     {
+      "title": "Be wary of gold investment schemes promoted by influencers, public told",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzh0OXd0dkFVYnJnUzItNFJGMUhzNERIX3NLcFRPbEV5SVZBckhrUDZOM29xaVQ1OUpDTTNtYTZrLWFScVNmblNXODRFRFpyd1ZCZU00a0dXX05oTWxtaHFrRkMxVzdsQWFDOG9TSDZReVc5QjRUWE5lZlBrY0I1RWJ0M1pnT0hLOHowR3AyZVR0MXBJNENod2pGdDM4Z3VTaEN1SkYxY0RYd3JKcFZadkxnN0VCUdIBuwFBVV95cUxNMW9RVUpQRTZ2SnhXQWZCQjR4UnN3ekpBcEJlWkdHTjFfVmNCMThfTGhiMklQeDlRTndfOU1BRGV2aEZiZ2VCYi1PMFJRNTVfSDRNQ1UzcVoxLXdiRTBta3Yxam1sLVJWejhnVy1JbGRNV3NCci1adGZKV05kZnk4bEdrNXRLbTRGU2JyRllzNWNaOTNOZnY3ZHdmYVU1akNZd2kxcGJhLXNvSnVLSlZiaU5rU0xrNFM2THRj?oc=5",
+      "source": "NST",
+      "date": "2026-12-12T09:45:21Z"
+     },
+     {
+      "title": "Zahid unveils Sejahtera Malaysia vision for 2057",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXZTbVZsSnp6UkE2N2hlYVVzYjNUemV4QlRvWmdVSXduQnh3Qld1SlRnSEdyQk5qMGxHOW5mclhqRHB2RkRWbDJtdjJlMXhVQzRlc0toRWdQZkVwYXUwZDlQS1k2ekVsXzlsRnNjd3RnYVg3NVVlMGRaLVl6VFhpQzk4VWVKVlgwUS1PbHU2OUgtQmZIVWJaY3JRb9IBoAFBVV95cUxPNGtrVWtpNERmZ1lZLXlHbjFJTG5HVktIMnB0enNqTjNHYndUX1BWQlRTZ2pyYmdKNlRDb2pQSzZLaWJqZXpYRWMxZVkwMnppLUFHUzhkbUNFZUJGelRibjUtYTBrSHBtQWNVaUdUNTJNTEI1U2pDZkFrZ0xiY1RXUWs1UFZQUFF2Z2hxczNJQWZxMUJkdWhkOHlQNjB6bEdI?oc=5",
+      "source": "NST",
+      "date": "2026-12-12T09:35:32Z"
+     },
+     {
+      "title": "BAM wields the axe on 23 shuttlers, brings in 30 new faces",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVW5TOU5lQk42bEplNjJQUGc4Sm1peGRTZG12S1lKbldvN1N5Vk9pUFJ3eGF5cWJXNXd3V2tEMUp0cHdmVm5PY1JiT1ZBME5LZ01IWTNRMGV5SkVBSEgwSVlDdFhDb0hjSFo5MHVIcmNLa0g4TkM1SThYU3hTQldYNkROZldLQW1Rb3psOFk5a0dxTlJrRXNPMGlRakpBenhVZThMN2VNUjVGWEtVNy1wTXZwMzNDVHVZ0gGrAUFVX3lxTE91ZnBjdlowVUZJQjZ1aTFjMHlWX3FXNzFIbm9Zem8wbVR2dk9oWl94M0h5UmltZTVrby1oUEllUTJvc240NHA0REx6Q2xvV2lpbEduYVgtODBPQ0hlb3ZjUjBWcEM0ZXJKcGEyQnBDdGdZVFZ1TjJaVUNuclUyajA1UG5BSm5IYXNmamdLcktnT1NKTkROWmVkZlpFTWJtMGl1OVlKMlVXZzVWZw?oc=5",
+      "source": "NST",
+      "date": "2026-12-12T09:33:10Z"
+     }
+    ]
+   },
+   {
+    "label": "Malaysiakini",
+    "items": [
+     {
+      "title": "LIVE | Deputy speaker Lau concedes defeat in Bawang Assan, congratulates winner",
+      "url": "https://www.malaysiakini.com/news/916370-live-swak-election-polling-to-close-soon-as-gps-leads-with-29-seats",
+      "source": "Malaysiakini",
+      "date": "2026-12-12T09:40:26Z"
+     },
+     {
+      "title": "Ex-Terengganu boarding school student sues over loss of testicle in alleged bullying",
+      "url": "https://www.malaysiakini.com/news/916373-ex-terengganu-boarding-school-student-sues-over-loss-of-testicle-in-alleged-bullying",
+      "source": "Malaysiakini",
+      "date": "2026-12-12T09:30:01Z"
+     },
+     {
+      "title": "Anwar launches ECRL, says RM25.45b in contracts allocated to local firms, bumiputera",
+      "url": "https://www.malaysiakini.com/news/916369-anwar-launches-ecrl-says-rm2545b-in-contracts-allocated-to-local-firms-bumiputera",
+      "source": "Malaysiakini",
+      "date": "2026-12-12T08:57:02Z"
+     },
+     {
+      "title": "Ex-world champ Soh Wooi Yik retires at 28 as BAM revamps coaching setup",
+      "url": "https://www.malaysiakini.com/news/916368-ex-world-champ-soh-wooi-yik-retires-at-28-as-bam-revamps-coaching-setup",
+      "source": "Malaysiakini",
+      "date": "2026-12-12T08:37:20Z"
+     },
+     {
+      "title": "Ambulance fiasco: Bersatu Youth urge health minister to name 'middlepersons'",
+      "url": "https://www.malaysiakini.com/news/916367-ambulance-fiasco-bersatu-youth-urge-health-minister-to-name-middlepersons",
+      "source": "Malaysiakini",
+      "date": "2026-12-12T08:25:15Z"
+     }
+    ]
+   },
+   {
+    "label": "当今大马 Malaysiakini 中文",
+    "items": []
+   },
+   {
+    "label": "The Star",
+    "items": [
+     {
+      "title": "Motorsport: Motor racing-FIA orders Russian Automobile Federation to close offices in Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcXEwUHJoa0xBdDRERFU2M1hVNnJUT2dzMG9IRDBVYVlJN2FyVVhncGJZaWJSQ2d1ZS1EWGdoTW9YTENOTzJKbF9sWHd3dHU3N1V6VGRFRW9JV2hsZWt4V0FBb3pXVHdOcGtvZlVEYnBiMlpDV2VBQUg1RlZnak1JMU9DOUpTTGlCTUZJV2tOQ01wcnNOSER5UnIyU0ZpYi16UF9rOUNjZFk1SUNoTlh6ZndaX19remNNRk9EakpNS2Y2Ymd5eEU4bF9weUpONDZGM0E?oc=5",
+      "source": "The Star",
+      "date": "2026-12-12T10:03:00Z"
+     },
+     {
+      "title": "Football: Soccer-Inter Milan defender Bisseck suffers minor injuries in road accident-report",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRzU2dW5PMEk5RENRbzNncmhFMVREYnVRcHpGWUJMaFRpRW1YQ0EzczZlMjBfM0xBNnRsT2N6TmNLV0lIS2I5T1ZLTDNfNXNzS0lPLVRPOUlDazJ1b3NwYUo1QWRxUmdjSjdZV1ZxZnY2bm11SWZQTXE3N1V3STFqRGZWTjc0ZXZWTXB2QzYtMFBaWUl3SlM4dGV1d0RueTZMM3ZYMXF6eXFsQVFtSjFaYnFUNTJBcjJ1d0kxQVpJVUZVN0JqZHFEMkh2REtteXd5?oc=5",
+      "source": "The Star",
+      "date": "2026-12-12T10:03:00Z"
+     },
+     {
+      "title": "Cricket-South Africa fast bowler Ngidi to miss first test against England",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQm93ZW5aaVFDdF84LThwbHJTRjJ5SUduN2dmZlVlUFV3clloWEhJVjRtY1U2Y3lXLUhhRkhOc2F3XzE5V0JQeC11aUozMmUxcUp2WFhMU2txUFdFNjNpWlduZ28xd0p3WFlveFdKYjExdmQ5Nm1SZzJsX1lMZnJlNGVJZFhzV2dIU3U5bEtvM3RycXNnMXVrSlNUZkthb3dHMjF5WnVyeVdVZklkR0I5NFVib0M2NjdUX2J0TTd3VGpKbVE?oc=5",
+      "source": "The Star",
+      "date": "2026-12-12T09:34:00Z"
+     },
+     {
+      "title": "Latest",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CMXV4Ujl0Vk84ZzJHVkY5Qmx6RVktUjQwYm5IUEpRcllvS1NlVUhJV0M5MUxOLUgxNWRURTRHNm1wLWxZWUdObVExN3pneS1CY09neFp5QldpXzdYdlp1SThtVWtJTE1GRXVrWXdpbWxKMUdZU3pmRzBiNzI?oc=5",
+      "source": "The Star",
+      "date": "2026-12-12T09:22:58Z"
+     },
+     {
+      "title": "Malaysia miss out on Asia Rugby Emirates Men’s Division One title by just two points",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbU1STWZVZXlQQ1JOcGRZMTVacWYzLUZTT2Q3NGNwamxNVU5ud2FzR1E2VlpWY3JySWNHMHFoeFB0aHVDQkVUYU1lcGd3YXRZaVZ4aUpWTXhaNUFxYU1JQzBsUWQtNXRoVWJCYXpCVHBSMDhUVDQyU3Z2dHNONkI2U2piTGc1RW05ajBSeVhBcWpacWQzTzZTRTRhRHM2dE1HLXNybjJ4S2lLWjNrRlhld1h3dEVUZFR5cUpuVzdVcmxxT041ckhNaGNkWFJuQQ?oc=5",
+      "source": "The Star",
+      "date": "2026-12-12T09:09:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}

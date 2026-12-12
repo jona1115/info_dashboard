@@ -1,0 +1,81 @@
+{
+ "id": "fpga-news",
+ "title": "FPGA / ASIC Industry News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "1e3beee5f17d",
+ "attempted": "2026-12-12T11:22:48Z",
+ "status": "ok",
+ "updated": "2026-12-12T11:22:48Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "FPGA Streams Speed DFTB0 Hamiltonian Generation, but Not Full Workflows",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlpES3oxdE8yZzFIZDJDZUYyZksxay1lOFpOV1ZnUkNKQ3dNNFVsZkpidDVRLVZFeEZUektHVmpXQkNEbE5ZQlRhZENkQk01QkxpZkpPdzBfdzJCZjB0SmlRQ0F1bHR0UWZES2V4ejM2VWx5S2hOdEl0cVVEWDk1bmRWOWJ0czU3NGI1eWIyZUxYQnBhM2NuTnE0NA?oc=5",
+      "source": "Bioengineer.org",
+      "date": "2026-12-12T01:08:41Z"
+     },
+     {
+      "title": "Altera Named Most Respected Private Semiconductor Company at 2026 GSA Awards",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUllxQ05OT2FveHZhbS16X29mTVQzOWdkZlMyVElzZmozZEZ6YVdJeHh0UTZyYURTTlZyaUtpZkpRUkJoeTZQeHR0RU5WR1ZSbkVFaFpMU2xrSmQ2LUU3a0xrZ3hHVGNreXJWRE1lWHd0MXRfNnFyRjF4S0ZWdG1nYVBmYzVtLU1QcGRmZXlkem9VRDdDOWZ4eHlROWVxZUk?oc=5",
+      "source": "01net",
+      "date": "2026-12-11T22:49:00Z"
+     },
+     {
+      "title": "MSL FPGA Wins 2026 Distributor Excellence Award",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZzdYbG15QUdOejNPSnFCZnY0Nm1TUWptejNQRjJhOExxbVU2dEpISXluR28tRGQ1c1BhMXlNcnZjYm84VWZFWDRpOWltQTcxQWM2eGNFWWFfd0g4OUo4RVJLN2FlRXN3MnBFUTkwSmV4cUUzLWhYandqMUNGNzQwSkxTUEZJTFNoeHhsSmcwNUNQblhRVTEyWDB1NjJYbE52dE5JV3dzVUZtc3YxelVKcm11dFlwVnRuenVZem1BZF9QQXRYRkI1MHNZQmU5cGdad2hyTktlWEktb1FMbDY4?oc=5",
+      "source": "EE Times",
+      "date": "2026-12-11T08:38:55Z"
+     },
+     {
+      "title": "$2,599 AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit targets post-quantum security, industrial automation, medical equipment, and more",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVVlPall0NkJHa2FVZm1lX3BEa2x3Q3FldWd4blR3dldYQ0RhVW9iS1NlcFhnYzgwZERuU2cwYUgyamM2OEdleF9xZzlaOGVtTDJaX25DcXlCWEJ6dXJCTXNLOFhZOFhGa3kxY2M1N2FEVzJIeV9YVGU0ODNLbDJlUkJkdF9obFJOaUwtMGJfN3JJWWJQUmN5UmY0Q1JSWTNhdVlFT1FwcHRKR2Jkdmw3ZmFiQ0ZkSXI4WTI1dkdHZU1QNG1nTkV3NlNIZ0Q0UElvLUVMSEYtOHE0YW13WlRRVlJwTjJnVE5WMGtwUkRqOHhNTWN3MUxqU1dnV0ZoS1k0OXpueU83V0o3WUNo0gGMAkFVX3lxTFBVWU9qWXQ2QkdrYVVmbWVfcERrbHdDcWV1Z3huVHd2V1hDRGFVb2JLU2VwWGdjODBkRG5TZzBhSDJqYzY4R2V4X3FnOVo4ZW1MMlpfbkNxeUJYQnp1ckJNc0s4WFk4WEZreTFjYzU3YURXMkh5X1hUZTQ4M0tsMmVSQmR0X2hsUk5pTC0wYl83cklZYlBSY3lSZjRDUlJZM2F1WUVPUXBwdEpHYmR2bDdmYWJDRmRJcjhZMjV2R0dlTVA0bWdORXc2U0hnRDRQSW8tRUxIRi04cTRhbXdaVFFWUnBOMmdUTlYwa3BSRGo4eE1NY3cxTGpTV2dXRmhLWTQ5em55TzdXSjdZQ2g?oc=5",
+      "source": "CNX Software",
+      "date": "2026-12-11T08:05:01Z"
+     },
+     {
+      "title": "Teledyne SP Devices ADQ35 digitizer enables FPGA-based AI inference at 10 GSPS",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOEx4SkhRZENmMVIwc2p2b282RjRuYWN1ZEM4QmVJbjFGaHNXc3pDMWdScFZfUG5veC1NU3ZvenVfR21SeHR4b1dwQUNaekIxZ3F2Qk56ZXBCbDVjT2RrakhGRzNoTmlwUURyNHFxNElqTlJoaGR0N3NiUVRPemE2ekExWndyWXJ1VW9HLUZmb2l4VEdhTklmZVBQc3l3WjBXN0VyX2NxNW1weFBGNVpQWDktbDlDTC1PLUZrMjVoVGJQemx2VXJkZXFjc2lQMHV4?oc=5",
+      "source": "Military Aerospace",
+      "date": "2026-12-11T07:46:16Z"
+     },
+     {
+      "title": "Altera Introduces AGRW008 FPGA, Smallest Device in Agilex 9 Direct RF Family",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYm5QS0FpNnBHa3huMHdpTW5OZGZMU3FGR0JMQjN0RE13Tjl3Q1R5QjFuU1k3V1B3bzcwWjhwZzQzZXE3U1phVkRfRzBBaGhqaHZfR0NaOVd5VHRsRmxRYnUxWDZFbTFJaHdGWVNDV2pQLUdqdG9MYWVKTnNWZmx2aEFB?oc=5",
+      "source": "Wisevoter",
+      "date": "2026-12-11T07:11:00Z"
+     },
+     {
+      "title": "Efinix launches Titanium Ti125 development kit",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSVc2eFN3SE1QQTZJU3lScWJTOFlYWjVUejg0dUFqTC0zLVdBSXljZUo4OVR0UWVidG9FOFdQTFNsQWpUTUVCTjEtblExaDZ3MzRFLUpkbjdpTDJZXzU0RFp4TVQ4bXpQU1dnZWgwNHBzWjNxazBOTmhpQzFpck0tRDZ0MFRhWHR4d3VYUVJYWlJYSU5WVGVTOFdlRWxsRkpadmw2ejFR?oc=5",
+      "source": "Electronics Weekly",
+      "date": "2026-12-11T06:17:37Z"
+     },
+     {
+      "title": "MediaTek November Revenue Rises 52.47% Year Over Year on AI ASIC Sales",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tWGwza3BTd0xJTDJ1QU1fdllteW5OTHNNZjFDNm9pRG5paE5zcUZabnJtMmlPTmxyV181aWdQZG1aVjVXbzBySl93c25kbDhwUEJ6OHVMdWw?oc=5",
+      "source": "www.tokenpost.com",
+      "date": "2026-12-11T02:46:00Z"
+     },
+     {
+      "title": "Silicon Shepherd: A Fixed-Point YOLOv3-tiny FPGA Accelerator for Off-Grid Predator Cameras",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQM0dZUUVYS01Scl96WDJCT1preDFDWWdFU21oWk9YOWpyQ3lyTzZyZ1d6MEwtTjdkN0xWSHNxLXgwRmV5MEE4RllYRkxJek14MGRvNHVNTTY1cTdmZE5YOXV2T3ZQdjZWSTVnOVJmWG51S1V3Z3lPa24wTVV0Smw1VEl4clBwTWc2UE1BRWo0Q3d2aTBtTnV3SUxTbTZSNHA0Z0tjSkJVd1pXV1I5NnN6NjVNUmZSLUVoMklMRFNFLUlhT3UycldKaVMtcFhxNXVNYUtLU3ZlN2M2VGJEUkV4cTR4TmxFNWtlam5oUHk3ZUJYalhSTUZzMzc2VzhBU1BPbUg3WV9SWQ?oc=5",
+      "source": "Stellenbosch University",
+      "date": "2026-12-10T11:04:54Z"
+     },
+     {
+      "title": "MediaTek's November Revenue Tops NT$71.5 Billion to Hit Record High, Ignited by AI ASIC Ramp-Up with Annual Growth Exceeding 50%",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiZVpiMFkzbUdnUTFydGFCVlBGeHlGYnVFYVVJUEZyYURhU1B6aTczTGp4cTluaXJLWWg4Yk81YVV1Y2NGMFEyRlYtQnpQWFRaX3FjODZ5MWViWHNvM0E5ejdyVEQtcENiQWtham5fSnhrQUxmVVE?oc=5",
+      "source": "BigGo Finance",
+      "date": "2026-12-10T10:25:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}
