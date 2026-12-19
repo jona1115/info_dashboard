@@ -1,0 +1,173 @@
+{
+ "id": "sports-news",
+ "title": "Sports · Game Results",
+ "type": "espn_news",
+ "view": "list",
+ "config_hash": "170a4d8a1c95",
+ "attempted": "2026-12-19T20:24:41Z",
+ "status": "ok",
+ "updated": "2026-12-19T20:24:41Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "NBA",
+    "items": [
+     {
+      "title": "Doncic, Reaves combine for 77 points again in Lakers' 131-116 win over Timberwolves",
+      "url": "https://www.espn.com/nba/recap?gameId=401910142",
+      "source": "ESPN",
+      "date": "2026-12-19T04:02:32Z"
+     },
+     {
+      "title": "Achiuwa, Sabonis double-doubles power the Kings to a 123-112 win over the Pelicans",
+      "url": "https://www.espn.com/nba/recap?gameId=401910143",
+      "source": "ESPN",
+      "date": "2026-12-19T04:00:33Z"
+     },
+     {
+      "title": "Powell's 24 points helps Bulls hold off Wembanyama, Harper for 111-107 victory to snap Spurs' streak",
+      "url": "https://www.espn.com/nba/recap?gameId=401910144",
+      "source": "ESPN",
+      "date": "2026-12-19T03:59:33Z"
+     },
+     {
+      "title": "Pistons snap 3-game skid with 118-109 win over Cavaliers",
+      "url": "https://www.espn.com/nba/recap?gameId=401910138",
+      "source": "ESPN",
+      "date": "2026-12-19T03:53:45Z"
+     },
+     {
+      "title": "Devin Booker scores 34 as the Suns beat short-handed Bucks 119-113 for third straight win",
+      "url": "https://www.espn.com/nba/recap?gameId=401910141",
+      "source": "ESPN",
+      "date": "2026-12-19T03:41:34Z"
+     }
+    ]
+   },
+   {
+    "label": "NCAA Football",
+    "items": [
+     {
+      "title": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana",
+      "url": "https://www.espn.com/ncf/recap?gameId=401874295",
+      "source": "ESPN",
+      "date": "2026-12-19T05:47:32Z"
+     },
+     {
+      "title": "Russell throws 4 TD passes in No. 13 Alabama's Gasparilla Bowl win over Cincinnati",
+      "url": "https://www.espn.com/ncf/recap?gameId=401874406",
+      "source": "ESPN",
+      "date": "2026-12-19T00:44:32Z"
+     }
+    ]
+   },
+   {
+    "label": "NCAA Basketball",
+    "items": [
+     {
+      "title": "Marcus Johnson's career-best 28 lifts South Carolina over Maryland 75-66",
+      "url": "https://www.espn.com/ncb/recap?gameId=401916301",
+      "source": "ESPN",
+      "date": "2026-12-19T20:17:32Z"
+     },
+     {
+      "title": "Parker scores 13 as Seton Hall takes down Georgetown 69-66",
+      "url": "https://www.espn.com/ncb/recap?gameId=401920571",
+      "source": "ESPN",
+      "date": "2026-12-19T20:11:32Z"
+     },
+     {
+      "title": "Fevry scores 14 as South Dakota defeats Chicago State 71-53",
+      "url": "https://www.espn.com/ncb/recap?gameId=401919741",
+      "source": "ESPN",
+      "date": "2026-12-19T20:03:32Z"
+     },
+     {
+      "title": "Freshman Tyran Stokes scores 18 points and No. 12 Kansas beats Ohio State 90-82",
+      "url": "https://www.espn.com/ncb/recap?gameId=401909793",
+      "source": "ESPN",
+      "date": "2026-12-19T19:55:32Z"
+     },
+     {
+      "title": "Moesch leads with 29, Monroe adds 21 and Syracuse defeats Providence 80-60 for 8th straight win",
+      "url": "https://www.espn.com/ncb/recap?gameId=401909540",
+      "source": "ESPN",
+      "date": "2026-12-19T19:45:32Z"
+     }
+    ]
+   },
+   {
+    "label": "Soccer · Clubs",
+    "items": [
+     {
+      "title": "Silky Gakpo double downs Spurs as Liverpool remain in title picture",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879200",
+      "source": "ESPN",
+      "date": "2026-12-19T19:54:39Z"
+     },
+     {
+      "title": "Calvert-Lewin leads Leeds past 10-man Fulham",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879201",
+      "source": "ESPN",
+      "date": "2026-12-19T17:20:21Z"
+     },
+     {
+      "title": "Haaland strikes twice, Man City edge past Hull",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879199",
+      "source": "ESPN",
+      "date": "2026-12-19T17:14:57Z"
+     },
+     {
+      "title": "Late Sakamoto equaliser sees Bournemouth's winless run go on",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401878740",
+      "source": "ESPN",
+      "date": "2026-12-19T17:10:45Z"
+     },
+     {
+      "title": "Ten-man Brentford thumped at home by Newcastle",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879203",
+      "source": "ESPN",
+      "date": "2026-12-19T14:37:40Z"
+     }
+    ]
+   },
+   {
+    "label": "NHL",
+    "items": [
+     {
+      "title": "Barzal scores in overtime to lift the Islanders past the Golden Knights, 3-2",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892960",
+      "source": "ESPN",
+      "date": "2026-12-19T06:28:34Z"
+     },
+     {
+      "title": "Gostisbehere scores goal late in OT lifts Hurricanes over Avs 4-3",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892959",
+      "source": "ESPN",
+      "date": "2026-12-19T05:25:32Z"
+     },
+     {
+      "title": "Sabres win NHL-record 4th straight in OT, beating Canadiens 4-3",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892954",
+      "source": "ESPN",
+      "date": "2026-12-19T04:20:33Z"
+     },
+     {
+      "title": "Wild beat the Ducks 3-2 to pull even with Oilers in West",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892958",
+      "source": "ESPN",
+      "date": "2026-12-19T03:45:34Z"
+     },
+     {
+      "title": "Karlsson's 2nd goal gives Penguins a 5-4 victory over Kraken in overtime",
+      "url": "https://www.espn.com/nhl/recap?gameId=401892957",
+      "source": "ESPN",
+      "date": "2026-12-19T03:01:33Z"
+     }
+    ]
+   }
+  ]
+ }
+}

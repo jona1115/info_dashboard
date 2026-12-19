@@ -1,0 +1,91 @@
+{
+ "id": "fpga-arxiv",
+ "title": "FPGA / ASIC Preprints · arXiv",
+ "type": "arxiv",
+ "view": "list",
+ "config_hash": "0582f65419a0",
+ "attempted": "2026-12-19T17:22:46Z",
+ "status": "ok",
+ "updated": "2026-12-19T17:22:46Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "BLoCS-GDN: Block-Level Streaming and Cooperative Scheduling for Efficient Gated DeltaNet",
+      "url": "https://arxiv.org/abs/2612.27978v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-17T05:58:47Z",
+      "meta": "Jiayi Wang, Minghan Jiang, Chenyu Ni et al."
+     },
+     {
+      "title": "Exploring Hardware Support for Ternary LLMs in CPUs",
+      "url": "https://arxiv.org/abs/2612.25365v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-15T19:14:34Z",
+      "meta": "David Aledo, Sergio Martinez-Arribas, Pablo Prieto et al."
+     },
+     {
+      "title": "ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation",
+      "url": "https://arxiv.org/abs/2612.24685v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-15T15:33:41Z",
+      "meta": "Haihang Xia, Xuecheng Wang, Xinyu Zhao et al."
+     },
+     {
+      "title": "B-PAC: Training Ten Million Logic Gates Without Real Numbers",
+      "url": "https://arxiv.org/abs/2612.23184v2",
+      "source": "arXiv cs.LG",
+      "date": "2026-12-14T19:05:28Z",
+      "meta": "Huzi Cheng, Thomas Weber, Xiaodong Ren et al."
+     },
+     {
+      "title": "A Fixed-Point Characterization of Embedded Incremental SVD for Streaming Sensor Data",
+      "url": "https://arxiv.org/abs/2612.22752v1",
+      "source": "arXiv eess.SP",
+      "date": "2026-12-14T17:31:10Z",
+      "meta": "Brian Shimabukuro"
+     },
+     {
+      "title": "A Memory-efficient Representation of the Quantum State Vector",
+      "url": "https://arxiv.org/abs/2612.23101v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-14T13:58:13Z",
+      "meta": "Suhas N Bharadwaj, Jeevan R Segu, Kottu Sai Vasistha et al."
+     },
+     {
+      "title": "BitVLA on an Edge FPGA: Ternary Vision-Language-Action Inference End to End",
+      "url": "https://arxiv.org/abs/2612.23092v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-14T07:41:21Z",
+      "meta": "Sangram Rout"
+     },
+     {
+      "title": "Towards Automated Algebraic Side-Channel Analysis of Sequential Circuits",
+      "url": "https://arxiv.org/abs/2612.21510v1",
+      "source": "arXiv cs.CR",
+      "date": "2026-12-14T05:17:54Z",
+      "meta": "Shakil Ahmed, Kaveh Shamsi"
+     },
+     {
+      "title": "Multi-Granular Information Flow Tracking for Mitigating Runtime Malicious Data Flows in RISC-V-Based SoCs",
+      "url": "https://arxiv.org/abs/2612.20406v1",
+      "source": "arXiv cs.CR",
+      "date": "2026-12-13T04:03:25Z",
+      "meta": "Dhruvakumar Aklekar, Naseeruddin Lodge, Chaitanya Bhure et al."
+     },
+     {
+      "title": "BASIL: Breaking the Autoregressive Bandwidth Limit with Co-Designed Speculative Inference on Edge FPGAs",
+      "url": "https://arxiv.org/abs/2612.19859v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-12T11:11:53Z",
+      "meta": "Shaowei Gu, Qinyan Zhang, Xuerui Qiu et al."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "id": "headlines-world",
+ "title": "Headlines · U.S. & World",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "787a9f02bd38",
+ "attempted": "2026-12-19T20:24:36Z",
+ "status": "ok",
+ "updated": "2026-12-19T20:24:36Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "CNN",
+    "items": [
+     {
+      "title": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSk1SbXdHTmZFVXUyeG13TlR4MFlUZ3MzZUJJam0xTVA5eW01QXlDTjNiZk1DUGpubm9SQS1MS1Y5eHl6a1ZzcTNiOXJQWGVRdkI1TUZ0dllhRUdGZUZLNy1VSC1aWTRjWFQySWRyaE5TOEVDTXZnQkE3NV96TXRMb3lxLU5tc3piS2FHMjNQUTY?oc=5",
+      "source": "CNN",
+      "date": "2026-12-19T20:07:14Z"
+     },
+     {
+      "title": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PaDBRVXpid0tlNWFkSUdhbE9iNjB6b0xnYXVOaWVjYi00RVlmdHZ6NFM4eS1PbzJheGlVb2VHd1cyZ0NwUUlzM2dNV0lmQnI0Q3hkN1B6X0dEbXBuc190UDdsQkl5MHpUNUlOQVczUjFfdUtsNDNfQXR0U18?oc=5",
+      "source": "CNN",
+      "date": "2026-12-19T19:25:49Z"
+     },
+     {
+      "title": "CNN.com - Transcripts",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43YjMwRmFLOHhNZ2R4blZ1U2dTaWtQLXBpTjZUZkN4dDc5SmpfRGRRSjRubU1Wa1E1dzZITlZMUldZc2J5SUxlV1lzVVdOdWx2SjR6S0Rzdzc1V1dPdi1BQk9GMlZzdDBtdWFWR0ppX3BYWTQ?oc=5",
+      "source": "CNN",
+      "date": "2026-12-19T18:47:06Z"
+     },
+     {
+      "title": "‘Dunesday’ on track to smash box office records",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmZkdOazFaNW5SMXg3NjdtYTNObzBGdXhpcVB0MUQyWV9DYVoteVd4b0czQl95QjhzRGh5NFF2cW90MjBRaW1jVVh1N2ltbDExN00zdGZRZVpVYzJHa2xyMU5yYjlCVk1pc2dacURjRWhfRExQTWlaTWZkT2xzXzQ?oc=5",
+      "source": "CNN",
+      "date": "2026-12-19T18:25:35Z"
+     },
+     {
+      "title": "Brisbane has a higher population of early birds - here’s why",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ083SFZVVGJkVmtKYkdMWU80Q0xpUVFfbHhTdS0zXzdYMjV2eHc1aW9aTWtET3JPUjRnUm5VdTBBU1Q0bExseTB4N2RveW56MlF0WV9NMTREcWVhSjZMVXVHSlJrbWltM25wVEk2UzNGQW80ZWx3b0FPeGJwbFRjTlp5NDVRaXk3YWdjeG10SkVJUDNuMUNr?oc=5",
+      "source": "CNN",
+      "date": "2026-12-19T18:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "Wall Street Journal",
+    "items": [
+     {
+      "title": "How a Tearful Chinese SUV Review Became a Symbol of Europe’s Auto Industry Crisis",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb19VNWNtUXNvYWVoYTRpY1R5ZzNnM3ZqOXpVaGJqaGVGMkVSazJHcFNsVDMyaXhTVm5RalB0eWdodGtqUTNUS3l6OEo4RVA4OVFtOXRIQnhDMmNFaS1Wck0xU05ISUlSMHFxR3BsdkZrMTl0TGVTSmMtcTlzV3FDdC1Ici03eTFlOHBDQ0VJZGUyM2t5aFFEckJHNk9sQUlGZ3cwOXAxVktwWTZqNEExZlh0VFJoWHJqc0Y0MXJmbnhyQQ?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-19T20:20:55Z"
+     },
+     {
+      "title": "Lutnick’s Enemies Turn the Screws Ahead of High-Stakes Congressional Hearing",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUFPQzJBZ0hkSnp0VFkzR0N4ejFsT2owbzdsTThWQml6UEd0VUstV2VueWVjQ1g0RE5tRXliVW1jU0lyalpVdHB2STQtVTFZazIxOTVUc0FReDNRWXJqTHp1UGNoRy1rNUNwOE1USFVqQTg1UVZkaEtyQWw0WGlLNkdRZDZFMzdYb2RPWUU1VlAtTzdFN0E2VVZDNmE2R3NXRkNCaWpPM1JqSEFDNjFEbFBWQ0pzblBTWGVHSg?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-19T20:20:55Z"
+     },
+     {
+      "title": "He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani’s Amazon Bill",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZTFUZTFTVW9UUGQxZldodkVnV0VrQVpPTHlsYkxOTXF5TUF5OXQ3Z0E4cGZkdFJMNEZnb0Y2bVZkX1d3a1NLZjNmMUxwakE0NWk5WS11MjRaeEdLaE5WWmdnVHBaOHA5bW1JTXFHdUgwdGdsaENGQXlQUUM4QXJ4eDRIWlAteVRGbnl3Sl95Vk5ZeXJlYm9SNndGbEw4VEtrUzJKcmttbjBNZ0JwSzdrNUdsUmxrMHV0T3ltRA?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-19T20:08:58Z"
+     },
+     {
+      "title": "Gold Futures Gain as Yields, U.S. Dollar Slip",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjVDMmtzbmRZLVJPWThGRDNoYkJ6UlNzZlJ4aGRXTnc4aXNTLUI5bW1SQWZETzF3RXQxQ3N2YzB6eTVwYmRpR0UwN00xeENEX0k0a1pWZE9XaG1kUXRvQXY5RW9sdGtnSkwtTXQ5bFZxMUdhUWVMRFhSZTJmRG5IQWhUaHd1YnRJSmJpZnJTV2F0bTZwc01HTThMSU1xWUE?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-19T20:07:36Z"
+     },
+     {
+      "title": "Fed’s Bowman: I Am More Focused on Upside Risks to Inflation",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkhaS2F2ajlRMGJ2YUZucU10X0tUaEwzenB6SHJieEJOLVhCYUNqUWdYeC1LeEM5NjcwZjBHN05MRHdCbFJ6cVBTeHh1Sk1CcW5RcUN5VmxWUnlybXljWVFCaXlDcEY0ZlFMbDhlRVU0X1BGb0hJS1UtX0NrVF9VeHpfYmFQNWZGQXZ0TzZCcUZNeHpLSHpNV1RsTjZjQ1dnbDVfZk9nRHV6eWdGQm5lbQ?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-19T20:04:31Z"
+     }
+    ]
+   },
+   {
+    "label": "Fox News",
+    "items": [
+     {
+      "title": "Vance challenges AmericaFest heckler to take the stage: ‘Get your a-- on up here’",
+      "url": "https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here",
+      "source": "Fox News",
+      "date": "2026-12-19T20:01:36Z"
+     },
+     {
+      "title": "Big news from one of the WNBA's biggest stars: A'ja Wilson of the Las Vegas Aces is pregnant and engaged",
+      "url": "https://www.foxnews.com/outkick-sports/aja-wilson-las-vegas-aces-pregnant-engaged",
+      "source": "Fox News",
+      "date": "2026-12-19T19:51:29Z"
+     },
+     {
+      "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
+      "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
+      "source": "Fox News",
+      "date": "2026-12-19T19:31:13Z"
+     },
+     {
+      "title": "Former NY Mets infielder Mike Phillips, a buddy of Keith Hernandez, passes away at 76",
+      "url": "https://www.foxnews.com/outkick-sports/former-ny-mets-infielder-mike-phillips-buddy-keith-hernandez-passes-away-76",
+      "source": "Fox News",
+      "date": "2026-12-19T19:15:10Z"
+     },
+     {
+      "title": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
+      "url": "https://www.foxnews.com/us/colorado-mom-disappeared-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery",
+      "source": "Fox News",
+      "date": "2026-12-19T19:00:04Z"
+     }
+    ]
+   },
+   {
+    "label": "New York Times",
+    "items": [
+     {
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "source": "NYT",
+      "date": "2026-12-19T20:04:12Z"
+     },
+     {
+      "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "source": "NYT",
+      "date": "2026-12-19T19:29:36Z"
+     },
+     {
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "source": "NYT",
+      "date": "2026-12-19T18:17:53Z"
+     },
+     {
+      "title": "Trump’s Way of Doing Things Is Over",
+      "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html",
+      "source": "NYT",
+      "date": "2026-12-19T17:11:27Z"
+     },
+     {
+      "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+      "source": "NYT",
+      "date": "2026-12-19T17:01:05Z"
+     }
+    ]
+   },
+   {
+    "label": "Reuters",
+    "items": [
+     {
+      "title": "Insight: Mexican waterways choked with waste from booming tequila industry",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-19T19:36:07Z"
+     },
+     {
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-19T19:26:20Z"
+     },
+     {
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-19T18:13:58Z"
+     },
+     {
+      "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-19T18:11:42Z"
+     },
+     {
+      "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-19T17:36:53Z"
+     }
+    ]
+   },
+   {
+    "label": "BBC",
+    "items": [
+     {
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-19T18:46:10Z"
+     },
+     {
+      "title": "Three dead in Londonderry house fire",
+      "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-19T18:27:37Z"
+     },
+     {
+      "title": "Brook defended after ugly dismissal in first Test",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-19T18:09:04Z"
+     },
+     {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-19T17:22:40Z"
+     },
+     {
+      "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+      "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-19T17:16:57Z"
+     }
+    ]
+   }
+  ]
+ }
+}

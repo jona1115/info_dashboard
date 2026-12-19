@@ -1,0 +1,81 @@
+{
+ "id": "intel-news",
+ "title": "Intel Stock News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "6c2a1ac6c5ed",
+ "attempted": "2026-12-19T20:24:35Z",
+ "status": "ok",
+ "updated": "2026-12-19T20:24:35Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "Intel (INTC) Picks Builder For $20 Billion Arizona Chip Fab",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORnNoU052aVN2b3g3YlFpcjI5TkRqdFpIS1pXV29KT0diSDNIbDFKUGpSYkxFWDk1NTR2bjdUSGZkWThJelRjSWRIYmNaaGtqeEFMUDJrMV91aXJqb0hNMy1rbjh3WWlhOUNLUVZkaHpmSHozSnZDd3dQZmxUTVkwU3RqWC15QThkWkIybGZWdVYwa21BbVZpbGhfYzVqbm1XZEs0bGZZX0VZVEoxZEFzYmE0M3JrcVVlN3dsLTE1YUFaOFNr0gHKAUFVX3lxTE4tY1llNEVkQmN5ZXZwTGNqV2hwM0JJSE1KNjBvcHRQT29aRWYzWU9UaTRLcm9CRVAyY0pNV3NjRVMzZHlHYWxrQk52VjYtUm1qWDR1LThWdWpVVVV1aUlsZlpJU2ZSWUwzdDVsUWdJY3FXLXB2alExYlR0dXFCQkNLX0N5TWtPdi1GV0hmTHVMaXJHaWNydDZseEhDZUlMSDhKWTdEQkJtZllaSmhKY0pDMkhURnBPdEg2SkgybUZvbGFyZVZoZ0pON3c?oc=5",
+      "source": "Simply Wall St",
+      "date": "2026-12-19T02:11:05Z"
+     },
+     {
+      "title": "Can INTC Capitalize on AI Growth Through Its Expanded Microsoft Deal?",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbkJUd0d1ZmJlV3lnTG0wc0JFVl8xQmt6dnVOVm82Y1F3QmhGR0l5OVlILVVaMHZJZEgyLXBQcHd4Z1Rqa0h5dmRzbTI1RnRuU0FMamVIRzl4cGZ4cWptZGtwYzRCYW1yRzZxOUxQU2lwWlVXTFJfQVVEeXR4RDFiRU9Wd2hMa0xJLUhB?oc=5",
+      "source": "qz.com",
+      "date": "2026-12-18T23:50:48Z"
+     },
+     {
+      "title": "What Intel (INTC) Told UBS About Server Chip Demand",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-told-ubs-server-223734376.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-18T22:37:34Z"
+     },
+     {
+      "title": "Is Intel Undervalued? Intel Stock (NASDAQ:INTC) Slips",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN1JTOGhtQWtuenhHbGxtMURNRk14dEExeVNKNjJldU5zVWVOOHpzUlNuZUFRNTR4WW1ieUl5N05ld2ZVd0RlelJxU3IybklramNBSDN5dUd5a1A3ZnhsbUM3cXJJTlBlVWE4MUFlMXFPRWJ6dDIyYmctUGNDcV9zZ05mejRHQQ?oc=5",
+      "source": "TipRanks",
+      "date": "2026-12-18T19:47:53Z"
+     },
+     {
+      "title": "Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-31-181540734.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-18T18:15:40Z"
+     },
+     {
+      "title": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain",
+      "url": "https://247wallst.com/investing/2026/12/18/a-65-year-old-who-bought-1000-intel-shares-at-36-has-watched-a-six-month-slide-send-it-down-57-heres-whats-left-of-his-98000-gain/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-18T16:54:38Z"
+     },
+     {
+      "title": "Is Intel Stock Still Telling You The Same Thing?",
+      "url": "https://www.trefis.com/stock/intc/articles/636848/is-intel-stock-still-telling-you-the-same-thing/2026-12-18?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-18T16:35:17Z"
+     },
+     {
+      "title": "Intel (INTC) Price Target Cut to $103 by GF Securities",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPXzVubHN0VnNzUlczam9VWE5VSVBpR3ZoOTVrTTFrQW5GZDNGV200c2FKYnQ5REU2c3Zqb2NLekozcVpZN0NrTHlINlRIT1lqOU9Ka1hFS1huRGNRVTJTdG5HSnZndVlKVFF3MHVXM2V3MzY3c0N1aHV5U0pUWXhrUVFrX0NxdWVYV2lOU3BhWWFFM2JP?oc=5",
+      "source": "GuruFocus",
+      "date": "2026-12-18T15:58:47Z"
+     },
+     {
+      "title": "Why Did Intel Stock Move?",
+      "url": "https://www.trefis.com/stock/intc/articles/636763/why-did-intel-stock-move/2026-12-18?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-18T15:56:50Z"
+     },
+     {
+      "title": "Processor Power Modules - Global Strategic Business Report 2026-2032: AI, 5G and EV Demand Drives Revenue to $16.3B by 2032; Track Infineon, Intel, Vicor and Wolfspeed",
+      "url": "https://finance.yahoo.com/technology/articles/processor-power-modules-global-strategic-144100064.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-18T14:41:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}

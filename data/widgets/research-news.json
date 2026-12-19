@@ -1,0 +1,191 @@
+{
+ "id": "research-news",
+ "title": "Research News · Nature, Science, IEEE & more",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "ea68e645ed49",
+ "attempted": "2026-12-19T20:24:55Z",
+ "status": "ok",
+ "updated": "2026-12-19T20:24:55Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "Nature",
+    "items": [
+     {
+      "title": "100 Years of Attenborough: a festive song by Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04164-y",
+      "source": "Nature",
+      "date": "2026-12-19T00:00:00Z"
+     },
+     {
+      "title": "Briefing Chat: What's in store for AI in 2027?",
+      "url": "https://www.nature.com/articles/d41586-026-04172-y",
+      "source": "Nature",
+      "date": "2026-12-18T00:00:00Z"
+     },
+     {
+      "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+      "url": "https://www.nature.com/articles/d41586-026-04162-0",
+      "source": "Nature",
+      "date": "2026-12-18T00:00:00Z"
+     },
+     {
+      "title": "The nostalgia trap",
+      "url": "https://www.nature.com/articles/d41586-026-04091-y",
+      "source": "Nature",
+      "date": "2026-12-18T00:00:00Z"
+     },
+     {
+      "title": "The setbacks that catapulted these 14 scientists to career success",
+      "url": "https://www.nature.com/articles/d41586-026-04073-0",
+      "source": "Nature",
+      "date": "2026-12-18T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "Science",
+    "items": [
+     {
+      "title": "UV light reveals a hidden glowing world in fossil leaves",
+      "url": "https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves",
+      "source": "Science News",
+      "date": "2026-12-18T05:55:55Z"
+     },
+     {
+      "title": "A mischievous mathematician creates physical objects that defy intuition",
+      "url": "https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
+      "source": "Science News",
+      "date": "2026-12-18T04:30:00Z"
+     },
+     {
+      "title": "Scientists discover entire family of weird particles called tetraquarks",
+      "url": "https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks",
+      "source": "Science News",
+      "date": "2026-12-18T03:40:00Z"
+     },
+     {
+      "title": "‘Giant experiment’ will give endangered fish new migration route through massive sea wall",
+      "url": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
+      "source": "Science News",
+      "date": "2026-12-18T03:30:00Z"
+     },
+     {
+      "title": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
+      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
+      "source": "Science News",
+      "date": "2026-12-18T02:50:00Z"
+     }
+    ]
+   },
+   {
+    "label": "IEEE Spectrum",
+    "items": [
+     {
+      "title": "Powering Progress With Renewable Energy",
+      "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-18T19:00:01Z"
+     },
+     {
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-18T14:00:01Z"
+     },
+     {
+      "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
+      "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-16T19:00:01Z"
+     },
+     {
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-15T09:00:02Z"
+     },
+     {
+      "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
+      "url": "https://spectrum.ieee.org/tryengineering-at-20",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-14T19:00:01Z"
+     }
+    ]
+   },
+   {
+    "label": "Nature Electronics",
+    "items": [
+     {
+      "title": "An automated transfer platform for two-dimensional device integration",
+      "url": "https://www.nature.com/articles/s41928-026-01749-3",
+      "source": "Nature Electronics",
+      "date": "2026-12-17T00:00:00Z"
+     },
+     {
+      "title": "A multi-core silicon Ising machine to tackle hard optimization problems",
+      "url": "https://www.nature.com/articles/s41928-026-01755-5",
+      "source": "Nature Electronics",
+      "date": "2026-12-17T00:00:00Z"
+     },
+     {
+      "title": "A tip-to-tip architecture for hybrid ferroionic neural hardware",
+      "url": "https://www.nature.com/articles/s41928-026-01753-7",
+      "source": "Nature Electronics",
+      "date": "2026-12-17T00:00:00Z"
+     },
+     {
+      "title": "A five-core CMOS-based Ising computing chip",
+      "url": "https://www.nature.com/articles/s41928-026-01744-8",
+      "source": "Nature Electronics",
+      "date": "2026-12-17T00:00:00Z"
+     },
+     {
+      "title": "An automated robotic platform for wafer-scale two-dimensional material integration",
+      "url": "https://www.nature.com/articles/s41928-026-01747-5",
+      "source": "Nature Electronics",
+      "date": "2026-12-17T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "Cell & PNAS",
+    "items": [
+     {
+      "title": "Phenotypic noise drives evolutionary dynamics in adapting populations",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2623381123?af=R",
+      "source": "PNAS",
+      "date": "2026-12-11T08:00:00Z"
+     },
+     {
+      "title": "An ancestral mitochondrial DNA insertion disrupts RNAi and enables persistence of a novel mycovirus in Cryptococcus neoformans",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2632969123?af=R",
+      "source": "PNAS",
+      "date": "2026-12-11T08:00:00Z"
+     },
+     {
+      "title": "Heterogeneity of immune escape mechanisms in adult de novo acute myeloid leukemia",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2631923123?af=R",
+      "source": "PNAS",
+      "date": "2026-12-11T08:00:00Z"
+     },
+     {
+      "title": "Beyond the flat-band paradigm: Open orbits as a route to correlated states in dispersive moiré minibands",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2627298123?af=R",
+      "source": "PNAS",
+      "date": "2026-12-11T08:00:00Z"
+     },
+     {
+      "title": "Field-controlled dissipationless transport in bilayer M2X3: A route to topological transistors",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2619494123?af=R",
+      "source": "PNAS",
+      "date": "2026-12-11T08:00:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}

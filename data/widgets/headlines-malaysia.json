@@ -1,0 +1,191 @@
+{
+ "id": "headlines-malaysia",
+ "title": "Headlines · Malaysia",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "5740ee5646ec",
+ "attempted": "2026-12-19T20:24:37Z",
+ "status": "ok",
+ "updated": "2026-12-19T20:24:37Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "星洲日报 Sin Chew",
+    "items": [
+     {
+      "title": "陈友信：让独中生有时间规划 速公布公立大学录取条件",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjX21WNDBGWDNpczA5clRJY0JOLTFSWk1xa2g0dGIwa21XZm8yakhQek5NNEx3eEtUY0NDdndNVUplOERfY29BanhDZDhjc0hnYlR2bmJnTjlWUmhxOTVNR2NtLTk0MjN5eFhLeFdfWWt3MVJvNkJORGtaQQ?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-19T08:39:05Z"
+     },
+     {
+      "title": "IMF:全球笼罩不明朗因素 大马明年经济成长料4.6%",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Da0RtWTZsMVcwLWNVUFA4ZXZQNFIyMTRSQmtFZDJOajI4dWNLaHR2ZGU3T0dRTVpZV1J0LU8yZUsxN0dnZzIweDUyWVFNdFhiYWxlbjJ0LWRLdVpZamlGT2pwQ2pBZkNJZUp4RTg3THhaVGhHR1FPWkpiQWE?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-19T08:07:47Z"
+     },
+     {
+      "title": "外资持续撤离 全周狂卖14.3亿",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1YVlmU0tYN21UY2tMZjE0X0lMcWpDVU9yOUtYMEtXaTlQVUFPek1lV2QxRHJQNFNodDBwUHR1bklxXzNFc1Bmd3YyY3B3eURySUZ3VG5UNFdzTHNQVTdUUVBVbmRFQndsV0NKdTBzNlkyUUItbkRBNU1UZUs?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-19T08:07:46Z"
+     },
+     {
+      "title": "CNN：乌克兰成欧洲电诈之都 政府高层涉包庇",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWHA4dVQ2bC04ZUZmLWRDNS12RVpDVEFqdUZWdnhmQkhKY3R0UmVzcy1QejZqMUY1bWpWNXo2ODlmaHJJeUNqZ0V1ZHJteDNyaUYwUjZpYlJzdHp0NWxsaXA1ZlZoOGJfNmVGSnNFa1ZtWEpJSUdvOGtVXzRIVDJEcUxMVU8?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-19T07:55:24Z"
+     },
+     {
+      "title": "舒默：为AI设置“护栏” 是美参院民主党优先议程",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWXg5SDN2QzQ5X084SEx3RkFpTlFGOFlHLUE4cUMtb0p4MEdOazN2aFNuaHM1QkswcmNvc3pXb2pkclQ4dThUV0lTcFNJYVlYOUh5MXBYMnZxSjMwS0VxN0JFS2dDbm9uLWROcjl2eFRxZExWclliUWlXMjZqQ28xd19MSks?oc=5",
+      "source": "星洲日报",
+      "date": "2026-12-19T07:23:44Z"
+     }
+    ]
+   },
+   {
+    "label": "New Straits Times",
+    "items": [
+     {
+      "title": "Fire safety managers, officers mandatory for 9,451 buildings from April 2027",
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQcXZiWXkyaExTOVdwOHBBZnd5eTExMDEzdDlrYWhOSlFBR25SNjNDZUhjTWFsVUdYWGstLUFTb1B5ZHhVYy0wMDRDWHV1RWhYOGRVOWNISHExU291NXpueDhmU1lWZUhncVZzVWRiV24wT0d1U3E5SzRVa1dCdEZBNVpjV3RaQkdseWVwbVV6bEgtYWVIZkhLb1NEdEdPX1lLb2tWMmlwR3l3TG10MHdBR1lWeVlsZFRSOXdacko0UUp0RW1RLXhZX0NkUnBNbkpVQW81b2RWV2U1Q1FSVHhIek9YVVZpbzAwY2dyNkZwb0I5X2tuYUpnU1pJcUhJT2M2VGVtZzJxaElLZ1NvV2R0Qld0R1IxeHJfY3JtYTFmZ3ZhN3lTTDZhVEgzanJ1eVVMWWJXbmE5MVdPXzBJaE5yRHRwSnVBMFdQRVViSW5FYmRHMEI0VGcxTUVodVN2WS03Wld4b1YzZktVVlJuZWxQMnR1dlpaTTNjRjVHNkkwTFVtYjRMVVHSAbwBQVVfeXFMUDQ3UEY3NXdUd2llNlJ4bldHZjROSjdiRGJVbGtPcUxUZGVNNGxUZzY4eVh6Z1h2U19kUEhzcUtlYjl2TUhOdGdQWE9weXJfUzVsc1BCbFJaMEZKSEt1MzlwUDV0THo2RS1DLWRER2pqMXpjVWNLM2tOY0lNLWZNOEVxekFtd2dxOVJPZTNFa0k2MXcwNlZLUFIySXRiVFdmc05ZZEtrRVFiNmo2MWJ6OGVaSzJQN0ZvYnRBYlE?oc=5",
+      "source": "NST",
+      "date": "2026-12-19T17:59:55Z"
+     },
+     {
+      "title": "#NSTviral: Woman confronts foreign man in viral Kelana Jaya LRT video [WATCH]",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTjA5QWNuM0pLZ0kwcG5yQVJCWXdZOFNNdWY3S2hmN1Y2U1l6TW9sc1FpWTdrVi1nMWc1allqcl9qV3dDNmRsNWprb1JFemVKbXlwZ2ctdEtzYkpIZUtjc0p6NFptZWFHZ19uWUNvbTJPLW1qckw3NkhaTGRSTHR6enFtalZMS3RYR1NEa2t6Z2VvNUJlVDlmdlRXc1hoVFlXaUdLaGRnNV8tcmJNZER1Y2Q5eXRUcFZBUUHSAb8BQVVfeXFMTnRZRGRPRkoxYWZxb2ctMlh0WjYyZ0F0Wm1MY1o1VW9zQ05IOGZOLVhTOFVUTWZSTTdIMFc3djlXLXFOMVFZUmZCbDdtTGtjVzFIbUNYVXZBWDg0OGFBS2NKYmxZMkYyWUZ5bUZabDBkWTJkbnhfdktEZXNFcU9hWEF1c2ROWFBZdDJ3Tk5TWWJTb1ZqcExHTUduX29ZcmQxUFV5Z2ZsRVFBUF9FYVozV28xZkptajJMcmlpZ3JFeXc?oc=5",
+      "source": "NST",
+      "date": "2026-12-19T16:04:12Z"
+     },
+     {
+      "title": "NST Leader: Making cashless payments work for all",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXYtY0tNUlNTZk5Ub01YQnhRUG0wQUdZLUdVenY0aXpnVnB6X1lPV1FYVEU4ckVYR3FwRWc1NktONjBxaXJiOWsyT1doa21YWExsR1Jwdng4Wm5qZ3dfcm9EQUlYVjdXRzZaN1lJM29hLVJWUlppeXVxSWp6cWxlS0ZtMXhVSTZSSk5OUWVSMzJZUXQ1a05WOVlqRHVUX1pi0gGmAUFVX3lxTE9mN3pKU1FDTkdOQWJYLUozdno0UGxNTE04VHZoRGROQVdXbVFPSXdfOHFVSi0wQkx4RkdOUDVWbzRKV3o3WDhlWHQ5cTN6UjdOZ3R2V3VUUkV4U3hzQzZMME5rWUZlcUVjVC1fVEhlYUl6MTFYOEZKaFNocEFHcExaU21zZWswSUs0N0NRV2JqWjNfUXpYRUJhMkxtWmVzMW5PbTNfRVE?oc=5",
+      "source": "NST",
+      "date": "2026-12-19T15:55:09Z"
+     },
+     {
+      "title": "India's coal mine deaths rise as more private firms enter sector",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUHBvT1JjcEptaWM0MkpBQjRZSWRsMzZ1cGdjZmRHQ0NLenRNZDh5NlNaR3c2ajJTcnFncGNoeHk0TWRRaDRlTmtSRTMwZkxuNy1JNVRoODFDT2ZUOVhUQU84VDlPOWpkRHFTenRhVkUwQTR2NW5zYkZJdmsyQU9KZnp6YW5tWnFjWnRSaUliWW04MnFrWnR2R29yQnRaNEcwQkN4TTc4cVpaMkNDVHJsZEEycEFCbFNSdFNnNmg0Ymk4Q3VMeXlQNkFVbWPSAb8BQVVfeXFMTmNnbkRLLVZ3alJ3dUdlME42TThheVZKc1M2WXljSHk5UTV6YzgzRDJxQlVUR0dfa0RaYnp6UFVEUjIzeDQtS3pFOVVMWEk5RWp4dmNPc0JNbmhiOVdnNDM1T3hzdkFFX0V1aFM3UDY1a2JfUURUcEJLQTRGOFVRU1ZJQklTd0h3RGU0dVJyc1VNdWd0aUloalhzbGxSUFpPQjcxWDBaLWZmVlNrN2FxY0ZvWUxLckZCSWV0Wm92SEU?oc=5",
+      "source": "NST",
+      "date": "2026-12-19T15:45:09Z"
+     },
+     {
+      "title": "Southeast Asians duped into joining Russia's war on Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN3BCbzYtVFhON0NncWVDVDFZcFRUaHNETWdSUjZyeUQyNnQ1V0dSZkNxbC1IR0d0ck1mM0F2d3I3c2szSjFFcFY3aFhPaWFLeFFxWm5qVUctMmowLTFLeVNJdDRMVF96dVR6WUhWcU1DR2VPV1c3UnpTcmNJNUtQeDA0SktVekw5QzlYR2kzdXptSUFVVUhfdFRLWHRPVXZSUmJnV1NEVzFXRnE20gGyAUFVX3lxTE9BSlNqSEx3UDFiMzNXX1ZvUzJkdUJGVHJFbEh1QzRWVUJyRldYZ29INVdmbExQU3dhbEs0bVdIQ1FKaEV2RkZuaEJ0TGxXMEx1ZjZwbDZyejlGckptU244M1phVUF1MjZNNkliRkpEWEV1bTVxSXRCY2xpcmh3X2sxRXNZVmFwbWhxWE1PdlZoQWhNLTFSbVI2cUJsVl9JWU02bVQ5TXQ0VHRHaGJIN3dkNlE?oc=5",
+      "source": "NST",
+      "date": "2026-12-19T15:30:12Z"
+     }
+    ]
+   },
+   {
+    "label": "Malaysiakini",
+    "items": [
+     {
+      "title": "MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear",
+      "url": "https://www.malaysiakini.com/news/916849-macc-probes-diplomat-over-rm45m-nepal-scandal-status-of-two-businesspersons-unclear",
+      "source": "Malaysiakini",
+      "date": "2026-12-19T12:00:00Z"
+     },
+     {
+      "title": "'Speech-restricting' laws used 302 times this year, says press group",
+      "url": "https://www.malaysiakini.com/news/916846-speech-restricting-laws-used-302-times-this-year-says-press-group",
+      "source": "Malaysiakini",
+      "date": "2026-12-19T10:59:26Z"
+     },
+     {
+      "title": "NGO tells Anwar to rule out snap polls, commit to serving full term if serious about political stability",
+      "url": "https://www.malaysiakini.com/news/916844-ngo-tells-anwar-to-rule-out-snap-polls-commit-to-serving-full-term-if-serious-about-political-stability",
+      "source": "Malaysiakini",
+      "date": "2026-12-19T10:36:06Z"
+     },
+     {
+      "title": "Fuziah warns Pahang BN not to 'play around' with 'kingmaker' Harapan",
+      "url": "https://www.malaysiakini.com/news/916842-fuziah-warns-pahang-bn-not-to-play-around-with-kingmaker-harapan",
+      "source": "Malaysiakini",
+      "date": "2026-12-19T10:10:02Z"
+     },
+     {
+      "title": "ECRL revenue at risk as T'ganu lags on cargo facilities - PKR leader",
+      "url": "https://www.malaysiakini.com/news/916816-ecrl-revenue-at-risk-as-tganu-lags-on-cargo-facilities-pkr-leader",
+      "source": "Malaysiakini",
+      "date": "2026-12-19T10:01:08Z"
+     }
+    ]
+   },
+   {
+    "label": "当今大马 Malaysiakini 中文",
+    "items": [
+     {
+      "title": "涉非法征收移工筛检费，反贪会查驻尼泊尔外交官",
+      "url": "https://www.malaysiakini.com/news/916853-%E6%B6%89%E9%9D%9E%E6%B3%95%E5%BE%81%E6%94%B6%E7%A7%BB%E5%B7%A5%E7%AD%9B%E6%A3%80%E8%B4%B9%E5%8F%8D%E8%B4%AA%E4%BC%9A%E6%9F%A5%E9%A9%BB%E5%B0%BC%E6%B3%8A%E5%B0%94%E5%A4%96%E4%BA%A4%E5%AE%98-2",
+      "source": "当今大马",
+      "date": "2026-12-19T13:07:44Z"
+     },
+     {
+      "title": "政府今年动用限制言论法令302次，较去年增加三成",
+      "url": "https://www.malaysiakini.com/news/916848-%E6%94%BF%E5%BA%9C%E4%BB%8A%E5%B9%B4%E5%8A%A8%E7%94%A8%E9%99%90%E5%88%B6%E8%A8%80%E8%AE%BA%E6%B3%95%E4%BB%A4302%E6%AC%A1%E8%BE%83%E5%8E%BB%E5%B9%B4%E5%A2%9E%E5%8A%A0%E4%B8%89%E6%88%90",
+      "source": "当今大马",
+      "date": "2026-12-19T11:01:27Z"
+     },
+     {
+      "title": "拉美士稀土矿环评揭露：化学物质料9年内渗至水坝边缘",
+      "url": "https://www.malaysiakini.com/news/916808-%E6%8B%89%E7%BE%8E%E5%A3%AB%E7%A8%80%E5%9C%9F%E7%9F%BF%E7%8E%AF%E8%AF%84%E6%8F%AD%E9%9C%B2%E5%8C%96%E5%AD%A6%E7%89%A9%E8%B4%A8%E6%96%999%E5%B9%B4%E5%86%85%E6%B8%97%E8%87%B3%E6%B0%B4%E5%9D%9D%E8%BE%B9%E7%BC%98",
+      "source": "当今大马",
+      "date": "2026-12-19T08:23:45Z"
+     },
+     {
+      "title": "LTAT卖股权引发争议，国防部不反对公账会调查",
+      "url": "https://www.malaysiakini.com/news/916831-ltat%E5%8D%96%E8%82%A1%E6%9D%83%E5%BC%95%E5%8F%91%E4%BA%89%E8%AE%AE%E5%9B%BD%E9%98%B2%E9%83%A8%E4%B8%8D%E5%8F%8D%E5%AF%B9%E5%85%AC%E8%B4%A6%E4%BC%9A%E8%B0%83%E6%9F%A5",
+      "source": "当今大马",
+      "date": "2026-12-19T07:46:37Z"
+     },
+     {
+      "title": "扩大遏制AI芯片转运中国，美国把9大马公司拉黑",
+      "url": "https://www.malaysiakini.com/news/916822-%E6%89%A9%E5%A4%A7%E9%81%8F%E5%88%B6ai%E8%8A%AF%E7%89%87%E8%BD%AC%E8%BF%90%E4%B8%AD%E5%9B%BD%E7%BE%8E%E5%9B%BD%E6%8A%8A9%E5%A4%A7%E9%A9%AC%E5%85%AC%E5%8F%B8%E6%8B%89%E9%BB%91",
+      "source": "当今大马",
+      "date": "2026-12-19T04:19:44Z"
+     }
+    ]
+   },
+   {
+    "label": "The Star",
+    "items": [
+     {
+      "title": "Topic: Flood Alert?tblci=GiCZXpa5wLpOt3qpU39BUfIwcO_03SBNlF2u0eNb_3Y45yDywz0oheWNheq93fqLATDwiV8",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSjVzUnE4MVNMZllKZ0x3QjlsYk8tN0N3UGd0ZGcxRzhycGVpZ1RSQUlxd3p0MFF4aXg3TUowS1JDQmlLQ2puUHBuVHo1eVhMVHNJRGVoT3hId0tuNWw4bVpBdTBMSGlSV2JONzFyS1BNQnUtNUJVLUZ0a3JGVVRTc1ZTVDNPeGRkYnZJY2UwWmhSN2NNZW5qUGZ6R3ZBMk1HcV83UXFBTEpNRFUwRlo5S1VPaFRtMC1IcVE4dQ?oc=5",
+      "source": "The Star",
+      "date": "2026-12-19T19:35:52Z"
+     },
+     {
+      "title": "Topic: technology?tblci=Girls' Doubles",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UUTFDMzBnaFIyN2hyZHJJZGtVbUdabUNTTTNBb2FxTXhFa1NyTGJxd1hXZGRFTFZiMWVpYzJtT3Npd3VfVEc3Y2o5bnY2SlhwYzhkaXlhSTVhZDRyb0tsMHE4a1ZEU25Pa3JyTzVHZVNSdw?oc=5",
+      "source": "The Star",
+      "date": "2026-12-19T17:28:53Z"
+     },
+     {
+      "title": "Flash: At least 7 injured after fire breaks out on ICE train in western Germany",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeU5NWnViWlJRZi1QZEtGcWM3aWl0TzRaZ1dGYUdnRENsR3dlblQ2ZjFfbmZHTTk5ZHRmWlFzenA4Rk5TRUhTeFNmN2hkN045a0U3b0tNX1pZd2lNUFcta1g0TVkybUJMWmxqV3V5YkJ3eGJZUXhlek5rYzJpUzVZaUYxTmF3VVc3eTlHbk8tV1NsUnZQalhQczUtbkpHRnNHZkxSb3VsNGVVakNnNDZ3cVlpVUpBMmtxeXd5UlRRM3NxOGpCWkE?oc=5",
+      "source": "The Star",
+      "date": "2026-12-19T17:27:00Z"
+     },
+     {
+      "title": "Latest",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNRkt6RzdGQW9tYTFjZmRxMG9zRTJ1aGlQV1ctVnpfalZmLWFSdEEtQlBSVjd0TGdCSUU4RmRlaVRVUGVFdTJhSHBDZmw5c1dpSUh6MnFqMWZGbkQ5a3NZQ1dNQ0RmaUU?oc=5",
+      "source": "The Star",
+      "date": "2026-12-19T17:18:51Z"
+     },
+     {
+      "title": "Topic: Flood Alert?tblci=Giovanni Di Lorenzo",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BSlM5T253Wk1Uc193cG00X0lwY2tEbGJwRVRlRXZzODdJTDBmNERqYlVsWGZvUGdjM0pRUmtLMzFlSldYZXpTa29jNEJIZVRiMEhFY1VrekR5RER0YjlVU1lPMmlFaUJ5SWNjbmpxbEFfRFpZMzlyRDlzZEs?oc=5",
+      "source": "The Star",
+      "date": "2026-12-19T16:22:31Z"
+     }
+    ]
+   }
+  ]
+ }
+}

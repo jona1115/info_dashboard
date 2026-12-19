@@ -1,0 +1,105 @@
+{
+ "id": "ai-news",
+ "title": "AI News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "c6b27c760785",
+ "attempted": "2026-12-19T20:24:39Z",
+ "status": "ok",
+ "updated": "2026-12-19T20:24:39Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+      "source": "TechCrunch",
+      "date": "2026-12-19T20:05:57Z"
+     },
+     {
+      "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
+      "source": "The Information",
+      "date": "2026-12-19T19:34:00Z"
+     },
+     {
+      "title": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlRFa05lM29wNUdHdzZOVkFQNlk4VGVEOE5KaXBXYTgxX3UxQzdpR3FpM1duY29Kdzl5WE1lN0FiZFR1b3h2RWFBNjBEdG5LNkRvQkdnVFBsZkY2LWRTV0FNNWFMQi0tRWliSGxaNmNFemcxOUFYYi0xX0lHTE5qWG5XVGpaY1NaY0M3bUR2aGdWSzVzOGpsdXBnSnE?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-19T19:21:06Z"
+     },
+     {
+      "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5",
+      "source": "Business Insider",
+      "date": "2026-12-19T18:36:00Z"
+     },
+     {
+      "title": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWl9HbVNkLUV1Ym9CVkhLREVjWUVCanNTNWhlNnhLTFVTaGsyODRhWGM4NXRveTVVTDBDaDN5aVhrRE1xdlVmV2lUc3B1S0ZqdWdrNV9qVFVyY0FtdlU2VHc3NXROeDVpOHlMQU44dXlaOG9pS3hFbnRGSlNybk92aUprMHZwaExGeno4LUk3Y3V2TWtoYTlGRkhYNG5xdXRJcXc?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-19T16:47:54Z"
+     },
+     {
+      "title": "Anthropic's 'Terminator' Models Were Built To Save Us",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXdnc1BhanV1WW93bzh1bVdkLS0zWXR1OXFLdy1QU3RiZXRxUWxVc2xVX0VYbXd0d05lUzIwUlQ0dG1sZEtGREtRN0NHZ0RfT0dCdnBwQXZvbXl5ZElBbmVMSUQtM3B3SS0yZU5mZUUyMjRXRjhUUENtZVdNMnZ6VE9CTWs4WlhwYkJkWnVIaVNKVUVzdlpKM3ZGQkNGUllmY1pTeUJhTzhyQ1gtOUE?oc=5",
+      "source": "Forbes",
+      "date": "2026-12-19T15:44:25Z"
+     },
+     {
+      "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+      "source": "Axios",
+      "date": "2026-12-19T15:29:00Z"
+     },
+     {
+      "title": "The security nightmare hiding inside OpenAI's Skydive",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
+      "source": "Axios",
+      "date": "2026-12-19T15:24:57Z"
+     },
+     {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "date": "2026-12-19T15:00:00Z"
+     },
+     {
+      "title": "Why Cryptographers Want OpenAI and Anthropic to Open Frontier Models to Defenders",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdHI3ejl6TkdwSkEwSkJ0Tm8zSGRCdGhMS0RMRVpkd1N6OVpnVXdZLU5ZdjF4aVNBeHY1RjQ3aTJtSzh5VGhRZG5ZRG1Tc0FtZ3ZKRHZSX1pIM1pEOFFmNDZhczN2Wmh6SUs2UjBOQ2VBUG85cURMNmd4S1lac0RXdHMzRV9weXY4NnlUcHZIa3A?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-19T14:15:00Z"
+     },
+     {
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "date": "2026-12-19T14:00:00Z"
+     },
+     {
+      "title": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUt3QVgtMWJ6a2VUdW9TRkMySXozYjVhTTVleVItRXUyVVFGaU5rSjNZaUZ6YzFOb0dBZXhtNV90MHZwQlVaMkNLMzFUdHFjX0R0WFh3WXJHLXRvcE01aTFrRmI4RUZLeklEVTJKLU9tTGlZWXJrc0FEMlR3Y2o3WExlV28zd055cGtUakZkaVgyUDhmTTJNVG9hN2tjQQ?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-19T13:50:01Z"
+     },
+     {
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "date": "2026-12-19T13:00:00Z"
+     },
+     {
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-19T11:06:52Z"
+     }
+    ]
+   }
+  ]
+ }
+}

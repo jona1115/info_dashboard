@@ -1,0 +1,81 @@
+{
+ "id": "fpga-news",
+ "title": "FPGA / ASIC Industry News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "1e3beee5f17d",
+ "attempted": "2026-12-19T20:24:58Z",
+ "status": "ok",
+ "updated": "2026-12-19T20:24:58Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "Open-source FPGA board uses Lattice iCE40UP5K",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVhGQl9TenpTUXdiaDdkZkt3b1poUUNObk1fSDJHUWlFcnFELWZxNGNFc0lHLU02cE5oN2xoYVpjb3NnbWUxSWpCeTVmd0FLaG5kQW1KaF9hY1VWdk4ya25zdURlWkstTHRWYVU4bHN3YTFaRExzTTJNNkp1c3lrWUJnYzNhZEZ4ekk0?oc=5",
+      "source": "Adafruit",
+      "date": "2026-12-18T22:30:06Z"
+     },
+     {
+      "title": "EagleChip hits $5B valuation in FPGA Series A round",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVNCNy0tUDNHX0pCQ0p2LThUQU9kVGt2Y1ZrQzJPWXJ4YkoxRmMwUFlER0xsX19mZ1BZb1AxSnlrX0YwU19sdmE3dVBhNGU3U3NTM0N6ZDhwekd1b0dEQnV5dGJBOEd6Zjl6ZHpuRERjVWhCVmVoN2lhY3RDd0VxenpmZlNlR2ZiTHVKaA?oc=5",
+      "source": "Dealroom",
+      "date": "2026-12-18T12:29:22Z"
+     },
+     {
+      "title": "donut robotics Unveils donut Gamma Chip for Humanoid Robots With 6x Speed",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd2h1bzBWT2hxcUY3WXpoVGNrZmYwUm9QQlpQWWtXWDg5XzJQV08yZm9EQVZtaHllLWQ5ZEh5dkdwTmU5QmRyR2hjX0tuSG5LM3oxN1gzRXNudllYQmNQOEEya280Qlo5djVzNk84NlZWSy10U1RseXZFTEJ0VDZqS09aUWRadW11a1l1d3UzSjdoODRDZTk2azVHY3BJU2xTUzl4RjlKa2JJYjZv?oc=5",
+      "source": "EEHerald",
+      "date": "2026-12-18T10:11:48Z"
+     },
+     {
+      "title": "Efinix Begins Sampling Ti70 FPGA for Compact Edge AI Systems",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rbGZxTmFZODZySndqelpaSFVpeXpGQmVlb2c1dm9uT3Y4bFRETk1VZHlqRkZRYUtQVHJoZ1lyaWplVi1nV1ltcmtVN2dhMExEemxxcGpMbmZEdk0?oc=5",
+      "source": "TOKENPOST",
+      "date": "2026-12-17T20:30:42Z"
+     },
+     {
+      "title": "Heroes Of Might And Magic II Ported To The ZX Evolution",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTGFWVmN3MW9xbXFrVnRFaXJZaHBNdlQzR2VnSl9Bak1BRzJiYlMwcF9tV3doZFNKd3U0dVVGdkoxVTJvWWp4b3BrUmtoQkRwczdUeGEwbnZnYTlxN3oya2x6S19ueFBkdnRfV1ZMbFFUdHNnVEtOVmc4U1lZajBIa04wbDVYek9hanlBbFM2alM1UQ?oc=5",
+      "source": "Hackaday",
+      "date": "2026-12-17T16:30:00Z"
+     },
+     {
+      "title": "Taki’s SuperStation Memory Cards are Finally Shipping Alongside Plenty of Product Updates",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZXpsZGgxa1hZd21FdXBFZENELTRjdURGVTBNTzJCOHZZcnZPMlB1Z2tkUGxTM3p2OGVPSGE1WVcxaWFIX2p2a2R6N2VCWmtzR2l1STRlTHJfdVUzTEtkYmk3c0NzUWZtenh6cXhBZFVGbDhOSzhWMjRjOEdOYmtlZDI4YnJYR0p2UWZraVc5X3lQQ1UzZERJRXZnd0hPa0wwRUJYVmdmLUx4a25qOElCejBkRlNjdw?oc=5",
+      "source": "Retro Handhelds",
+      "date": "2026-12-17T03:53:32Z"
+     },
+     {
+      "title": "Lattice Semiconductor Revenue More Than Doubles on FPGA Demand",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHZXIyQ3Z2Qm1sR1l6bnhCaFd6Y25wTGRZN0RKX29PNlB3SWNhb0x6VTI0dmNxTUl4ZzU1NzBCY21yTjlZZmxuYmZpdU1aVHNORHUzSE0wbFA?oc=5",
+      "source": "TOKENPOST",
+      "date": "2026-12-16T20:43:16Z"
+     },
+     {
+      "title": "Lattice Semiconductor revenue more than doubles as FPGA demand climbs",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xYTQ5TVdoMUN6Yk0wcVB0VWwwUDkyUFE2YnMyQzRWdW12aEpTMHVEZWpYbk00b2dRU2VPWkRWQV9HY3FvZUR1Tml4N1Jha2dCTjFTSk5UWmpoNEZJYzcxZnBRaGpxNjZLZm44QUdsWlJzMDNPWkJJbg?oc=5",
+      "source": "Crypto Briefing",
+      "date": "2026-12-16T20:29:09Z"
+     },
+     {
+      "title": "Defense-grade FPGA shrinks package size",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40d2ZmTmpPRHVsVklYLXhFM0NvRTFiSE9RWHpxTGxmclFMZG95cUh1RGFCRVByNktQbjRNQmc3SjRoRXNrV2lXS2JjSERmWHR5ZExxcW9pU3hvR01tRkp3QkZiT052eW5OeUsxSg?oc=5",
+      "source": "EDN - Voice of the Engineer",
+      "date": "2026-12-16T19:47:36Z"
+     },
+     {
+      "title": "Efinix expands FPGA lineup for edge AI",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLYWdtNjdBeFh5Qkg3QVpoWElwY3k1RVlWTjBRQ0pKLTE5OERHMHFJTVM5MWlsS3lxaTQzb19jRFd1SlpHeHc5a3NGZ3lGZE9QWkVmUkd4Qy05WDU4a0Z1aW01djJzRHp6RnRr?oc=5",
+      "source": "EDN - Voice of the Engineer",
+      "date": "2026-12-16T19:43:29Z"
+     }
+    ]
+   }
+  ]
+ }
+}
